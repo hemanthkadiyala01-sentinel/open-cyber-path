@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T07:34:39Z",
+  "generatedAt": "2026-11-29T17:55:04Z",
   "freshnessPolicy": "Scheduled source check every three hours when the workflow is enabled on the default branch. Publication time is from the source where supplied. Feed errors are shown; source reporting does not prove local exposure.",
   "safetyNotice": "This feed reports public cybersecurity incidents, advisories and exploited-vulnerability signals. Selecting a card starts a defensive drill with synthetic records; it never probes an affected target.",
   "sources": [
@@ -18,7 +18,7 @@
       "url": "https://www.bleepingcomputer.com/rss-feeds/",
       "description": "Independent global incident and vulnerability reporting; cross-check material claims",
       "status": "ok",
-      "itemCount": 13
+      "itemCount": 14
     },
     {
       "id": "therecord",
@@ -80,6 +80,32 @@
     }
   ],
   "items": [
+    {
+      "id": "bleepingcomputer-new-balance-japan-suffers-breach-exposing-3-7-million-customer-records",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "publishedAt": "2026-11-29T15:16:42Z",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "third-party-breach",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-webz-io-launches-self-service-dark-web-apis-with-free-monthly-credits",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "publishedAt": "2026-11-29T14:20:29Z",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
     {
       "id": "bleepingcomputer-college-board-confirms-data-breach-after-unauthorized-password-changes",
       "sourceId": "bleepingcomputer",
@@ -416,19 +442,6 @@
       "publishedAt": "2026-11-27T00:00:00Z",
       "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
       "summary": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-nordvpn-black-friday-deal-get-78-off-vpn-plans-in-2026",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "publishedAt": "2026-11-26T17:58:42Z",
-      "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "generic",
       "confidence": "reported",
@@ -1666,19 +1679,6 @@
       "caseType": "vulnerability",
       "confidence": "official-advisory",
       "sourceStatus": "Listed by CERT-In as CIAD-2026-0054; details must be checked in the linked notice"
-    },
-    {
-      "id": "reuters-pwc-third-party-incident-2026-10-23",
-      "sourceId": "reuters-editorial",
-      "publisher": "Reuters",
-      "title": "PwC confirms cybersecurity incident involving employee learning records",
-      "publishedAt": "2026-10-23T00:00:00Z",
-      "url": "https://www.reuters.com/legal/litigation/pwc-confirms-cybersecurity-incident-involving-employee-learning-records-2026-10-23/",
-      "summary": "Reuters reported that PwC acknowledged an incident involving a third-party vendor. Extortion-group claims about the volume and nature of allegedly stolen data were not independently confirmed in the report.",
-      "signalType": "Company-acknowledged incident · impact claims not fully verified in report",
-      "caseType": "third-party-breach",
-      "confidence": "company-acknowledged-incident",
-      "sourceStatus": "The report says PwC acknowledged an incident; the alleged data scope remains unconfirmed in this source."
     }
   ]
 }
