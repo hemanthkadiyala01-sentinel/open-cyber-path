@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:58:13Z",
+  "generatedAt": "2026-12-01T03:08:45Z",
   "status": "ready",
   "summary": {
     "sections": 11,
@@ -14,16 +14,16 @@
       "label": "Cybersecurity news & advisories",
       "mode": "automatic",
       "cadence": "Every 6 hours",
-      "lastCheckedAt": "2026-11-30T08:58:13Z",
+      "lastCheckedAt": "2026-12-01T03:08:45Z",
       "status": "partial",
-      "summary": "6/8 public sources refreshed successfully in the latest run; community posts are labelled unverified signals."
+      "summary": "5/8 public sources refreshed successfully in the latest run; community posts are labelled unverified signals."
     },
     {
       "id": "liveops",
       "label": "LiveOps public problem-source radar",
       "mode": "automatic",
       "cadence": "Every 6 hours after workflow is enabled",
-      "lastCheckedAt": "2026-11-30T08:29:05Z",
+      "lastCheckedAt": "2026-12-01T02:13:31Z",
       "status": "fresh",
       "summary": "Source discovery and candidate records; these are not automatically certified as publish-ready challenges."
     },
@@ -32,7 +32,7 @@
       "label": "Resource, video and external-link reachability",
       "mode": "automatic",
       "cadence": "Weekly",
-      "lastCheckedAt": "2026-11-23T13:26:32.726Z",
+      "lastCheckedAt": "2026-11-30T14:10:04.563Z",
       "status": "fresh",
       "summary": "A responding URL does not prove a course is free, accessible, safe, current, or educationally accurate."
     },
@@ -41,7 +41,7 @@
       "label": "Certification and exam source links",
       "mode": "automatic",
       "cadence": "Daily source monitor; weekly resource review",
-      "lastCheckedAt": "2026-11-29T13:24:40.751Z",
+      "lastCheckedAt": "2026-11-30T15:27:36.165Z",
       "status": "fresh",
       "summary": "Monitors page reachability and content change signals; exam terms and pricing still require issuer confirmation."
     },
