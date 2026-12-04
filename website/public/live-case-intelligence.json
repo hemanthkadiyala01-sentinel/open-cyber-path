@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T04:24:36Z",
+  "generatedAt": "2026-12-04T14:56:03Z",
   "freshnessPolicy": "Scheduled source check every three hours when the workflow is enabled on the default branch. Publication time is from the source where supplied. Feed errors are shown; source reporting does not prove local exposure.",
   "safetyNotice": "This feed reports public cybersecurity incidents, advisories and exploited-vulnerability signals. Selecting a card starts a defensive drill with synthetic records; it never probes an affected target.",
   "sources": [
@@ -34,7 +34,7 @@
       "url": "https://thehackernews.com/",
       "description": "Independent global cybersecurity reporting; verify claims against primary disclosures where available",
       "status": "ok",
-      "itemCount": 48
+      "itemCount": 49
     },
     {
       "id": "ncsc-uk",
@@ -42,7 +42,7 @@
       "url": "https://www.ncsc.gov.uk/information/rss-feeds",
       "description": "Official UK NCSC news, guidance and threat reports; distinguish incidents from general guidance",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 8
     },
     {
       "id": "cisa-advisories",
@@ -80,6 +80,201 @@
     }
   ],
   "items": [
+    {
+      "id": "bleepingcomputer-hackers-use-820-youtube-videos-to-spread-roblox-themed-malware",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "publishedAt": "2026-12-04T14:15:23Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "malware-ransomware",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "therecord-polish-public-health-institute-restricts-it-access-after-cyber-incident",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "Polish public health institute restricts IT access after cyber incident",
+      "publishedAt": "2026-12-04T14:13:00Z",
+      "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+      "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "therecord-chrome-to-ditch-widely-used-cryptography-as-rumors-of-break-circulate",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "url": "https://therecord.media/cryptography-google-chrome-security",
+      "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "certificate-compromise",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "therecord-chinese-speaking-hackers-spied-on-dozens-of-organizations-in-russia-and-belarus",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+      "publishedAt": "2026-12-04T13:15:00Z",
+      "url": "https://therecord.media/china-hackers-russia-belarus",
+      "summary": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky researchers said.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-openemr-healthcare-software-bugs-exploited-for-credential-theft",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "publishedAt": "2026-12-04T13:05:24Z",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "identity-cloud",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-github-commit-history-exposes-80-409-espionage-commands-from-chinese-speaking-hackers",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "publishedAt": "2026-12-04T12:02:04Z",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-alibaba-cloud-got-caught-prompt-injecting-ai-agents-with-requests-for-sensitive-local-data",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "publishedAt": "2026-12-04T11:36:14Z",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "ai-agent",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-artex-was-taken-down-but-7-596-new-consoles-showed-up-anyway",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "publishedAt": "2026-12-04T11:01:47Z",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "publishedAt": "2026-12-04T10:50:25Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-google-chrome-to-distrust-p-256-ca-keys-in-march-2027-amid-growing-cryptography-concerns",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "publishedAt": "2026-12-04T09:56:39Z",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "certificate-compromise",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-woolworths-discloses-data-breach-affecting-up-to-14-million-australians",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "publishedAt": "2026-12-04T08:38:40Z",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "third-party-breach",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-hackers-exploit-new-acronis-backup-vulnerability-in-the-wild",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "publishedAt": "2026-12-04T07:37:14Z",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-new-unpatched-zimbra-flaw-lets-hackers-keep-mailbox-access-even-after-password-resets",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "publishedAt": "2026-12-04T07:26:58Z",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-u-k-to-ban-hospitals-schools-and-critical-infrastructure-from-paying-ransomware-gangs",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "publishedAt": "2026-12-04T07:08:57Z",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "malware-ransomware",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-hackers-target-acronis-backup-plugin-for-cpanel-and-whm-in-active-exploitation-campaign",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "publishedAt": "2026-12-04T04:19:14Z",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
     {
       "id": "bleepingcomputer-doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
       "sourceId": "bleepingcomputer",
@@ -211,32 +406,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "therecord-cyberattack-on-french-bank-bred-exposes-customer-data-disrupts-transactions",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-      "publishedAt": "2026-12-03T16:15:00Z",
-      "url": "https://therecord.media/france-cyberattack-bred-breach",
-      "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "therecord-uk-cyber-agency-confirms-new-encryption-threat-separate-from-anthropic-research",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-      "publishedAt": "2026-12-03T15:15:00Z",
-      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-      "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "bleepingcomputer-how-attackers-are-adapting-clickfix-into-longer-attack-chains",
       "sourceId": "bleepingcomputer",
       "publisher": "BleepingComputer",
@@ -289,19 +458,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "therecord-uk-moves-forward-on-ransomware-ban-waters-down-reporting-requirements",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-      "publishedAt": "2026-12-03T13:30:00Z",
-      "url": "https://therecord.media/ransomware-united-kingdom-ban",
-      "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "malware-ransomware",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "thehackernews-how-hackers-exploit-mfa-webinar-reveals-lessons-from-6-000-real-world-attacks",
       "sourceId": "thehackernews",
       "publisher": "The Hacker News",
@@ -341,19 +497,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "bleepingcomputer-microsoft-november-windows-updates-break-autodesk-cloud-sync",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "publishedAt": "2026-12-03T10:20:08Z",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "thehackernews-critical-vbulletin-flaw-gets-public-exploit-for-unauthenticated-remote-code-execution",
       "sourceId": "thehackernews",
       "publisher": "The Hacker News",
@@ -363,19 +506,6 @@
       "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "vulnerability",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-port-of-rotterdam-authority-discloses-data-breach-after-cyberattack",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "publishedAt": "2026-12-03T09:08:34Z",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "third-party-breach",
       "confidence": "reported",
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
@@ -444,45 +574,6 @@
       "confidence": "cisa-kev-listed",
       "sourceStatus": "The CVE is listed in CISA KEV; this does not establish that the learner's assets are affected.",
       "sourceCatalogUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "id": "bleepingcomputer-osaic-wealth-data-breach-impacts-personal-info-of-3-3-million-people",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "publishedAt": "2026-12-02T22:32:39Z",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "third-party-breach",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "publishedAt": "2026-12-02T21:06:22Z",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-new-tzrat-android-malware-silently-livestreams-victims-screens",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "New TZRat Android malware silently livestreams victims’ screens",
-      "publishedAt": "2026-12-02T20:57:23Z",
-      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "malware-ransomware",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
       "id": "thehackernews-google-fixes-android-video-decoder-and-ims-flaws-that-could-allow-rce-without-user-interac",
@@ -916,71 +1007,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "thehackernews-microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "publishedAt": "2026-11-27T11:49:34Z",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "malware-ransomware",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "thehackernews-how-to-keep-your-security-picture-current-when-attackers-move-at-ai-speed",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "publishedAt": "2026-11-27T10:32:18Z",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "thehackernews-hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deliver-remote-access-malware",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "publishedAt": "2026-11-27T09:29:30Z",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "dependency-compromise",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "thehackernews-switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-operators",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "publishedAt": "2026-11-27T06:04:20Z",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "ai-agent",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "thehackernews-unpatched-cacti-zero-day-enables-rce-in-just-four-http-requests-via-guest-access",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "publishedAt": "2026-11-27T05:48:20Z",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "vulnerability",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "cisa-cve-2026-136716",
       "sourceId": "cisa-kev",
       "publisher": "CISA KEV Catalog",
@@ -1021,19 +1047,6 @@
       "confidence": "cisa-kev-listed",
       "sourceStatus": "The CVE is listed in CISA KEV; this does not establish that the learner's assets are affected.",
       "sourceCatalogUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "id": "thehackernews-north-korea-linked-polinrider-poisons-over-7-600-github-repositories-to-spread-malware",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "publishedAt": "2026-11-26T15:13:41Z",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "malware-ransomware",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
       "id": "cisa-cve-2026-133469",
@@ -1666,19 +1679,6 @@
       "caseType": "vulnerability",
       "confidence": "official-advisory",
       "sourceStatus": "Listed by CERT-In as CIAD-2026-0055; details must be checked in the linked notice"
-    },
-    {
-      "id": "certin-ciad-2026-0056",
-      "sourceId": "cert-in",
-      "publisher": "CERT-In",
-      "title": "Multiple Vulnerabilities in Apple Products",
-      "publishedAt": "2026-10-27T00:00:00Z",
-      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0056",
-      "summary": "Official CERT-In advisory. Review the linked notice for exact affected products, exploitation context, and vendor-approved mitigation; do not assume every installation is affected.",
-      "signalType": "Official security advisory",
-      "caseType": "vulnerability",
-      "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0056; details must be checked in the linked notice"
     }
   ]
 }
