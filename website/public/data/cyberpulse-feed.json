@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "partial",
-  "generatedAt": "2026-12-05T20:52:58Z",
-  "lastSuccessfulSyncAt": "2026-12-05T20:52:58Z",
+  "generatedAt": "2026-12-06T08:08:45Z",
+  "lastSuccessfulSyncAt": "2026-12-06T08:08:45Z",
   "sourceCount": 8,
   "successfulSources": 5,
   "itemCount": 400,
@@ -13,8 +13,8 @@
       "label": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "fresh",
-      "checkedAt": "2026-12-05T20:52:58Z",
-      "lastSuccessAt": "2026-12-05T20:52:58Z",
+      "checkedAt": "2026-12-06T08:08:45Z",
+      "lastSuccessAt": "2026-12-06T08:08:45Z",
       "itemsFetched": 15,
       "note": "Headlines/brief summaries only; open the original source for context."
     },
@@ -23,8 +23,8 @@
       "label": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "fresh",
-      "checkedAt": "2026-12-05T20:52:58Z",
-      "lastSuccessAt": "2026-12-05T20:52:58Z",
+      "checkedAt": "2026-12-06T08:08:45Z",
+      "lastSuccessAt": "2026-12-06T08:08:45Z",
       "itemsFetched": 50,
       "note": "Headlines/brief summaries only; open the original source for context."
     },
@@ -32,19 +32,19 @@
       "id": "hackernews-security",
       "label": "Hacker News · security-filtered posts",
       "url": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
-      "status": "fresh",
-      "checkedAt": "2026-12-05T20:52:58Z",
+      "status": "stale",
+      "checkedAt": "2026-12-06T08:08:45Z",
       "lastSuccessAt": "2026-12-05T20:52:58Z",
-      "itemsFetched": 30,
-      "note": "Headlines/brief summaries only; open the original source for context."
+      "itemsFetched": 0,
+      "note": "Refresh failed; previous records retained (TimeoutError)."
     },
     {
       "id": "cert-in",
       "label": "CERT-In advisories",
       "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02",
       "status": "fresh",
-      "checkedAt": "2026-12-05T20:52:58Z",
-      "lastSuccessAt": "2026-12-05T20:52:58Z",
+      "checkedAt": "2026-12-06T08:08:45Z",
+      "lastSuccessAt": "2026-12-06T08:08:45Z",
       "itemsFetched": 15,
       "note": "Headlines/brief summaries only; open the original source for context."
     },
@@ -53,7 +53,7 @@
       "label": "CISA Cybersecurity Advisories",
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories?feed=rss",
       "status": "unavailable",
-      "checkedAt": "2026-12-05T20:52:58Z",
+      "checkedAt": "2026-12-06T08:08:45Z",
       "lastSuccessAt": null,
       "itemsFetched": 0,
       "note": "Refresh failed; previous records retained (HTTPError)."
@@ -63,8 +63,8 @@
       "label": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "status": "fresh",
-      "checkedAt": "2026-12-05T20:52:58Z",
-      "lastSuccessAt": "2026-12-05T20:52:58Z",
+      "checkedAt": "2026-12-06T08:08:45Z",
+      "lastSuccessAt": "2026-12-06T08:08:45Z",
       "itemsFetched": 100,
       "note": "Headlines/brief summaries only; open the original source for context."
     },
@@ -72,18 +72,18 @@
       "id": "github-advisories",
       "label": "GitHub reviewed security advisories",
       "url": "https://docs.github.com/en/rest/security-advisories/global-advisories",
-      "status": "stale",
-      "checkedAt": "2026-12-05T20:52:58Z",
-      "lastSuccessAt": "2026-12-05T08:24:42Z",
-      "itemsFetched": 0,
-      "note": "Refresh failed; previous records retained (HTTPError)."
+      "status": "fresh",
+      "checkedAt": "2026-12-06T08:08:45Z",
+      "lastSuccessAt": "2026-12-06T08:08:45Z",
+      "itemsFetched": 100,
+      "note": "Headlines/brief summaries only; open the original source for context."
     },
     {
       "id": "debian-security",
       "label": "Debian security advisories",
       "url": "https://www.debian.org/security/dsa.en.rdf",
       "status": "unavailable",
-      "checkedAt": "2026-12-05T20:52:58Z",
+      "checkedAt": "2026-12-06T08:08:45Z",
       "lastSuccessAt": null,
       "itemsFetched": 0,
       "note": "Refresh failed; previous records retained (HTTPError)."
@@ -103,7 +103,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-20T09:27:05Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -121,7 +121,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-21T17:38:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -139,7 +139,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-22T12:22:54Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -157,7 +157,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-23T12:04:50Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -175,7 +175,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-23T12:04:50Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -193,7 +193,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-24T11:36:05Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -211,7 +211,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-27T12:39:32Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -229,7 +229,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-28T13:31:03Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -247,7 +247,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-28T13:31:03Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -265,7 +265,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-04T20:00:17Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -283,7 +283,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-13T20:00:08Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -301,7 +301,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-13T20:00:08Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -319,7 +319,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-18T20:52:41Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -337,7 +337,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-20T20:42:23Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -355,7 +355,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -409,10 +409,10 @@
       "publishedAt": "2026-12-05T20:33:30Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T20:52:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "hackernews-security:c25753e266df8f3e49177a84",
@@ -445,10 +445,10 @@
       "publishedAt": "2026-12-05T19:29:11Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T20:52:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "hackernews-security:1c26147b451998242ee02f97",
@@ -499,10 +499,10 @@
       "publishedAt": "2026-12-05T18:12:30Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T20:52:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "hackernews-security:5754e0ba079026f945d75a22",
@@ -535,10 +535,10 @@
       "publishedAt": "2026-12-05T17:28:53Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T20:52:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:2f1e07f4ee29d656fb087727",
@@ -553,10 +553,10 @@
       "publishedAt": "2026-12-05T15:05:15Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T20:52:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "hackernews-security:b96651ad907038463945ad4c",
@@ -625,10 +625,10 @@
       "publishedAt": "2026-12-05T14:10:19Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T20:52:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "hackernews-security:82c34baf74654a0a61d42b10",
@@ -661,10 +661,10 @@
       "publishedAt": "2026-12-05T11:17:01Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:c35a2012f81e600195b31b8a",
@@ -679,10 +679,10 @@
       "publishedAt": "2026-12-05T11:16:48Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T20:52:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:c73bbbf48813a4cb195ca596",
@@ -697,10 +697,10 @@
       "publishedAt": "2026-12-05T11:04:59Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T20:52:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "hackernews-security:9533042bc91df92100681219",
@@ -769,7 +769,7 @@
       "publishedAt": "2026-12-05T05:55:22Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -787,7 +787,7 @@
       "publishedAt": "2026-12-05T05:51:09Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -877,11 +877,11 @@
       "publishedAt": "2026-12-05T00:16:01Z",
       "updatedAt": "2026-12-05T00:16:04Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-140229",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "hackernews-security:985e402a4a69a388c5b3cd86",
@@ -914,11 +914,11 @@
       "publishedAt": "2026-12-04T23:01:14Z",
       "updatedAt": "2026-12-04T23:01:15Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145366",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-2crx-44xc-8wq7",
@@ -933,11 +933,11 @@
       "publishedAt": "2026-12-04T23:00:04Z",
       "updatedAt": "2026-12-04T23:00:05Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145367",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-g435-phf9-7g5m",
@@ -952,11 +952,11 @@
       "publishedAt": "2026-12-04T22:59:18Z",
       "updatedAt": "2026-12-04T22:59:19Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145371",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-r567-vfff-9c27",
@@ -971,11 +971,11 @@
       "publishedAt": "2026-12-04T22:57:53Z",
       "updatedAt": "2026-12-04T22:57:54Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145368",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-vwc3-94w5-r373",
@@ -990,11 +990,11 @@
       "publishedAt": "2026-12-04T22:54:05Z",
       "updatedAt": "2026-12-04T22:54:06Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145372",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-94hp-7c48-x2x3",
@@ -1009,11 +1009,11 @@
       "publishedAt": "2026-12-04T22:53:30Z",
       "updatedAt": "2026-12-04T22:53:31Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145369",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-7vw6-2xxx-fch6",
@@ -1028,11 +1028,11 @@
       "publishedAt": "2026-12-04T22:52:55Z",
       "updatedAt": "2026-12-04T22:53:19Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145370",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-jcqr-c9r9-vgjh",
@@ -1047,11 +1047,11 @@
       "publishedAt": "2026-12-04T22:52:20Z",
       "updatedAt": "2026-12-04T22:53:20Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144342",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-5qxg-3g64-7g62",
@@ -1066,11 +1066,11 @@
       "publishedAt": "2026-12-04T22:51:58Z",
       "updatedAt": "2026-12-04T22:52:04Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144338",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-fmp2-7mgr-gp5h",
@@ -1085,11 +1085,11 @@
       "publishedAt": "2026-12-04T22:51:31Z",
       "updatedAt": "2026-12-04T22:51:31Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144334",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-x9cq-qqfm-8972",
@@ -1104,11 +1104,11 @@
       "publishedAt": "2026-12-04T22:51:01Z",
       "updatedAt": "2026-12-04T22:51:02Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144341",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-7mx6-8qvh-pvc4",
@@ -1123,11 +1123,11 @@
       "publishedAt": "2026-12-04T22:50:36Z",
       "updatedAt": "2026-12-04T22:50:37Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144382",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-gqj6-5294-r46r",
@@ -1142,11 +1142,11 @@
       "publishedAt": "2026-12-04T22:50:04Z",
       "updatedAt": "2026-12-04T22:50:05Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144381",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-hjx8-83j4-9x3q",
@@ -1161,11 +1161,11 @@
       "publishedAt": "2026-12-04T22:44:03Z",
       "updatedAt": "2026-12-04T22:44:04Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144353",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-x3f4-g3q6-f985",
@@ -1180,11 +1180,11 @@
       "publishedAt": "2026-12-04T22:43:14Z",
       "updatedAt": "2026-12-04T22:43:15Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144386",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-69rv-9gxw-r2jh",
@@ -1199,11 +1199,11 @@
       "publishedAt": "2026-12-04T22:42:51Z",
       "updatedAt": "2026-12-04T22:42:52Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144351",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-gvhc-qmqx-22pq",
@@ -1218,11 +1218,11 @@
       "publishedAt": "2026-12-04T22:42:12Z",
       "updatedAt": "2026-12-04T22:42:12Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144350",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-vggp-mrgc-7g8j",
@@ -1237,11 +1237,11 @@
       "publishedAt": "2026-12-04T22:41:08Z",
       "updatedAt": "2026-12-04T22:41:09Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144385",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-j77v-qg7h-37qr",
@@ -1256,11 +1256,11 @@
       "publishedAt": "2026-12-04T22:40:47Z",
       "updatedAt": "2026-12-04T22:40:47Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144387",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-v72p-9mx4-gh3c",
@@ -1275,11 +1275,11 @@
       "publishedAt": "2026-12-04T22:40:23Z",
       "updatedAt": "2026-12-04T22:40:24Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144352",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-h4mc-mqxc-5vrm",
@@ -1294,11 +1294,11 @@
       "publishedAt": "2026-12-04T22:39:17Z",
       "updatedAt": "2026-12-04T22:39:19Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144384",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-6hxh-7x44-pwfg",
@@ -1313,11 +1313,11 @@
       "publishedAt": "2026-12-04T22:38:32Z",
       "updatedAt": "2026-12-04T22:38:33Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144389",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-8f2v-28m2-26xx",
@@ -1332,11 +1332,11 @@
       "publishedAt": "2026-12-04T22:22:32Z",
       "updatedAt": "2026-12-04T22:22:34Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144388",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-f37p-fqrx-f498",
@@ -1351,11 +1351,11 @@
       "publishedAt": "2026-12-04T22:22:02Z",
       "updatedAt": "2026-12-04T22:22:04Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144392",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-q5j8-xrw5-8mhf",
@@ -1370,11 +1370,11 @@
       "publishedAt": "2026-12-04T22:21:35Z",
       "updatedAt": "2026-12-04T22:21:36Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144391",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-8gxc-gmm5-cjc4",
@@ -1389,11 +1389,11 @@
       "publishedAt": "2026-12-04T22:21:11Z",
       "updatedAt": "2026-12-04T22:21:14Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144383",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-jw9g-h6rh-jp8v",
@@ -1408,11 +1408,11 @@
       "publishedAt": "2026-12-04T22:20:30Z",
       "updatedAt": "2026-12-04T22:20:31Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144393",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-6w8w-m5rc-xhvp",
@@ -1427,11 +1427,11 @@
       "publishedAt": "2026-12-04T22:20:00Z",
       "updatedAt": "2026-12-04T22:20:04Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144403",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-fff3-xpx8-wvvv",
@@ -1446,11 +1446,11 @@
       "publishedAt": "2026-12-04T22:19:41Z",
       "updatedAt": "2026-12-04T22:19:44Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144394",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-22wc-j8c9-7gxg",
@@ -1465,11 +1465,11 @@
       "publishedAt": "2026-12-04T22:19:18Z",
       "updatedAt": "2026-12-04T22:19:19Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144395",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-qhq2-c99f-cqjv",
@@ -1484,11 +1484,11 @@
       "publishedAt": "2026-12-04T22:18:54Z",
       "updatedAt": "2026-12-04T22:18:56Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144404",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-386w-3w6q-9c53",
@@ -1503,11 +1503,11 @@
       "publishedAt": "2026-12-04T22:16:18Z",
       "updatedAt": "2026-12-04T22:16:18Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144405",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-786j-gfwp-vhm5",
@@ -1522,11 +1522,11 @@
       "publishedAt": "2026-12-04T22:15:28Z",
       "updatedAt": "2026-12-04T22:15:30Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144406",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-9qc3-h48f-7h96",
@@ -1541,11 +1541,11 @@
       "publishedAt": "2026-12-04T22:14:08Z",
       "updatedAt": "2026-12-04T22:14:09Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144408",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-9gqj-583v-mpqp",
@@ -1560,11 +1560,11 @@
       "publishedAt": "2026-12-04T22:11:59Z",
       "updatedAt": "2026-12-04T22:12:02Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145239",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-7m6f-j3gp-2r53",
@@ -1579,11 +1579,11 @@
       "publishedAt": "2026-12-04T22:11:32Z",
       "updatedAt": "2026-12-04T22:11:33Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145236",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-cxwg-46mx-q8hf",
@@ -1598,11 +1598,11 @@
       "publishedAt": "2026-12-04T22:10:42Z",
       "updatedAt": "2026-12-04T22:10:43Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145240",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-635j-qv98-9275",
@@ -1617,11 +1617,11 @@
       "publishedAt": "2026-12-04T22:09:53Z",
       "updatedAt": "2026-12-04T22:09:54Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145238",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-fc57-wfhg-7c2w",
@@ -1636,11 +1636,11 @@
       "publishedAt": "2026-12-04T22:09:24Z",
       "updatedAt": "2026-12-04T22:09:26Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144412",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-cxjx-4v5m-2vfx",
@@ -1655,11 +1655,11 @@
       "publishedAt": "2026-12-04T22:08:39Z",
       "updatedAt": "2026-12-04T22:08:42Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144417",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-rr2c-p22p-6r9r",
@@ -1674,11 +1674,11 @@
       "publishedAt": "2026-12-04T22:07:09Z",
       "updatedAt": "2026-12-04T22:07:10Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145364",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-q3c8-h5pg-2836",
@@ -1693,11 +1693,11 @@
       "publishedAt": "2026-12-04T22:05:42Z",
       "updatedAt": "2026-12-04T22:05:43Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144293",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-xr87-hm5c-qpwp",
@@ -1712,11 +1712,11 @@
       "publishedAt": "2026-12-04T22:05:10Z",
       "updatedAt": "2026-12-04T22:05:11Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144294",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:2fe91a352c37e6905e1cc882",
@@ -1731,7 +1731,7 @@
       "publishedAt": "2026-12-04T21:56:42Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1749,11 +1749,11 @@
       "publishedAt": "2026-12-04T21:54:48Z",
       "updatedAt": "2026-12-04T21:54:49Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144303",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-pgmr-8h6h-x8vv",
@@ -1768,11 +1768,11 @@
       "publishedAt": "2026-12-04T21:54:20Z",
       "updatedAt": "2026-12-04T21:54:20Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144302",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-c8pq-854x-25q2",
@@ -1787,11 +1787,11 @@
       "publishedAt": "2026-12-04T21:53:24Z",
       "updatedAt": "2026-12-04T21:53:25Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144306",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-3924-r96c-gp9w",
@@ -1806,11 +1806,11 @@
       "publishedAt": "2026-12-04T21:52:16Z",
       "updatedAt": "2026-12-04T21:52:19Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-141514",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-q7gf-2v9f-xq2p",
@@ -1825,11 +1825,11 @@
       "publishedAt": "2026-12-04T21:51:37Z",
       "updatedAt": "2026-12-04T21:52:01Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-141548",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-hh7f-fmp2-c679",
@@ -1844,11 +1844,11 @@
       "publishedAt": "2026-12-04T21:51:09Z",
       "updatedAt": "2026-12-04T21:52:03Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-141557",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-fv38-chg5-6pg2",
@@ -1863,11 +1863,11 @@
       "publishedAt": "2026-12-04T21:49:17Z",
       "updatedAt": "2026-12-04T21:49:19Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-141547",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-c6wh-w8c3-cv3g",
@@ -1882,11 +1882,11 @@
       "publishedAt": "2026-12-04T21:47:55Z",
       "updatedAt": "2026-12-04T21:47:58Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144291",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-qg3h-xpfc-449f",
@@ -1901,11 +1901,11 @@
       "publishedAt": "2026-12-04T21:42:10Z",
       "updatedAt": "2026-12-04T21:42:12Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144336",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-cx2x-xp53-fq3w",
@@ -1920,11 +1920,11 @@
       "publishedAt": "2026-12-04T21:41:46Z",
       "updatedAt": "2026-12-04T21:41:47Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144335",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-f65c-c2qh-wf3m",
@@ -1939,11 +1939,11 @@
       "publishedAt": "2026-12-04T21:41:17Z",
       "updatedAt": "2026-12-04T21:41:18Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144333",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-c7vg-7rqj-fjhq",
@@ -1958,11 +1958,11 @@
       "publishedAt": "2026-12-04T21:39:17Z",
       "updatedAt": "2026-12-04T21:39:17Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144340",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-57mc-wxv7-332q",
@@ -1977,11 +1977,11 @@
       "publishedAt": "2026-12-04T21:38:39Z",
       "updatedAt": "2026-12-04T21:38:41Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144339",
       "severity": "LOW",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-jcf5-mpj4-xfg8",
@@ -1996,11 +1996,11 @@
       "publishedAt": "2026-12-04T21:37:56Z",
       "updatedAt": "2026-12-04T21:37:57Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144349",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-8jw7-82jp-wr2c",
@@ -2015,11 +2015,11 @@
       "publishedAt": "2026-12-04T21:29:02Z",
       "updatedAt": "2026-12-04T22:15:57Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144421",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-gf6w-6mxv-5fj4",
@@ -2034,11 +2034,11 @@
       "publishedAt": "2026-12-04T21:28:18Z",
       "updatedAt": "2026-12-04T22:16:07Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-145237",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-w44g-8m76-8gc5",
@@ -2053,11 +2053,11 @@
       "publishedAt": "2026-12-04T21:27:29Z",
       "updatedAt": "2026-12-04T22:20:20Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144419",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-7p2q-4xvg-vxc6",
@@ -2072,11 +2072,11 @@
       "publishedAt": "2026-12-04T21:25:58Z",
       "updatedAt": "2026-12-04T22:19:23Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144420",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-mp7h-j8pr-w35w",
@@ -2091,11 +2091,11 @@
       "publishedAt": "2026-12-04T21:24:58Z",
       "updatedAt": "2026-12-04T21:25:00Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144409",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-qm8v-g4f9-qhjx",
@@ -2110,11 +2110,11 @@
       "publishedAt": "2026-12-04T21:16:11Z",
       "updatedAt": "2026-12-04T22:21:06Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144418",
       "severity": "MEDIUM",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-vm84-8c4p-64hx",
@@ -2129,11 +2129,11 @@
       "publishedAt": "2026-12-04T21:14:58Z",
       "updatedAt": "2026-12-04T21:14:58Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-68548",
       "severity": "CRITICAL",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-395p-pj7r-jm42",
@@ -2148,11 +2148,11 @@
       "publishedAt": "2026-12-04T21:13:48Z",
       "updatedAt": "2026-12-04T21:13:49Z",
       "firstSeenAt": "2026-12-05T08:24:42Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-68538",
       "severity": "HIGH",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "hackernews-security:3cf92bdb107956b9f8fc0342",
@@ -2239,7 +2239,7 @@
       "publishedAt": "2026-12-04T19:52:52Z",
       "updatedAt": "2026-12-04T19:52:52Z",
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-137197",
       "severity": "HIGH",
@@ -2276,7 +2276,7 @@
       "publishedAt": "2026-12-04T19:18:19Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2330,7 +2330,7 @@
       "publishedAt": "2026-12-04T18:09:49Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2366,7 +2366,7 @@
       "publishedAt": "2026-12-04T16:16:11Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2384,7 +2384,7 @@
       "publishedAt": "2026-12-04T15:00:10Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2420,7 +2420,7 @@
       "publishedAt": "2026-12-04T14:15:23Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2438,7 +2438,7 @@
       "publishedAt": "2026-12-04T13:05:24Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2510,7 +2510,7 @@
       "publishedAt": "2026-12-04T12:02:04Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2528,7 +2528,7 @@
       "publishedAt": "2026-12-04T11:36:14Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2546,7 +2546,7 @@
       "publishedAt": "2026-12-04T11:01:47Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2564,7 +2564,7 @@
       "publishedAt": "2026-12-04T10:50:25Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2600,7 +2600,7 @@
       "publishedAt": "2026-12-04T09:44:22Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2618,7 +2618,7 @@
       "publishedAt": "2026-12-04T08:38:40Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2654,7 +2654,7 @@
       "publishedAt": "2026-12-04T07:37:14Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2672,7 +2672,7 @@
       "publishedAt": "2026-12-04T07:26:58Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2708,7 +2708,7 @@
       "publishedAt": "2026-12-04T07:08:57Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2726,7 +2726,7 @@
       "publishedAt": "2026-12-04T04:19:14Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2762,7 +2762,7 @@
       "publishedAt": "2026-12-04T01:08:48Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2780,7 +2780,7 @@
       "publishedAt": "2026-12-04T00:14:09Z",
       "updatedAt": "2026-12-04T00:14:11Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-137198",
       "severity": "HIGH",
@@ -2799,7 +2799,7 @@
       "publishedAt": "2026-12-04T00:07:19Z",
       "updatedAt": "2026-12-04T00:07:20Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142610",
       "severity": "HIGH",
@@ -2818,7 +2818,7 @@
       "publishedAt": "2026-12-04T00:05:04Z",
       "updatedAt": "2026-12-04T00:05:05Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142595",
       "severity": "MEDIUM",
@@ -2837,7 +2837,7 @@
       "publishedAt": "2026-12-04T00:02:36Z",
       "updatedAt": "2026-12-04T00:02:39Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142596",
       "severity": "HIGH",
@@ -2856,7 +2856,7 @@
       "publishedAt": "2026-12-04T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-139934",
       "dateAdded": "2026-12-04",
@@ -2876,7 +2876,7 @@
       "publishedAt": "2026-12-04T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-80325",
       "dateAdded": "2026-12-04",
@@ -2896,7 +2896,7 @@
       "publishedAt": "2026-12-04T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-80326",
       "dateAdded": "2026-12-04",
@@ -2916,7 +2916,7 @@
       "publishedAt": "2026-12-03T23:56:52Z",
       "updatedAt": "2026-12-03T23:56:53Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-144292",
       "severity": "HIGH",
@@ -2935,7 +2935,7 @@
       "publishedAt": "2026-12-03T23:55:28Z",
       "updatedAt": "2026-12-03T23:55:28Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142592",
       "severity": "HIGH",
@@ -2954,7 +2954,7 @@
       "publishedAt": "2026-12-03T23:54:47Z",
       "updatedAt": "2026-12-03T23:54:48Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142591",
       "severity": "MEDIUM",
@@ -2973,7 +2973,7 @@
       "publishedAt": "2026-12-03T23:53:37Z",
       "updatedAt": "2026-12-03T23:53:38Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": null,
       "severity": "MEDIUM",
@@ -2992,7 +2992,7 @@
       "publishedAt": "2026-12-03T23:44:42Z",
       "updatedAt": "2026-12-03T23:44:43Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142593",
       "severity": "MEDIUM",
@@ -3047,7 +3047,7 @@
       "publishedAt": "2026-12-03T23:03:14Z",
       "updatedAt": "2026-12-03T23:03:14Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142622",
       "severity": "LOW",
@@ -3066,7 +3066,7 @@
       "publishedAt": "2026-12-03T23:00:40Z",
       "updatedAt": "2026-12-03T23:00:40Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142637",
       "severity": "MEDIUM",
@@ -3085,7 +3085,7 @@
       "publishedAt": "2026-12-03T22:59:52Z",
       "updatedAt": "2026-12-03T22:59:53Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-74870",
       "severity": "LOW",
@@ -3104,7 +3104,7 @@
       "publishedAt": "2026-12-03T22:52:57Z",
       "updatedAt": "2026-12-03T22:52:58Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-74871",
       "severity": "MEDIUM",
@@ -3123,7 +3123,7 @@
       "publishedAt": "2026-12-03T22:32:00Z",
       "updatedAt": "2026-12-03T22:32:00Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-91111",
       "severity": "MEDIUM",
@@ -3142,7 +3142,7 @@
       "publishedAt": "2026-12-03T22:25:48Z",
       "updatedAt": "2026-12-03T22:25:49Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-91110",
       "severity": "MEDIUM",
@@ -3197,7 +3197,7 @@
       "publishedAt": "2026-12-03T22:05:47Z",
       "updatedAt": "2026-12-03T22:05:49Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-88992",
       "severity": "MEDIUM",
@@ -3234,7 +3234,7 @@
       "publishedAt": "2026-12-03T21:32:59Z",
       "updatedAt": "2026-12-03T21:33:02Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": null,
       "severity": "MEDIUM",
@@ -3253,7 +3253,7 @@
       "publishedAt": "2026-12-03T21:31:42Z",
       "updatedAt": "2026-12-03T21:31:42Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": null,
       "severity": "MEDIUM",
@@ -3272,7 +3272,7 @@
       "publishedAt": "2026-12-03T21:08:03Z",
       "updatedAt": "2026-12-03T21:09:21Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142644",
       "severity": "MEDIUM",
@@ -3345,7 +3345,7 @@
       "publishedAt": "2026-12-03T18:54:45Z",
       "updatedAt": "2026-12-03T18:54:46Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142649",
       "severity": "MEDIUM",
@@ -3364,7 +3364,7 @@
       "publishedAt": "2026-12-03T18:54:21Z",
       "updatedAt": "2026-12-03T18:54:25Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142643",
       "severity": "MEDIUM",
@@ -3401,7 +3401,7 @@
       "publishedAt": "2026-12-03T18:53:55Z",
       "updatedAt": "2026-12-03T18:53:56Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142624",
       "severity": "MEDIUM",
@@ -3420,7 +3420,7 @@
       "publishedAt": "2026-12-03T18:53:09Z",
       "updatedAt": "2026-12-03T18:53:09Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142623",
       "severity": "MEDIUM",
@@ -3439,7 +3439,7 @@
       "publishedAt": "2026-12-03T18:52:18Z",
       "updatedAt": "2026-12-03T18:52:19Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142642",
       "severity": "MEDIUM",
@@ -3458,7 +3458,7 @@
       "publishedAt": "2026-12-03T18:50:55Z",
       "updatedAt": "2026-12-03T18:50:59Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142641",
       "severity": "MEDIUM",
@@ -3477,7 +3477,7 @@
       "publishedAt": "2026-12-03T18:45:06Z",
       "updatedAt": "2026-12-03T18:45:07Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142638",
       "severity": "MEDIUM",
@@ -3496,7 +3496,7 @@
       "publishedAt": "2026-12-03T18:42:12Z",
       "updatedAt": "2026-12-03T18:42:13Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142648",
       "severity": "MEDIUM",
@@ -3515,7 +3515,7 @@
       "publishedAt": "2026-12-03T18:23:43Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -3533,7 +3533,7 @@
       "publishedAt": "2026-12-03T18:20:42Z",
       "updatedAt": "2026-12-03T18:20:44Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142625",
       "severity": "MEDIUM",
@@ -3552,7 +3552,7 @@
       "publishedAt": "2026-12-03T18:19:30Z",
       "updatedAt": "2026-12-03T18:19:34Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142650",
       "severity": "MEDIUM",
@@ -3571,7 +3571,7 @@
       "publishedAt": "2026-12-03T18:17:54Z",
       "updatedAt": "2026-12-03T18:17:58Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142635",
       "severity": "MEDIUM",
@@ -3590,7 +3590,7 @@
       "publishedAt": "2026-12-03T18:16:35Z",
       "updatedAt": "2026-12-03T18:16:38Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142626",
       "severity": "LOW",
@@ -3609,7 +3609,7 @@
       "publishedAt": "2026-12-03T18:09:33Z",
       "updatedAt": "2026-12-03T18:09:37Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142634",
       "severity": "MEDIUM",
@@ -3628,7 +3628,7 @@
       "publishedAt": "2026-12-03T18:08:58Z",
       "updatedAt": "2026-12-03T18:09:01Z",
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T08:24:42Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "GitHub-reviewed public advisory; check affected versions and vendor guidance",
       "cveId": "CVE-2026-142636",
       "severity": "MEDIUM",
@@ -3742,7 +3742,7 @@
       "publishedAt": "2026-12-03T17:45:35Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -3760,7 +3760,7 @@
       "publishedAt": "2026-12-03T17:43:10Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -3816,7 +3816,7 @@
       "publishedAt": "2026-12-03T17:24:41Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -3871,7 +3871,7 @@
       "publishedAt": "2026-12-03T17:04:49Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4033,7 +4033,7 @@
       "publishedAt": "2026-12-03T14:13:09Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4069,7 +4069,7 @@
       "publishedAt": "2026-12-03T12:34:55Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4087,7 +4087,7 @@
       "publishedAt": "2026-12-03T12:03:32Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4141,7 +4141,7 @@
       "publishedAt": "2026-12-03T09:33:45Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4177,7 +4177,7 @@
       "publishedAt": "2026-12-03T08:56:46Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4213,7 +4213,7 @@
       "publishedAt": "2026-12-03T07:03:36Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4231,7 +4231,7 @@
       "publishedAt": "2026-12-03T06:44:42Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4249,7 +4249,7 @@
       "publishedAt": "2026-12-03T05:44:47Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4628,7 +4628,7 @@
       "publishedAt": "2026-12-03T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T08:08:16Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-87887",
       "dateAdded": "2026-12-03",
@@ -5135,7 +5135,7 @@
       "publishedAt": "2026-12-02T15:30:43Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -5153,7 +5153,7 @@
       "publishedAt": "2026-12-02T14:57:04Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -5171,7 +5171,7 @@
       "publishedAt": "2026-12-02T13:30:23Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -5225,7 +5225,7 @@
       "publishedAt": "2026-12-02T11:30:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -5261,7 +5261,7 @@
       "publishedAt": "2026-12-02T09:26:17Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -5297,7 +5297,7 @@
       "publishedAt": "2026-12-02T06:22:12Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-03T08:13:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -6925,7 +6925,7 @@
       "publishedAt": "2026-12-01T16:50:26Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -6943,7 +6943,7 @@
       "publishedAt": "2026-12-01T16:31:45Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -6979,7 +6979,7 @@
       "publishedAt": "2026-12-01T15:40:23Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7051,7 +7051,7 @@
       "publishedAt": "2026-12-01T12:36:27Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7087,7 +7087,7 @@
       "publishedAt": "2026-12-01T11:33:30Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7123,7 +7123,7 @@
       "publishedAt": "2026-12-01T10:23:27Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7141,7 +7141,7 @@
       "publishedAt": "2026-12-01T09:37:01Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7159,7 +7159,7 @@
       "publishedAt": "2026-12-01T07:38:25Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7195,7 +7195,7 @@
       "publishedAt": "2026-12-01T06:26:48Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7213,7 +7213,7 @@
       "publishedAt": "2026-12-01T06:20:22Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7231,7 +7231,7 @@
       "publishedAt": "2026-12-01T05:27:31Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7249,7 +7249,7 @@
       "publishedAt": "2026-12-01T05:10:24Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -7381,7 +7381,7 @@
       "publishedAt": "2026-12-01T02:29:47Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-02T03:31:13Z",
-      "lastSeenAt": "2026-12-05T20:52:58Z",
+      "lastSeenAt": "2026-12-06T08:08:45Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
