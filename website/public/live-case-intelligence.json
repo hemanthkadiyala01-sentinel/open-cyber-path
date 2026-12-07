@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:18:12Z",
+  "generatedAt": "2026-12-07T13:37:05Z",
   "freshnessPolicy": "Scheduled source check every three hours when the workflow is enabled on the default branch. Publication time is from the source where supplied. Feed errors are shown; source reporting does not prove local exposure.",
   "safetyNotice": "This feed reports public cybersecurity incidents, advisories and exploited-vulnerability signals. Selecting a card starts a defensive drill with synthetic records; it never probes an affected target.",
   "sources": [
@@ -34,7 +34,7 @@
       "url": "https://thehackernews.com/",
       "description": "Independent global cybersecurity reporting; verify claims against primary disclosures where available",
       "status": "ok",
-      "itemCount": 47
+      "itemCount": 46
     },
     {
       "id": "ncsc-uk",
@@ -80,6 +80,110 @@
     }
   ],
   "items": [
+    {
+      "id": "therecord-battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-productio",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+      "publishedAt": "2026-12-07T13:00:00Z",
+      "url": "https://therecord.media/lg-energy-cyberattack-factories",
+      "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "publishedAt": "2026-12-07T12:21:42Z",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-nrg-energy-discloses-data-breach-exposing-customer-information",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "publishedAt": "2026-12-07T11:18:27Z",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "third-party-breach",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "publishedAt": "2026-12-07T09:34:17Z",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "publishedAt": "2026-12-07T08:30:41Z",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-patchwork-hackers-target-123-organizations-in-espionage-campaigns-using-badnews-backdoor",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "publishedAt": "2026-12-07T08:28:10Z",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-new-microsoft-exchange-zero-day-cve-2026-145693-under-active-attack-with-no-patch-availabl",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "publishedAt": "2026-12-07T06:16:21Z",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-no-patch-planned",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "publishedAt": "2026-12-07T05:42:14Z",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
     {
       "id": "bleepingcomputer-artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
       "sourceId": "bleepingcomputer",
@@ -263,19 +367,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "bleepingcomputer-google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "publishedAt": "2026-12-04T18:09:49Z",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "certificate-compromise",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "therecord-doordash-says-ai-tools-used-to-steal-user-data",
       "sourceId": "therecord",
       "publisher": "The Record",
@@ -302,19 +393,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "bleepingcomputer-vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "publishedAt": "2026-12-04T15:00:10Z",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "ai-agent",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "therecord-texas-investigating-cyberattack-on-state-environmental-agency",
       "sourceId": "therecord",
       "publisher": "The Record",
@@ -324,45 +402,6 @@
       "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-hackers-use-820-youtube-videos-to-spread-roblox-themed-malware",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "publishedAt": "2026-12-04T14:15:23Z",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "malware-ransomware",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "therecord-polish-public-health-institute-restricts-it-access-after-cyber-incident",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "Polish public health institute restricts IT access after cyber incident",
-      "publishedAt": "2026-12-04T14:13:00Z",
-      "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-      "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "vulnerability",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-openemr-healthcare-software-bugs-exploited-for-credential-theft",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "publishedAt": "2026-12-04T13:05:24Z",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "identity-cloud",
       "confidence": "reported",
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
@@ -937,58 +976,6 @@
       "publishedAt": "2026-12-01T02:29:47Z",
       "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
       "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "thehackernews-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "publishedAt": "2026-11-30T17:53:41Z",
-      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "thehackernews-greedyrat-botnet-turns-hijacked-android-tv-boxes-into-cash-via-legitimate-bandwidth-sharin",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "publishedAt": "2026-11-30T16:38:52Z",
-      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "malware-ransomware",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "thehackernews-easydns-breach-exposes-customer-aws-keys-and-mail-password-hashes-with-key-misuse-reported",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "publishedAt": "2026-11-30T16:02:56Z",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "thehackernews-weekly-recap-1password-breach-iphone-attacks-drupal-exploits-and-the-encryption-backdoor-b",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "publishedAt": "2026-11-30T15:16:38Z",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "generic",
       "confidence": "reported",
@@ -1679,6 +1666,19 @@
       "caseType": "vulnerability",
       "confidence": "official-advisory",
       "sourceStatus": "Listed by CERT-In as CIAD-2026-0054; details must be checked in the linked notice"
+    },
+    {
+      "id": "certin-ciad-2026-0053",
+      "sourceId": "cert-in",
+      "publisher": "CERT-In",
+      "title": "Compromise of LiteLLM PyPI Package and Docker Images",
+      "publishedAt": "2026-10-23T00:00:00Z",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0053",
+      "summary": "Official CERT-In advisory. Review the linked notice for exact affected products, exploitation context, and vendor-approved mitigation; do not assume every installation is affected.",
+      "signalType": "Official security advisory",
+      "caseType": "dependency-compromise",
+      "confidence": "official-advisory",
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0053; details must be checked in the linked notice"
     }
   ]
 }
