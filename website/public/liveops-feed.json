@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedMode": "automated-refresh",
-  "generatedAt": "2026-12-16T08:37:24Z",
+  "generatedAt": "2026-12-16T21:06:57Z",
   "scheduleHours": 6,
   "privacyPolicy": "Public feed intentionally omits individual reporter and submitter identity fields. Source organisations and source references are retained for traceability.",
   "sources": [
@@ -12,8 +12,8 @@
       "kind": "Government advisory listing",
       "status": "ok",
       "itemsSeen": 15,
-      "lastAttemptAt": "2026-12-16T08:37:24Z",
-      "lastSuccessAt": "2026-12-16T08:37:24Z",
+      "lastAttemptAt": "2026-12-16T21:06:57Z",
+      "lastSuccessAt": "2026-12-16T21:06:57Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "message": "Retrieved 15 public records; individual reporter identities are not published."
@@ -25,8 +25,8 @@
       "kind": "Known-exploited vulnerability catalogue",
       "status": "ok",
       "itemsSeen": 100,
-      "lastAttemptAt": "2026-12-16T08:37:24Z",
-      "lastSuccessAt": "2026-12-16T08:37:24Z",
+      "lastAttemptAt": "2026-12-16T21:06:57Z",
+      "lastSuccessAt": "2026-12-16T21:06:57Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "message": "Retrieved 100 public records; individual reporter identities are not published."
@@ -38,8 +38,8 @@
       "kind": "Public reviewed security advisories",
       "status": "ok",
       "itemsSeen": 100,
-      "lastAttemptAt": "2026-12-16T08:37:24Z",
-      "lastSuccessAt": "2026-12-16T08:37:24Z",
+      "lastAttemptAt": "2026-12-16T21:06:57Z",
+      "lastSuccessAt": "2026-12-16T21:06:57Z",
       "lastFailureAt": "2026-12-12T09:38:57Z",
       "consecutiveFailures": 0,
       "message": "Retrieved 100 public records; individual reporter identities are not published."
@@ -51,8 +51,8 @@
       "kind": "Distribution security advisories",
       "status": "ok",
       "itemsSeen": 30,
-      "lastAttemptAt": "2026-12-16T08:37:24Z",
-      "lastSuccessAt": "2026-12-16T08:37:24Z",
+      "lastAttemptAt": "2026-12-16T21:06:57Z",
+      "lastSuccessAt": "2026-12-16T21:06:57Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "message": "Retrieved 30 public records; individual reporter identities are not published."
@@ -62,16 +62,206 @@
       "name": "GitHub Public Issues & Fix Signals",
       "url": "https://docs.github.com/en/rest/search/search#search-issues-and-pull-requests",
       "kind": "Public issue and fix candidates (unverified until reviewed)",
-      "status": "ok",
+      "status": "error",
       "itemsSeen": 100,
-      "lastAttemptAt": "2026-12-16T08:37:24Z",
+      "lastAttemptAt": "2026-12-16T21:06:57Z",
       "lastSuccessAt": "2026-12-16T08:37:24Z",
-      "lastFailureAt": "2026-11-07T21:53:46Z",
-      "consecutiveFailures": 0,
-      "message": "Retrieved 100 public records; individual reporter identities are not published."
+      "lastFailureAt": "2026-12-16T21:06:57Z",
+      "consecutiveFailures": 1,
+      "message": "Refresh failed: HTTPError: HTTP Error 504: Gateway Timeout Previous records were retained."
     }
   ],
   "items": [
+    {
+      "id": "github:GHSA-2vh9-42vm-xmv2",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-2vh9-42vm-xmv2",
+      "reference": "CVE-2025-66455",
+      "title": "LMDeploy has Remote Code Execution by Pickle Deserialization via handle_zmq_recv in lmdeploy/lmdeploy/pytorch/disagg/conn/engine_conn.py",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-09-18T17:03:56Z",
+      "updatedAt": "2026-12-16T20:17:46Z",
+      "severity": "critical",
+      "category": "Package security · pip",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "a5eb8aa3d85d7bc3b0aa562d9fb95ac712111f410e50801c1d91242e0e8975d6",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "github:GHSA-988f-c54m-f8jj",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-988f-c54m-f8jj",
+      "reference": "CVE-2026-90436",
+      "title": "Apache Axis 1.x: Unauthenticated SOAP faults can trigger remote code execution",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-11-06T18:35:15Z",
+      "updatedAt": "2026-12-16T19:37:59Z",
+      "severity": "critical",
+      "category": "Package security · maven",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "e10e9643d9b8248ce35d37cee584f4f9abab37c1f2cee3d5270840a817bb6684",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "github:GHSA-xxrm-3f86-v97j",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-xxrm-3f86-v97j",
+      "reference": "CVE-2026-61500",
+      "title": "Rejetto HFS: Predictable session signing enables remote code execution",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-07-13T18:30:54Z",
+      "updatedAt": "2026-12-16T19:29:09Z",
+      "severity": "critical",
+      "category": "Package security · npm",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "3dc2e6ab3d8c20dcd9e0a3dd0c7d819f05f5c163029d9222c2c4097b4cc88d62",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "github:GHSA-v267-gpq6-pvhv",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+      "reference": "CVE-2026-59719",
+      "title": "vllm: Oversized images can exhaust server memory and disrupt service",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-12-16T18:30:48Z",
+      "updatedAt": "2026-12-16T18:30:51Z",
+      "severity": "high",
+      "category": "Package security · pip",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "0518b6dbb8c509414471fb34433075ad5f7c81e2a56a29f73904b887c858ef32",
+      "status": "NEW"
+    },
+    {
+      "id": "github:GHSA-984c-w4rc-mv87",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+      "reference": "CVE-2026-59718",
+      "title": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-12-16T18:29:17Z",
+      "updatedAt": "2026-12-16T18:29:20Z",
+      "severity": "medium",
+      "category": "Package security · pip",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "efc06bef4e9a2c2c99ee25201d3ffdfaee3ca8ae43463a6f0b72521748d8ae86",
+      "status": "NEW"
+    },
+    {
+      "id": "github:GHSA-jrxx-w2m8-5hf5",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+      "reference": "CVE-2026-69209",
+      "title": "http4s: Unbounded WebSocket message buffering enables denial of service",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-12-16T18:24:14Z",
+      "updatedAt": "2026-12-16T18:24:17Z",
+      "severity": "high",
+      "category": "Package security · maven",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "000af65a75b2997ccb2cf338879affba613b8878ae2ef355266c220ef8354d79",
+      "status": "NEW"
+    },
+    {
+      "id": "github:GHSA-p4f5-76q4-ffq7",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+      "reference": "CVE-2026-140097",
+      "title": "Vite: Network-exposed development server permits remote code execution",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-12-16T17:26:37Z",
+      "updatedAt": "2026-12-16T17:26:42Z",
+      "severity": "critical",
+      "category": "Package security · npm",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "eadfb36001626e9b69d7c012ebfafc7ca5889197ca9b3ec4f5947ae6eae47c7d",
+      "status": "NEW"
+    },
+    {
+      "id": "github:GHSA-8cqv-vvq2-6p8c",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-8cqv-vvq2-6p8c",
+      "reference": "GHSA-8cqv-vvq2-6p8c",
+      "title": "Duplicate Advisory: Mistune: Path Traversal and XSS in Include directive",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-10-22T21:32:36Z",
+      "updatedAt": "2026-12-16T14:54:57Z",
+      "severity": "high",
+      "category": "Package security · pip",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "0ff52d92a6000443fbfb6157ecc7f0a71a2247422bb4c238040e5fffadd696c8",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "github:GHSA-h7ww-273w-6cm8",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-h7ww-273w-6cm8",
+      "reference": "CVE-2026-115355",
+      "title": "Mistune: Path Traversal and XSS in Include directive",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-10-23T20:46:47Z",
+      "updatedAt": "2026-12-16T14:54:45Z",
+      "severity": "high",
+      "category": "Package security · pip",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "ea27579949430489062f678ac063f7c4876423a8db99e0a210389f552bf9aecd",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "github:GHSA-qrpv-q767-xqq2",
+      "sourceId": "github-advisories",
+      "sourceName": "GitHub Global Security Advisories",
+      "sourceUrl": "https://github.com/advisories/GHSA-qrpv-q767-xqq2",
+      "reference": "CVE-2026-55255",
+      "title": "Langflow: IDOR Vulnerability in `/api/v1/responses` Endpoint Allows Authenticated Attackers to Access Another User's Flow",
+      "summary": "Public GitHub-reviewed advisory metadata. Open the official advisory for affected versions and mitigation details; reporter identity is not replicated in this feed.",
+      "publishedAt": "2026-06-19T21:16:46Z",
+      "updatedAt": "2026-12-16T12:22:24Z",
+      "severity": "high",
+      "category": "Package security · pip",
+      "confidence": "Public GitHub-reviewed advisory",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "173330f12292313ee04cb63a1a006f4cdb17f09d49f059fe507310b63c15c9da",
+      "status": "ACTIVE"
+    },
     {
       "id": "github-signal:c8d2605d75188c7f0a",
       "sourceId": "github-signals",
@@ -374,7 +564,7 @@
       "lastSeenAt": "2026-12-16T08:37:24Z",
       "isKEV": false,
       "contentHash": "d3e61fa41d22f0ad03272afb45e2dac863865cf646ae4e6040956372ffbf70b2",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:c269c24a8d4b2947b3",
@@ -412,7 +602,7 @@
       "lastSeenAt": "2026-12-16T08:37:24Z",
       "isKEV": false,
       "contentHash": "ad29119dfe403ae52e6305b57c3395472eedc5279374c222fdafcb0f4ea6fa79",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:ae79869923f35ba533",
@@ -488,7 +678,7 @@
       "lastSeenAt": "2026-12-16T08:37:24Z",
       "isKEV": false,
       "contentHash": "3847793e05be92c60fa69bc4015b5713255b568f04ca6fe42be2649e7845f2cf",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:4f90259956f7fff5d5",
@@ -507,7 +697,7 @@
       "lastSeenAt": "2026-12-16T08:37:24Z",
       "isKEV": false,
       "contentHash": "d96622e049cb7fdd30faa43cc9a16bd230924c3faf3a653845479de8bf1fba01",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:f60ff7665493745331",
@@ -735,7 +925,7 @@
       "lastSeenAt": "2026-12-16T08:37:24Z",
       "isKEV": false,
       "contentHash": "5c3d18811f913ef25596ea3b2b73a5a3eb2b67a54398fb487be8f927a30f7cc8",
-      "status": "UPDATED"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:c14627f264ad42f251",
@@ -1419,7 +1609,7 @@
       "lastSeenAt": "2026-12-16T08:37:24Z",
       "isKEV": false,
       "contentHash": "edd337f67ebdef7ee23a1b0e01df3a168c8b3432654022da8f3b0cc8ef426151",
-      "status": "UPDATED"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:1458c92828dc67d9d7",
@@ -1495,7 +1685,7 @@
       "lastSeenAt": "2026-12-16T08:37:24Z",
       "isKEV": false,
       "contentHash": "ad24955cb4c010bb5376f65a91fed050805937a031d0d5752633a228a5be3889",
-      "status": "UPDATED"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:535bbffd9b37804d98",
@@ -1951,7 +2141,7 @@
       "lastSeenAt": "2026-12-16T08:37:24Z",
       "isKEV": false,
       "contentHash": "dd1e17becbc7e81b138bbd212be503295fedc3a26d53b37747a63e7b202b4c21",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:e5db537b3f2323f815",
@@ -1973,6 +2163,44 @@
       "status": "NEW"
     },
     {
+      "id": "debian:dsa-6717-1",
+      "sourceId": "debian",
+      "sourceName": "Debian Security Advisories",
+      "sourceUrl": "https://lists.debian.org/debian-security-announce/2026/msg00640.html",
+      "reference": "DSA-6717-1",
+      "title": "DSA-6717-1 puppetserver - security update",
+      "summary": "Public Debian security advisory. Open the original notice to review the affected package, fixed versions and distribution-specific guidance.",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "updatedAt": "2026-12-16T00:00:00Z",
+      "severity": "See original advisory",
+      "category": "Distribution security update",
+      "confidence": "Official Debian security feed",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "088a48588639b459643ac5278a8889dc317af1187bf9c466325c63ecd157d54e",
+      "status": "NEW"
+    },
+    {
+      "id": "debian:dsa-6716-1",
+      "sourceId": "debian",
+      "sourceName": "Debian Security Advisories",
+      "sourceUrl": "https://lists.debian.org/debian-security-announce/2026/msg00639.html",
+      "reference": "DSA-6716-1",
+      "title": "DSA-6716-1 linux - security update",
+      "summary": "Public Debian security advisory. Open the original notice to review the affected package, fixed versions and distribution-specific guidance.",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "updatedAt": "2026-12-16T00:00:00Z",
+      "severity": "See original advisory",
+      "category": "Distribution security update",
+      "confidence": "Official Debian security feed",
+      "firstSeenAt": "2026-12-16T21:06:57Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
+      "isKEV": false,
+      "contentHash": "89802564c0a1da058d4deb369a0669a8efe8d60584f7f361fe21f4189909165f",
+      "status": "NEW"
+    },
+    {
       "id": "github:GHSA-f9m7-vc86-p6jj",
       "sourceId": "github-advisories",
       "sourceName": "GitHub Global Security Advisories",
@@ -1986,7 +2214,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "b09a1283f0f5d82fd0526181419a6f1fcde726e1ed8db7c11dfa0196714052ea",
       "status": "ACTIVE"
@@ -2005,7 +2233,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "694a8caeddf0bc2eb490b3d128e4405cb2f77dc06393bf842a9b3ef6cf42b4a4",
       "status": "NEW"
@@ -2024,7 +2252,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "00a150a27dac70bf9e53753f0feaa1165f356b1406ce98412a9ca762bd9474f0",
       "status": "NEW"
@@ -2043,7 +2271,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "491c70d1932f440b1fbb9b0fb8e69d30923ed8fc1ebb98b832d9116d0466cb45",
       "status": "NEW"
@@ -2062,7 +2290,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "fa52d1bed123807a59985ffb041e255382e1b1aaf506cea530896f10e79df588",
       "status": "ACTIVE"
@@ -2081,7 +2309,7 @@
       "category": "Package security · erlang",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "9dbd36607a326722925b091e3c9262aa1326b5b10c495b3aaee6991e7cd56dfe",
       "status": "NEW"
@@ -2100,7 +2328,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "aa6454dbe59d73e24e5b5539b2ffe1f9ded3533da695c1c6fcbfb3a06cfc3f6f",
       "status": "ACTIVE"
@@ -2119,7 +2347,7 @@
       "category": "Package security · swift",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "4ba12f9baf85aa12f4a0719be92dbdab89814ad45ae1d5eb8404551852c7ccb9",
       "status": "ACTIVE"
@@ -2138,7 +2366,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "0261bb58489242e1e4d81da962ee10ea83a55071d3a1296a930b926d24ac17fa",
       "status": "ACTIVE"
@@ -2157,7 +2385,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "79fd5304eaf0c0d3684f04c6291b8bbdbd616cd3975d1276abaf595a40d213cc",
       "status": "ACTIVE"
@@ -2176,7 +2404,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "dda20e15030372ebe14c80e282df45c04aefda2cace42a03a9ea1a830d9a523d",
       "status": "ACTIVE"
@@ -2195,7 +2423,7 @@
       "category": "Package security · erlang",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "f9ba5b2dc2d3be86b5c4ccfeacc3b73b12029caff9fd05243f9e4fe09eca7996",
       "status": "NEW"
@@ -2214,7 +2442,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "0403f1653447d30007bb1048b2f38795829d413d4eb326cf0cf89db3ad7742e0",
       "status": "ACTIVE"
@@ -2233,7 +2461,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "98e96b1a9bec1ef98e227044d1d1d7ec167ef7b26e06320794b74761c606a0e9",
       "status": "NEW"
@@ -2252,7 +2480,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "dbb0a04a9fd17293d578bbfe295b0100e548fba83c5160a2241f912bed72543c",
       "status": "NEW"
@@ -2271,7 +2499,7 @@
       "category": "Package security · erlang",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "6287b1f20f726e81e7280331531037612f185b54d3d20abfbfbf7d35eb251d8d",
       "status": "NEW"
@@ -2290,7 +2518,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "2a576bc6a7166cb0b4b3d4dd2d1bb32cb5185a1e372625eaa9cba56a2e2e20aa",
       "status": "ACTIVE"
@@ -2730,7 +2958,7 @@
       "lastSeenAt": "2026-12-15T13:58:43Z",
       "isKEV": false,
       "contentHash": "8994358ead1ca4dbe60fde2f35914403f2937d4fb5b2d844a6e4088cf574eb67",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:00008a2d3816a9bbc2",
@@ -2920,7 +3148,7 @@
       "lastSeenAt": "2026-12-15T13:58:43Z",
       "isKEV": false,
       "contentHash": "229cb4afe58b87bc068f554cc0c18b128a9e4e8bcb2f9aef10a34f1cd4e8ed76",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:b13cad572b296e3b77",
@@ -4171,7 +4399,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "0e6d038292241989fc3eeabfa5555ea98ee9fe4736e67e9b310af4d2011eeaba",
       "status": "ACTIVE"
@@ -4190,7 +4418,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "c4c87886699457ff67c850c5d942202af65c29531390b2cd5dc0119860ff72d1",
       "status": "NEW"
@@ -4209,7 +4437,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-16T08:37:24Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "478c7477b8d8e29cd53d5f293c0458265d7b35f2b740c70a93498e8fe25d0df2",
       "status": "NEW"
@@ -4228,7 +4456,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "6e66f42654cb89f50b4a4cb3fdeae733a79143eaed03c082f2fa95136fcb7e60",
       "status": "NEW"
@@ -4247,7 +4475,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "06cbd7ee12c9dec8f03a53786ae9226448d9cedd69a678437d23665c25059140",
       "status": "NEW"
@@ -4266,7 +4494,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "51a1c379c3cf60926015d6558aa4a165f814c6e27cb4e7a2cf7de942f8fbf927",
       "status": "ACTIVE"
@@ -4285,7 +4513,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "cb11ce22142bf4a079d904085e62feb7cca22f831e5885ffa04be87766adef56",
       "status": "ACTIVE"
@@ -4304,7 +4532,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "74ffd453b568f07d8cb2b0b643bda3e7c350b533bfcce8590ea02d63373948bf",
       "status": "ACTIVE"
@@ -4323,7 +4551,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "5f77a40f69b1b3fe0059951e2c8e2e94858bb69befeaa3c154c80fa413ea649d",
       "status": "ACTIVE"
@@ -4342,7 +4570,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "e25bf9d43d1333499ff2c5ff81966aa2c28ebe5c8eb5495caf85597549cc2a12",
       "status": "ACTIVE"
@@ -4361,7 +4589,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "8795d8b46483cc6929b56fe40fb5086f13743137a5f38194ae5efe7f0af09623",
       "status": "ACTIVE"
@@ -4380,7 +4608,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "f970e342c5d36547886e5718db1bafd8ef4e6d170cba682ce7376c9ab3e864d9",
       "status": "ACTIVE"
@@ -4399,7 +4627,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "21e569f7914c0705522e50562df3dcc3adac4bbbce88c579d99c0c0445f3a422",
       "status": "ACTIVE"
@@ -4418,7 +4646,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "5ea22b14b22708b6f911e4982e9f7b082ffd4cefd21247b5dbfced77a19cc5c7",
       "status": "NEW"
@@ -4437,7 +4665,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "2da8eb78b7fd0213f55cf12740a2c48730598b8063e2bc3c843442183ae5b4b6",
       "status": "NEW"
@@ -4456,7 +4684,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "75d86f17907087118e5fe8d9b37d22b3cc7826d3ea89e14f9cc1d284c6c1936f",
       "status": "ACTIVE"
@@ -4475,7 +4703,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "a6edea5fa108573de3157c4a4ac0dca5cbbf00c30cd35eb503ec533ee07d7e5d",
       "status": "NEW"
@@ -4494,7 +4722,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "60fee5886cdbb84a7b555732b319b0c4d9c61ac69ad40826fbacad28f500df8e",
       "status": "NEW"
@@ -4513,7 +4741,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "4bb8e420db8407a76616fc861927dd9e2fee166ade4d3ba0c7ba579e3cf51be5",
       "status": "NEW"
@@ -4532,7 +4760,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "02af27bf7ece41b9749fd6a68042811299e00113bba3002ad7df17628427baa5",
       "status": "ACTIVE"
@@ -4551,7 +4779,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "06fbdada806af1785478bc7583990bfbba87ba563e3c0c19cacdaefcf48ccc07",
       "status": "NEW"
@@ -4570,7 +4798,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "da898dfddbb4a095cc9b713c964e78baa9cddb4f63917a41810f90d01f7e1f10",
       "status": "NEW"
@@ -5751,7 +5979,7 @@
       "lastSeenAt": "2026-12-14T14:13:47Z",
       "isKEV": false,
       "contentHash": "c213bde9dc462048cfc8bd52526123a89db26dd32cf101972bc8c47cd39a8d8c",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:6c4806eb8783ca9b60",
@@ -6489,7 +6717,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "372cb1c8f9e82c4ca905f69f4937dba9e4f3d27bcd4e3032a1be996af85d7d8a",
       "status": "NEW"
@@ -6508,7 +6736,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-15T13:58:43Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "6805fc160153f1956c3a78326dbd7c4fd0799d687abe67f580a2bea5cb6771f9",
       "status": "NEW"
@@ -9380,7 +9608,7 @@
       "lastSeenAt": "2026-12-13T04:31:04Z",
       "isKEV": false,
       "contentHash": "2b00c638070dfa2ddec20b3aa4c301485afec39b5dfa683711bd5d407de48250",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:bee0987aaedee10a89",
@@ -10232,7 +10460,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-13T21:42:58Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "935ca8b6d4e97a5990721bd41829750fdac78abc6472d756b3c83748c7e8e29d",
       "status": "NEW"
@@ -10251,7 +10479,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-13T21:42:58Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "c5df1639926340a897ff488ad4a994110f7b7c8dc138581071ee07a3e0d9af26",
       "status": "NEW"
@@ -10270,7 +10498,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-14T14:13:47Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "6bd7cfc8611d36e677a69ab341e2c56bc3488066a3d81abe0f66e2ad374d365b",
       "status": "NEW"
@@ -10289,7 +10517,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-14T14:13:47Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "772decebfc240fcf0901690a3fed64e1d48875faf6459ad0aaf179b9462be59a",
       "status": "NEW"
@@ -12132,7 +12360,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "8fb29ab86b7dea2b1c19889dc904185995a9229ddbd1c13fa933d8e3604f38d6",
       "status": "NEW"
@@ -12151,7 +12379,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "843f858d4f07cd70d2428e39d90b9ec69f65bf9e409bf80577b6c9eb6ec1abd5",
       "status": "NEW"
@@ -12170,7 +12398,7 @@
       "category": "Package security · swift",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "372e1cddb993671959fb239d47e64eb503b948f4c8a726f14445509611d07a39",
       "status": "NEW"
@@ -12189,7 +12417,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "b6e2988a2ea588f738156882fcd9ed9bc8120801bfdb3b85dcb80ee6d2c173f8",
       "status": "ACTIVE"
@@ -12208,7 +12436,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "8241da406a2089fec82e1ea54f91b8641e03d6b4f81fa68a77738841cba73a54",
       "status": "ACTIVE"
@@ -12227,7 +12455,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "55fb0c9b3df8a43d8ae43a44942e95de32550651ca8ce32ad662a9bc3ab40c03",
       "status": "ACTIVE"
@@ -12246,7 +12474,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "743a7d0cabc6c1c48b376c9898a91dae1242eda962313026409aea692a931b0b",
       "status": "ACTIVE"
@@ -12265,7 +12493,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "f004672555b658540fc04067a284e231dfb3c018efd2af393dc3f5f8a4c44f99",
       "status": "ACTIVE"
@@ -12284,7 +12512,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "085f1da28639b87d9c57fa9e213dfadd1da876bddb750eff88d118edf3755bdd",
       "status": "ACTIVE"
@@ -12303,7 +12531,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "5a51f2293cee24e6c87479a4e1d4b915dbecd766d76171d01db8c7c0798603d0",
       "status": "ACTIVE"
@@ -12322,7 +12550,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "bccc0ddb36cc1edd34fc377e75fe42a1cb6ec19c134f8d5d0ab1d8096c62e30e",
       "status": "ACTIVE"
@@ -12341,7 +12569,7 @@
       "category": "Package security · maven",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "ec837098fb15e21c8c7276184ca4d38e6bc4381ee504063fe57612614425e3d2",
       "status": "ACTIVE"
@@ -12360,7 +12588,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "170684b110d5c5d70c9c5dbad811e6823d50315743c27a30d21d10f9d9aadb9c",
       "status": "NEW"
@@ -12379,7 +12607,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "54150a473441fb273ceaf7807c17508aea311a700305b8a4cc0339a3c8d7dcb9",
       "status": "NEW"
@@ -12398,7 +12626,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "f67db9b1f58870ee6a9dacfaf322cabf27672a9c00c43943d7b39c9e4672571f",
       "status": "NEW"
@@ -12417,7 +12645,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "4a98e3757bbfed45619f66ed46eeff5fef5dcc890f0154abda74c2f9a5c9f982",
       "status": "ACTIVE"
@@ -12436,7 +12664,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "497191eb21b35baa252fc3cddabb1a111065abe787d3de6e5d4febd738080b18",
       "status": "ACTIVE"
@@ -12455,7 +12683,7 @@
       "category": "Package security · nuget",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "6a0d9b2c7e06d59ca9c82af0a1b9a8e74e4bcc5be85037bd721f94d04fba0667",
       "status": "NEW"
@@ -12474,7 +12702,7 @@
       "category": "Package security · nuget",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "7518a75a02e38607ecc145cc8f7b9024cbf2dbbf7af4fc0bfc6b947f4bb61c68",
       "status": "NEW"
@@ -12493,7 +12721,7 @@
       "category": "Package security · nuget",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "1cc30ef1c142a577f8b6bc18eb10a1e675534310bf92c3df2969c0df8ed0601f",
       "status": "NEW"
@@ -12512,7 +12740,7 @@
       "category": "Package security · nuget",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "8307003172acccec7f51e72a2f32430be5b6c43954af9ae7c58211ab787c584e",
       "status": "ACTIVE"
@@ -12531,7 +12759,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "bcdc6460b736c260e8529184b7ff89526487f3c7cf81e2bd8a28f7c633255c23",
       "status": "NEW"
@@ -12550,7 +12778,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "b2d278fd82be54e0fa4b3458b7091107414375f28e4af9ac9afab01325b0a8fa",
       "status": "NEW"
@@ -12569,7 +12797,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "9a379cd23a4f120fa9cd1c6c47afab533ce5d50543ba04644a82cddb365af0dd",
       "status": "NEW"
@@ -12588,7 +12816,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "a11067019747ebc9ebedd8a68b51d5e4905465e4e8b5ced36e08e21593ef2639",
       "status": "NEW"
@@ -12607,7 +12835,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "550099e8f6768cdedbe9664a7fc4ff573647439a4cbed342494181823f906dc8",
       "status": "NEW"
@@ -12626,7 +12854,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "b248e0a8d608f1bb1db95c90e2d567f994ffa54c08d64e8bfc2dacf1666abaec",
       "status": "NEW"
@@ -12645,7 +12873,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "be1f549e2a241144deb2825b65a0fd5d859b78bae0aa99a35c27ee9fe0b93a26",
       "status": "NEW"
@@ -12664,7 +12892,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-08T02:05:06Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "ea142a238f79db7430484c801708e5b7db8508c9672145e612c8021f85033c77",
       "status": "ACTIVE"
@@ -12683,7 +12911,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "b1fff7b43b1cd582c8978eb6ce8c789cea1933653abf8a97b3a0201c7f3f2ee1",
       "status": "NEW"
@@ -12702,7 +12930,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "860f4d15c4a30bd0d8a5b59d02501adba5b70435d919755b0aa46b2ba368bdf9",
       "status": "NEW"
@@ -12721,7 +12949,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "525a6a81f3d1c36b8b2fcfc746f507c053710ad4e870ffc2770609a6827b5d82",
       "status": "ACTIVE"
@@ -12740,7 +12968,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "47d8e13594a6e234ce1b9fe995b61240e92142259fa37f972a06e6bd8b17bbd0",
       "status": "NEW"
@@ -12759,7 +12987,7 @@
       "category": "Package security · nuget",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "56e2f7a998956d5249871cf015bc475b3118b161b249f84e82ec3d4ca4eabf9e",
       "status": "NEW"
@@ -12778,7 +13006,7 @@
       "category": "Package security · nuget",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "699b2fec6a1c45310278ae86f0f25bf2084451f7ad69a7714ee9e02453d0f558",
       "status": "NEW"
@@ -12797,7 +13025,7 @@
       "category": "Package security · nuget",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "61c695c0cdea8824f5f5dba7963babf2b284d87eda855769dd22e1b4ea351000",
       "status": "ACTIVE"
@@ -12816,7 +13044,7 @@
       "category": "Package security · nuget",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "28467ae3af454767e0b90cd7fe551b15bc6e8a72ea6599e8dd4116eabf6be41d",
       "status": "NEW"
@@ -12835,7 +13063,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "ee6acdcc2c1c279cb7824e524cf6652d6e63db190dbad35ceb49eeb9fa622afa",
       "status": "NEW"
@@ -12854,7 +13082,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "d71c55263f7cfe72d20c24dd81ddf0c7b64527a7404ada1f69e4431ad21e7036",
       "status": "NEW"
@@ -12873,7 +13101,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "3a9534260ad08349930239d201142ffc9697679ea9371268c5db479fb36b72aa",
       "status": "NEW"
@@ -12892,7 +13120,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "7800401d3690b6644aeaf25b8eef4694c1493c1c5ed017f8dff611f9bb0902a1",
       "status": "NEW"
@@ -12911,7 +13139,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "dbc156e9fada46a246d4074eb16dca76676f5512e71d1df3a4715abc67e543b4",
       "status": "NEW"
@@ -12930,7 +13158,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "2e0443914b25a99012b0d4ba731bec6f1fbb3b620a1f8b996a8b1b2543acbbff",
       "status": "ACTIVE"
@@ -12949,7 +13177,7 @@
       "category": "Package security · rust",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "a4bf8f07951f947770c271c5b2408816f582b28ae0b10cdac323c2ef391359c7",
       "status": "NEW"
@@ -12968,7 +13196,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "58afff18e21e82bb04ba9f16ab392c170602ff24c6089e8314b640d9d39d5922",
       "status": "NEW"
@@ -12987,7 +13215,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "64e121d6cbc4b5bda68b8c2e1d6177f51583c1ffe8f9ded55b3f0de4e84edf11",
       "status": "NEW"
@@ -13006,7 +13234,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "0c1b40508eba64af97cdabb2fd884d92dea895bf3de4de042392129c4bdb6cda",
       "status": "ACTIVE"
@@ -13025,7 +13253,7 @@
       "category": "Package security · npm",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "0cdb7c8c59a0b4e69772a5e53eb0fa734c8e611d71bb4db01199d1363d2e5000",
       "status": "NEW"
@@ -13044,7 +13272,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "64598791abab10952885efc0252c248def85ae5528b6306ae8dc4ab3419f585f",
       "status": "NEW"
@@ -13063,7 +13291,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "167b01ca3c9885d6272f949526c490b8d627c4981fee18b0256daa4bbfb9f352",
       "status": "NEW"
@@ -13082,7 +13310,7 @@
       "category": "Package security · composer",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "211232d5fcd38c10b624d7e06474d885900d010b97adb413bd97bb7773c30d17",
       "status": "NEW"
@@ -13101,7 +13329,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "c476845e24bad75bebcd0d7c78de7978a4a495334891aecdd3ef484b165f4372",
       "status": "NEW"
@@ -13120,7 +13348,7 @@
       "category": "Package security · go",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-13T04:31:04Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "2a68293d6dee82340235e7d1711d9de9c904e1c8784742ad3a54b9e92b205c5d",
       "status": "NEW"
@@ -13139,7 +13367,7 @@
       "category": "Package security · pip",
       "confidence": "Public GitHub-reviewed advisory",
       "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "aa2f4605ed05f9f7d3ba5e6fef0c7bba589639c36ac991574257d483e21fcabc",
       "status": "ACTIVE"
@@ -14054,7 +14282,7 @@
       "lastSeenAt": "2026-12-11T15:12:30Z",
       "isKEV": false,
       "contentHash": "4ad0aad74796a790bdcb63a014887540cedd00d549c08f314933cb6cdfae9f74",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:d0b243bc51501c7f00",
@@ -15590,7 +15818,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-12T09:38:57Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "2f97491669d3f28c9fb866b3999bbb5f373c5c8ed46114dabea691a48260a364",
       "status": "NEW"
@@ -15764,7 +15992,7 @@
       "lastSeenAt": "2026-12-10T22:52:10Z",
       "isKEV": false,
       "contentHash": "1d568202ab74ae962674dc894ef83405425462090436cebde4abc2b471dee08d",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:6aaee432a1bfd74ce2",
@@ -16657,7 +16885,7 @@
       "lastSeenAt": "2026-12-10T22:52:10Z",
       "isKEV": false,
       "contentHash": "40e98caa4a23c15de6c1ec1f84b4087a671c3d50b636ea811a75de08a104b467",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:80214bc677ed72f7a3",
@@ -16847,7 +17075,7 @@
       "lastSeenAt": "2026-12-10T22:52:10Z",
       "isKEV": false,
       "contentHash": "9ea56c677a14c9193e6fb03fe06104fd09e878b84436eceea54a6b0c8a48ebb8",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:b1138da7fd2621e964",
@@ -17493,7 +17721,7 @@
       "lastSeenAt": "2026-12-10T22:52:10Z",
       "isKEV": false,
       "contentHash": "ec0f1505eb7fb20e83fda6ab868207f81caf22012e25676cd29d8175105e397e",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:33fcc678f05003a25a",
@@ -18690,7 +18918,7 @@
       "lastSeenAt": "2026-12-10T03:09:11Z",
       "isKEV": false,
       "contentHash": "dd95f8c39187f5f76464104f4d9ae643fba7a2773394f093c697b0a3b887c932",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:bbcc07c52328a82b45",
@@ -20435,7 +20663,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-10T22:52:10Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "870d4b5d5fbe60b20412761e0dd621440a1a4359a163d5fb15427c4ca8a2f8ad",
       "status": "NEW"
@@ -20454,7 +20682,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-10T22:52:10Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "deb18a235e9a7fbc52cc324277ab51f0b4e732d5b22bb602f4364aa772a3bb9f",
       "status": "NEW"
@@ -20473,7 +20701,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-10T22:52:10Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "939a869d35c9aeccb607aa36bbe93bd7ea30e6b003786853925de8aa73556c3c",
       "status": "NEW"
@@ -20492,7 +20720,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-10T22:52:10Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "60bcd067419dc820b998bef7d714bcc3e20420551a98bc4fbb3ace98065994cd",
       "status": "NEW"
@@ -20511,7 +20739,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-11T15:12:30Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "510f82e5f7621aabed45885045344370fcf02164773912cb135f0647f99444b2",
       "status": "NEW"
@@ -20530,7 +20758,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-11T15:12:30Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "ac3554ac9bfd464ec0be683e7114b4c21eccc251ccad729615e56f3c74bcf60c",
       "status": "NEW"
@@ -20549,7 +20777,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-11T15:12:30Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "b450d5194cd4c46af8e580e67916070daeb824c11a0b54a8e0242ac145a25846",
       "status": "NEW"
@@ -20568,7 +20796,7 @@
       "category": "Distribution security update",
       "confidence": "Official Debian security feed",
       "firstSeenAt": "2026-12-11T15:12:30Z",
-      "lastSeenAt": "2026-12-16T08:37:24Z",
+      "lastSeenAt": "2026-12-16T21:06:57Z",
       "isKEV": false,
       "contentHash": "4f5ed1b4384899406c5403ef66e6535cfa32650960cace0b42a3a108deb79309",
       "status": "NEW"
@@ -21711,7 +21939,7 @@
       "lastSeenAt": "2026-12-10T03:09:11Z",
       "isKEV": false,
       "contentHash": "5e7fb60fadaed5d09226391e0a13bd3c0f8a9ae022a4726967856344fece8a69",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github:GHSA-45f2-5q3r-xgg6",
@@ -21730,7 +21958,7 @@
       "lastSeenAt": "2026-12-10T03:09:11Z",
       "isKEV": false,
       "contentHash": "e7e8d7666cf01ba6c5a9caa28b634fc533eef579c849dcd4a6a1988225bb663d",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github:GHSA-738m-7888-jfv8",
@@ -21749,7 +21977,7 @@
       "lastSeenAt": "2026-12-10T03:09:11Z",
       "isKEV": false,
       "contentHash": "f1fb516c034ece099bd7643d0fde2841c9411d918d124e8a351f3db4a5296a6a",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github:GHSA-6h9h-5c4r-fqgf",
@@ -21787,7 +22015,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "a66e3f142732fcfa81d1e92211bdb5846b6f0b63b36622f0ea16382803e75c8d",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:e70413258a02d278ef",
@@ -21825,7 +22053,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "3b8b7dc2cc6b38a8ff09f4517d52c01e627588b1edbe24ce2fe649025944416b",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:b32568f09514ae4709",
@@ -21844,7 +22072,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "5939f87520c60126d139e127036424fa470802f820b88bffa2604d662da7698b",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:1ecafd65c012954829",
@@ -21863,7 +22091,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "4402e98160488b0aa8a8e809f2a189d9f62544f484402c7b0af5a7db05fc7cb9",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:d34d3a98e789eed4e2",
@@ -21958,7 +22186,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "5c5d17ef40383dc48452b2848dc6054a432e91e27a6d3f17c8120dccefc5d66d",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:4bd3e4833d638f07bb",
@@ -21977,7 +22205,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "bd2eda4fe72a1a90632ce2945f1e8c66e0d8bd2493ed706553c2ba6133cd7026",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:c6fdecaf1f8e7d6869",
@@ -21996,7 +22224,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "0192e3dc3edc9fb80715c36b494a9baf601afdb70c3598b5acdab15aa03f11cc",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:84854311026f6b5610",
@@ -22015,7 +22243,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "852bd9e2f0a604a15205d0eb5968f08ea26047a7861fee01b0c7c0b36e6a2a40",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:f4173b50cc43c5ba20",
@@ -22034,7 +22262,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "9c21956300b2e72a46559ddcff81eb4196eadfc926320ba36dc8fb0d88abb87a",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:2d74817c4dcc1f4706",
@@ -22072,7 +22300,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "5b5c3354311ac9057c72ac1a825fb047a378355c0a96d9784b661af8261d0055",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:5f2a4f4992636b39de",
@@ -22091,7 +22319,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "f884e616ee2e315f1db54c17132e0b14aa6630b3921ff2d293ab466ce1d5f3d0",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:006368b3c83b5a0397",
@@ -22148,7 +22376,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "43ac46554b4264d6f38c8b253140a0efc65b574955f9258af6c29824fcc8ef43",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:cf76056c79f9cf3d26",
@@ -22167,7 +22395,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "25f6c547ddadd89ef6e6e00362bd75603ae4fef5e5cce2fbc47088a9f11dd0a4",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:a77afaa837193f47f8",
@@ -22186,7 +22414,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "ec933010c5b600330e263b701ace93a2e395e7b4e46ba6129da791a399f9583d",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:174b6477ea4bdbebab",
@@ -22205,7 +22433,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "55b05d517b67e0a31d6baf764d024b45c721df9db42aa781556d56152b3aecbc",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:2010e20035b0069232",
@@ -22224,7 +22452,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "c9259e254d2610a9a8c8d9095808a099f0c413029916beb3ad26f326cadf970f",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:b112b7c3fd84637a80",
@@ -22243,7 +22471,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "ed139cdb6ca3d5c04af51aed765a26017f18f5e1d190c7e5e1e0ff62d633a95b",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:26a922dab0139b5353",
@@ -22262,7 +22490,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "855378d5bbcda18775ae68ea1d19a73fe20310cb1a974a9d329e06f7be60999a",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:6bd7f1fdd183888a2f",
@@ -22281,7 +22509,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "8e661cc729ade12b512c76e114282bfacf75d8cc9d09a5d37ea3ac713c64fe2e",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:7f47dcebb9052c0587",
@@ -22319,7 +22547,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "f5bb6d766b4c0426d3acb850f276b441133b15daf459b7f3131a87d4db317514",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:a760ff5a5084559990",
@@ -22338,7 +22566,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "224cdb6dfca311a70a8c037b21b462bb2b885c8b60b2df8d49ce6ae1cd16e9c8",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:77d16a78e2f3e29988",
@@ -22357,7 +22585,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "dc437f1b046f3cf5f45cea81ec0d517003a7aa543c6525bd63669e8e570f52db",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:c57b4d202f25d3ac30",
@@ -22376,7 +22604,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "45cc12792451fa9848dc1d8ac36717760dbcae8f036217187c9be38ed559bce7",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:cbaae0657ecd1dd077",
@@ -22414,7 +22642,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "c45397e31e1e49a2a9b42ed36a2a387ea4edb11eb79e8c596c6df1bbc56a7530",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:9a52a3c4d21c0ad22e",
@@ -22471,7 +22699,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "b1d30c6bab256449057aeaac4da3710eca6ab6757b4d918270ef2b3b4a1dde12",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:682a877613fd2cb3d4",
@@ -22490,7 +22718,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "d0a43091cedf4766b9d63a626088a00dd4c6fc3575ee428a0fa2e3f62005ec56",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:7e9745a229202abb7e",
@@ -22509,7 +22737,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "793446e929593fb1de026884b62f2ad8d07b6cadc98062542a4c7a898abe521a",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:fed93fd478c5456561",
@@ -22528,7 +22756,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "e3f7e70eac2c32f6497da5ebd2dc016a7740d5d5a60462c01fa8a1c4200d38c1",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:f9d2f4874b8596e4a0",
@@ -22585,7 +22813,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "fd1af2cc7dd5e6ed9e41dd6bcdecc3035de5ed4a6a2581cbd45b7afac4a430ce",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:50a1a1fb36c4d6a77e",
@@ -22604,7 +22832,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "4a5f3a73051eef675502a2566cfb104c2877730adff63f440c15ed614461f83f",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:4de8b1af774f335d3e",
@@ -22623,7 +22851,7 @@
       "lastSeenAt": "2026-12-09T11:29:44Z",
       "isKEV": false,
       "contentHash": "7b8c78cddfb6a8a75685aa00f243b3f010231710dad68ba80785521de1d6eb77",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-signal:03ea91f14560b05901",
@@ -22643,234 +22871,6 @@
       "isKEV": false,
       "contentHash": "6867b598689637e709a67ced2b30c7bc153e7dccc7b007f92d3f98bcd513b91b",
       "status": "ACTIVE"
-    },
-    {
-      "id": "github-signal:36c1d0d732a7017b43",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/OpenZeppelin/compact-contracts/pull/1372",
-      "reference": "Public fix PR #1372",
-      "title": "fix(security)!: reject stale allowlist edits",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-08T15:31:30Z",
-      "updatedAt": "2026-12-09T11:28:58Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "18b2af031774798faf03bed963ef2def45d527d61773dae1c378efe35a6d350f",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "github-signal:4eba8b697e4e2e12eb",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/w1kyu/easyarr/pull/17",
-      "reference": "Public fix PR #17",
-      "title": "fix(security): close the encoded-path auth bypass; audit fixes D-097 – D-101",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-09T11:28:57Z",
-      "updatedAt": "2026-12-09T11:28:57Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "e68596eac6f438a7b1c64563022c9a8068791f22e0f95c334eacf64110193e40",
-      "status": "NEW"
-    },
-    {
-      "id": "github-signal:38919929e88321cce0",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/bravefe/Software-Engineer-2/pull/77",
-      "reference": "Public fix PR #77",
-      "title": "feat: harden security and improve performance",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-09T08:42:19Z",
-      "updatedAt": "2026-12-09T11:28:56Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "999d3e37abd7532d4c21a1646c44d58417a8b5c0faebbfa331cf756a2f829ea9",
-      "status": "NEW"
-    },
-    {
-      "id": "github-signal:c0bb5bac379eb08109",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/laoshanxi/app-mesh/pull/948",
-      "reference": "Public fix PR #948",
-      "title": "Bump step-security/harden-runner from 2.21.1 to 2.24.0",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-07T11:43:34Z",
-      "updatedAt": "2026-12-09T11:28:56Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "1e673814f138e78ea8aab8ebe2330df25058bceb0cc125d30e13436620ac9401",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "github-signal:28e9caea5fa0035b81",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/MervinPraison/PraisonAI/pull/7301",
-      "reference": "Public fix PR #7301",
-      "title": "security(db,audit): redact tool-call args/results in conversation DB and audit output",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-09T11:25:35Z",
-      "updatedAt": "2026-12-09T11:28:55Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "fc30b005fe1fcfa24f6808ae565be6d74f64d48b4dffd9ff66a17673542d3e13",
-      "status": "NEW"
-    },
-    {
-      "id": "github-signal:f81456c7925b82eea1",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/Revolutionary-Games/RevolutionaryWebApp/pull/1459",
-      "reference": "Public fix PR #1459",
-      "title": "Bump System.Security.Cryptography.Pkcs from 11.0.0 to 11.0.1",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-09T10:05:35Z",
-      "updatedAt": "2026-12-09T11:28:54Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "052f20c76992e5bb06483177de342e9ce7ca9db7b3417c37e80524e01eef2e9b",
-      "status": "NEW"
-    },
-    {
-      "id": "github-signal:d908edc90fc95d0449",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/tmijail/mqtt-rs485-gateway/issues/413",
-      "reference": "Public issue #413",
-      "title": "Security: post-quantum cryptography and trust anchors (NSA advisory PP-26-4956)",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-05T16:49:40Z",
-      "updatedAt": "2026-12-09T11:28:53Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "9449764367271097d4a7625b86174e028c2aee67bf21b3349e0118f54cd1b08b",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "github-signal:2835aefe644f6bf5ae",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/corten-run/corten/pull/2905",
-      "reference": "Public fix PR #2905",
-      "title": "Require serde_json 1.0.157 for upstream security fixes",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-07T13:05:32Z",
-      "updatedAt": "2026-12-09T11:28:52Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "05300ebe01b70f279fd2c1988f00f9fd281f04c8a71c6d5b6b8c7e733b1d038d",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "github-signal:8e31c016eb5701ce4a",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/ChillandBuild/anril-AI/pull/39",
-      "reference": "Public fix PR #39",
-      "title": "fix(security): scope broadcast CSV downloads",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-09T11:25:12Z",
-      "updatedAt": "2026-12-09T11:28:51Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "04eaa7d9894e698d6360edc1b2186215b0b28f1655050d3d3809ccf867272a77",
-      "status": "NEW"
-    },
-    {
-      "id": "github-signal:4b79514cf917a32081",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/devlead/azdbr/pull/150",
-      "reference": "Public fix PR #150",
-      "title": "Update dependency System.Security.Cryptography.Pkcs to v11.0.1",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-09T03:06:18Z",
-      "updatedAt": "2026-12-09T11:28:47Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "c9598fffebaac5036b516a0ac464e9e36576aa8ea17d598d3ce9025cb69be123",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "github-signal:f7a74882a887d68e94",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/arslanahmadsami/CPS-6002-Group-Project/pull/19",
-      "reference": "Public fix PR #19",
-      "title": "Audit trail, masked login emails, log file, error pages, security scans",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-09T11:18:41Z",
-      "updatedAt": "2026-12-09T11:28:47Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "fc15e670e2a5ffe7641c3bb2aba66d46b188bbda189cdb70f3e8e6b33225de1f",
-      "status": "NEW"
-    },
-    {
-      "id": "github-signal:69a0ef49fb0eb54e93",
-      "sourceId": "github-signals",
-      "sourceName": "GitHub Public Issues & Fix Signals",
-      "sourceUrl": "https://github.com/gardener/gardener/issues/16540",
-      "reference": "Public issue #16540",
-      "title": "[Security] Ensure all relevant patches for CVE-2026-124275 and CVE-2026-126533 are merged and published",
-      "summary": "Unverified public issue/fix title-only signal. Submitter identity, repository-owner display names, and body text are not collected in this feed. Corroborate the source before designing a challenge.",
-      "publishedAt": "2026-12-09T11:28:34Z",
-      "updatedAt": "2026-12-09T11:28:41Z",
-      "severity": "Unverified signal",
-      "category": "Unverified public community signal",
-      "confidence": "Public issue/PR candidate — not confirmed vulnerability evidence",
-      "firstSeenAt": "2026-12-09T11:29:44Z",
-      "lastSeenAt": "2026-12-09T11:29:44Z",
-      "isKEV": false,
-      "contentHash": "a21e4b8ab154abae6806d7eb242c0d31316a5bc786a42d246bb8c4a273d11e4f",
-      "status": "NEW"
     }
   ]
 }
