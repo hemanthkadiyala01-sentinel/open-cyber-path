@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:34:26Z",
+  "generatedAt": "2026-12-17T13:44:37Z",
   "status": "ready",
   "summary": {
     "sections": 11,
@@ -14,16 +14,16 @@
       "label": "Cybersecurity news & advisories",
       "mode": "automatic",
       "cadence": "Every 6 hours",
-      "lastCheckedAt": "2026-12-17T06:34:26Z",
+      "lastCheckedAt": "2026-12-17T13:44:37Z",
       "status": "partial",
-      "summary": "4/8 public sources refreshed successfully in the latest run; community posts are labelled unverified signals."
+      "summary": "5/8 public sources refreshed successfully in the latest run; community posts are labelled unverified signals."
     },
     {
       "id": "liveops",
       "label": "LiveOps public problem-source radar",
       "mode": "automatic",
       "cadence": "Every 6 hours after workflow is enabled",
-      "lastCheckedAt": "2026-12-17T05:56:21Z",
+      "lastCheckedAt": "2026-12-17T13:11:19Z",
       "status": "fresh",
       "summary": "Source discovery and candidate records; these are not automatically certified as publish-ready challenges."
     },
@@ -41,7 +41,7 @@
       "label": "Certification and exam source links",
       "mode": "automatic",
       "cadence": "Daily source monitor; weekly resource review",
-      "lastCheckedAt": "2026-12-16T15:24:17.820Z",
+      "lastCheckedAt": "2026-12-17T10:58:13.350Z",
       "status": "fresh",
       "summary": "Monitors page reachability and content change signals; exam terms and pricing still require issuer confirmation."
     },
