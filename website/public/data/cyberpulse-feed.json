@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "status": "partial",
-  "generatedAt": "2026-12-16T21:22:50Z",
-  "lastSuccessfulSyncAt": "2026-12-16T21:22:50Z",
+  "generatedAt": "2026-12-17T06:34:26Z",
+  "lastSuccessfulSyncAt": "2026-12-17T06:34:26Z",
   "sourceCount": 8,
-  "successfulSources": 5,
+  "successfulSources": 4,
   "itemCount": 400,
   "note": "Headlines and short excerpts are shown for discovery. Read the original source for full context. Community posts are unverified signals, not confirmed advisories.",
   "sources": [
@@ -13,8 +13,8 @@
       "label": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "fresh",
-      "checkedAt": "2026-12-16T21:22:50Z",
-      "lastSuccessAt": "2026-12-16T21:22:50Z",
+      "checkedAt": "2026-12-17T06:34:26Z",
+      "lastSuccessAt": "2026-12-17T06:34:26Z",
       "itemsFetched": 15,
       "note": "Headlines/brief summaries only; open the original source for context."
     },
@@ -23,8 +23,8 @@
       "label": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "fresh",
-      "checkedAt": "2026-12-16T21:22:50Z",
-      "lastSuccessAt": "2026-12-16T21:22:50Z",
+      "checkedAt": "2026-12-17T06:34:26Z",
+      "lastSuccessAt": "2026-12-17T06:34:26Z",
       "itemsFetched": 50,
       "note": "Headlines/brief summaries only; open the original source for context."
     },
@@ -33,7 +33,7 @@
       "label": "Hacker News · security-filtered posts",
       "url": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "status": "stale",
-      "checkedAt": "2026-12-16T21:22:50Z",
+      "checkedAt": "2026-12-17T06:34:26Z",
       "lastSuccessAt": "2026-12-14T14:53:08Z",
       "itemsFetched": 0,
       "note": "Refresh failed; previous records retained (HTTPError)."
@@ -43,8 +43,8 @@
       "label": "CERT-In advisories",
       "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02",
       "status": "fresh",
-      "checkedAt": "2026-12-16T21:22:50Z",
-      "lastSuccessAt": "2026-12-16T21:22:50Z",
+      "checkedAt": "2026-12-17T06:34:26Z",
+      "lastSuccessAt": "2026-12-17T06:34:26Z",
       "itemsFetched": 15,
       "note": "Headlines/brief summaries only; open the original source for context."
     },
@@ -53,7 +53,7 @@
       "label": "CISA Cybersecurity Advisories",
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories?feed=rss",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T21:22:50Z",
+      "checkedAt": "2026-12-17T06:34:26Z",
       "lastSuccessAt": null,
       "itemsFetched": 0,
       "note": "Refresh failed; previous records retained (HTTPError)."
@@ -63,8 +63,8 @@
       "label": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "status": "fresh",
-      "checkedAt": "2026-12-16T21:22:50Z",
-      "lastSuccessAt": "2026-12-16T21:22:50Z",
+      "checkedAt": "2026-12-17T06:34:26Z",
+      "lastSuccessAt": "2026-12-17T06:34:26Z",
       "itemsFetched": 100,
       "note": "Headlines/brief summaries only; open the original source for context."
     },
@@ -72,18 +72,18 @@
       "id": "github-advisories",
       "label": "GitHub reviewed security advisories",
       "url": "https://docs.github.com/en/rest/security-advisories/global-advisories",
-      "status": "fresh",
-      "checkedAt": "2026-12-16T21:22:50Z",
+      "status": "stale",
+      "checkedAt": "2026-12-17T06:34:26Z",
       "lastSuccessAt": "2026-12-16T21:22:50Z",
-      "itemsFetched": 100,
-      "note": "Headlines/brief summaries only; open the original source for context."
+      "itemsFetched": 0,
+      "note": "Refresh failed; previous records retained (HTTPError)."
     },
     {
       "id": "debian-security",
       "label": "Debian security advisories",
       "url": "https://www.debian.org/security/dsa.en.rdf",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T21:22:50Z",
+      "checkedAt": "2026-12-17T06:34:26Z",
       "lastSuccessAt": null,
       "itemsFetched": 0,
       "note": "Refresh failed; previous records retained (HTTPError)."
@@ -103,7 +103,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-21T17:38:13Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -121,7 +121,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-22T12:22:54Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -139,7 +139,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-23T12:04:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -157,7 +157,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-23T12:04:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -175,7 +175,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-24T11:36:05Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -193,7 +193,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-27T12:39:32Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -211,7 +211,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-28T13:31:03Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -229,7 +229,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-10-28T13:31:03Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -247,7 +247,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-04T20:00:17Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -265,7 +265,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-13T20:00:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -283,7 +283,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-13T20:00:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -301,7 +301,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-18T20:52:41Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -319,7 +319,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-11-20T20:42:23Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -337,7 +337,7 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-12-04T21:10:58Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
@@ -355,10 +355,82 @@
       "publishedAt": null,
       "updatedAt": null,
       "firstSeenAt": "2026-12-09T11:57:42Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government advisory listing",
       "cveId": null,
       "status": "ACTIVE"
+    },
+    {
+      "id": "thehackernews:3f6148b68b3bf0a628ff4051",
+      "sourceId": "thehackernews",
+      "source": "The Hacker News",
+      "type": "news",
+      "topic": "Security news",
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could…",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
+      "publishedAt": "2026-12-17T05:16:22Z",
+      "updatedAt": null,
+      "firstSeenAt": "2026-12-17T06:34:26Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
+      "confidence": "Publisher news; verify details in the original article",
+      "cveId": null,
+      "status": "NEW"
+    },
+    {
+      "id": "bleepingcomputer:9fa8a75a384ef94d8e8a896a",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer",
+      "type": "news",
+      "topic": "Security news",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
+      "publishedAt": "2026-12-17T01:34:34Z",
+      "updatedAt": null,
+      "firstSeenAt": "2026-12-17T06:34:26Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
+      "confidence": "Publisher news; verify details in the original article",
+      "cveId": null,
+      "status": "NEW"
+    },
+    {
+      "id": "bleepingcomputer:a054b7191c8600683eac88ee",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer",
+      "type": "news",
+      "topic": "Security news",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
+      "publishedAt": "2026-12-16T22:32:21Z",
+      "updatedAt": null,
+      "firstSeenAt": "2026-12-17T06:34:26Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
+      "confidence": "Publisher news; verify details in the original article",
+      "cveId": null,
+      "status": "NEW"
+    },
+    {
+      "id": "bleepingcomputer:1e64354fdf3d7ace99310772",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer",
+      "type": "news",
+      "topic": "Security news",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
+      "publishedAt": "2026-12-16T21:37:40Z",
+      "updatedAt": null,
+      "firstSeenAt": "2026-12-17T06:34:26Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
+      "confidence": "Publisher news; verify details in the original article",
+      "cveId": null,
+      "status": "NEW"
     },
     {
       "id": "bleepingcomputer:af70d9bd71e2e700b0c4e263",
@@ -373,10 +445,10 @@
       "publishedAt": "2026-12-16T20:46:03Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:f01c21f5df2ef6042c262912",
@@ -391,10 +463,10 @@
       "publishedAt": "2026-12-16T20:42:34Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:9899deee36c60c274d3f232b",
@@ -409,10 +481,10 @@
       "publishedAt": "2026-12-16T19:26:51Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:066f79af961a404722a6f57b",
@@ -427,10 +499,10 @@
       "publishedAt": "2026-12-16T19:04:36Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:18a8f2f67d7b8ddc1b871f53",
@@ -445,10 +517,10 @@
       "publishedAt": "2026-12-16T18:49:03Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-v267-gpq6-pvhv",
@@ -520,10 +592,10 @@
       "publishedAt": "2026-12-16T18:15:05Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-p4f5-76q4-ffq7",
@@ -557,10 +629,10 @@
       "publishedAt": "2026-12-16T17:00:55Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:af2ba41796a2337980b53ee6",
@@ -575,10 +647,10 @@
       "publishedAt": "2026-12-16T16:56:17Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:cac03681124e0dfcebffe16c",
@@ -593,10 +665,10 @@
       "publishedAt": "2026-12-16T16:46:07Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:3e6b682001d0a82b97949680",
@@ -611,10 +683,10 @@
       "publishedAt": "2026-12-16T15:28:51Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:2d18873c0a8c1d40c6cdd428",
@@ -629,10 +701,10 @@
       "publishedAt": "2026-12-16T15:16:11Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:49e7d9c0e64f60afc6b9f699",
@@ -647,10 +719,10 @@
       "publishedAt": "2026-12-16T15:00:10Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:85b9e5dcfc856a95e9b9483b",
@@ -665,10 +737,10 @@
       "publishedAt": "2026-12-16T13:01:09Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:25fccf9df3fabbff63b66e4a",
@@ -683,10 +755,10 @@
       "publishedAt": "2026-12-16T12:54:08Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:1d7447936065563ee7532d4c",
@@ -701,10 +773,10 @@
       "publishedAt": "2026-12-16T11:46:04Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:060ccb7239dabcea1159c1f9",
@@ -719,10 +791,10 @@
       "publishedAt": "2026-12-16T11:24:34Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:f58ec63d72c96e4a10a1be36",
@@ -737,10 +809,10 @@
       "publishedAt": "2026-12-16T10:54:04Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "thehackernews:f6332e48a957833fcd09f88e",
@@ -755,10 +827,10 @@
       "publishedAt": "2026-12-16T10:24:02Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:d151caade2fef17ad637f0e0",
@@ -773,10 +845,10 @@
       "publishedAt": "2026-12-16T09:34:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "bleepingcomputer:acb43ccfffaa77ffee401609",
@@ -791,7 +863,7 @@
       "publishedAt": "2026-12-16T08:29:14Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -809,7 +881,7 @@
       "publishedAt": "2026-12-16T07:19:18Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -827,7 +899,7 @@
       "publishedAt": "2026-12-16T07:14:09Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -845,7 +917,7 @@
       "publishedAt": "2026-12-16T06:26:32Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -863,7 +935,7 @@
       "publishedAt": "2026-12-16T05:46:48Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -881,12 +953,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2022-32793",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2022-26771",
@@ -901,12 +973,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2022-26771",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2024-3157",
@@ -921,12 +993,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2024-3157",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2026-120017",
@@ -941,12 +1013,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-120017",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2025-29927",
@@ -961,12 +1033,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2025-29927",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2026-86934",
@@ -981,12 +1053,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-86934",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2026-58072",
@@ -1001,12 +1073,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-58072",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2026-58073",
@@ -1021,12 +1093,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-58073",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2026-41225",
@@ -1041,12 +1113,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-41225",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2025-54249",
@@ -1061,12 +1133,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2025-54249",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2025-4576",
@@ -1081,12 +1153,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2025-4576",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2025-4123",
@@ -1101,12 +1173,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2025-4123",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2025-4388",
@@ -1121,12 +1193,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2025-4388",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2025-46337",
@@ -1141,12 +1213,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2025-46337",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2024-38474",
@@ -1161,12 +1233,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2024-38474",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2024-25608",
@@ -1181,12 +1253,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2024-25608",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2024-37152",
@@ -1201,12 +1273,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2024-37152",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2023-45648",
@@ -1221,12 +1293,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2023-45648",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2022-0342",
@@ -1241,12 +1313,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2022-0342",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2026-142383",
@@ -1261,12 +1333,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-142383",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2026-131524",
@@ -1281,12 +1353,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-131524",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "cisa-kev:CVE-2026-145705",
@@ -1301,12 +1373,12 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T21:22:50Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-145705",
       "dateAdded": "2026-12-16",
       "knownRansomwareCampaignUse": "Unknown",
-      "status": "NEW"
+      "status": "ACTIVE"
     },
     {
       "id": "github-advisories:GHSA-6jjj-57g2-ph6c",
@@ -1490,7 +1562,7 @@
       "publishedAt": "2026-12-15T16:22:43Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1545,7 +1617,7 @@
       "publishedAt": "2026-12-15T16:10:25Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1599,7 +1671,7 @@
       "publishedAt": "2026-12-15T14:27:17Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1617,7 +1689,7 @@
       "publishedAt": "2026-12-15T12:40:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-15T14:24:53Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1635,7 +1707,7 @@
       "publishedAt": "2026-12-15T12:35:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-15T14:24:53Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1671,7 +1743,7 @@
       "publishedAt": "2026-12-15T11:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-15T14:24:53Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1707,7 +1779,7 @@
       "publishedAt": "2026-12-15T09:27:30Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-15T14:24:53Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1761,7 +1833,7 @@
       "publishedAt": "2026-12-15T08:46:42Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-15T14:24:53Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1797,7 +1869,7 @@
       "publishedAt": "2026-12-15T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-142119",
       "dateAdded": "2026-12-15",
@@ -1817,7 +1889,7 @@
       "publishedAt": "2026-12-15T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-16T08:49:07Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-123903",
       "dateAdded": "2026-12-15",
@@ -1929,7 +2001,7 @@
       "publishedAt": "2026-12-14T17:01:55Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-15T14:24:53Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -1947,7 +2019,7 @@
       "publishedAt": "2026-12-14T16:52:05Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-15T14:24:53Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2078,7 +2150,7 @@
       "publishedAt": "2026-12-14T15:37:39Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-15T14:24:53Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2168,7 +2240,7 @@
       "publishedAt": "2026-12-14T13:16:33Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-14T14:53:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2186,7 +2258,7 @@
       "publishedAt": "2026-12-14T13:16:08Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-14T14:53:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2258,7 +2330,7 @@
       "publishedAt": "2026-12-14T11:40:03Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-14T14:53:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2276,7 +2348,7 @@
       "publishedAt": "2026-12-14T10:59:08Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-14T14:53:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2348,7 +2420,7 @@
       "publishedAt": "2026-12-14T10:03:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-14T14:53:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2384,7 +2456,7 @@
       "publishedAt": "2026-12-14T09:28:23Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-14T14:53:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2420,7 +2492,7 @@
       "publishedAt": "2026-12-14T07:57:25Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-14T14:53:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2438,7 +2510,7 @@
       "publishedAt": "2026-12-14T07:48:35Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-14T14:53:08Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2546,7 +2618,7 @@
       "publishedAt": "2026-12-13T06:14:43Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-13T22:13:46Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2798,7 +2870,7 @@
       "publishedAt": "2026-12-12T11:48:35Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-13T04:53:22Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2852,7 +2924,7 @@
       "publishedAt": "2026-12-12T10:53:27Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-13T04:53:22Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2870,7 +2942,7 @@
       "publishedAt": "2026-12-12T10:10:06Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-13T04:53:22Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -2888,7 +2960,7 @@
       "publishedAt": "2026-12-12T09:44:28Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-13T04:53:22Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4010,7 +4082,7 @@
       "publishedAt": "2026-12-11T16:41:37Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-12T09:55:06Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4190,7 +4262,7 @@
       "publishedAt": "2026-12-11T13:37:18Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4244,7 +4316,7 @@
       "publishedAt": "2026-12-11T12:40:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4280,7 +4352,7 @@
       "publishedAt": "2026-12-11T12:00:03Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4388,7 +4460,7 @@
       "publishedAt": "2026-12-11T09:19:37Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4424,7 +4496,7 @@
       "publishedAt": "2026-12-11T08:13:21Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4442,7 +4514,7 @@
       "publishedAt": "2026-12-11T07:19:57Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4460,7 +4532,7 @@
       "publishedAt": "2026-12-11T07:06:30Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4496,7 +4568,7 @@
       "publishedAt": "2026-12-11T06:35:13Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -4550,7 +4622,7 @@
       "publishedAt": "2026-12-11T05:03:54Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-11T15:45:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -5098,7 +5170,7 @@
       "publishedAt": "2026-12-11T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-12T09:55:06Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-140097",
       "dateAdded": "2026-12-11",
@@ -5284,7 +5356,7 @@
       "publishedAt": "2026-12-10T18:44:25Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-10T23:31:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -5302,7 +5374,7 @@
       "publishedAt": "2026-12-10T18:18:28Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-10T23:31:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -5320,7 +5392,7 @@
       "publishedAt": "2026-12-10T18:07:02Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-10T23:31:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
@@ -6080,7 +6152,7 @@
       "publishedAt": "2026-12-10T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-10T23:31:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-136858",
       "dateAdded": "2026-12-10",
@@ -6100,7 +6172,7 @@
       "publishedAt": "2026-12-10T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-10T23:31:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-147577",
       "dateAdded": "2026-12-10",
@@ -6120,7 +6192,7 @@
       "publishedAt": "2026-12-10T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-10T23:31:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-0342",
       "dateAdded": "2026-12-10",
@@ -6140,7 +6212,7 @@
       "publishedAt": "2026-12-10T00:00:00Z",
       "updatedAt": null,
       "firstSeenAt": "2026-12-10T23:31:00Z",
-      "lastSeenAt": "2026-12-16T21:22:50Z",
+      "lastSeenAt": "2026-12-17T06:34:26Z",
       "confidence": "Official government catalog; prioritization input, not a severity score",
       "cveId": "CVE-2026-105519",
       "dateAdded": "2026-12-10",
@@ -7443,78 +7515,6 @@
       "confidence": "Publisher news; verify details in the original article",
       "cveId": null,
       "status": "ACTIVE"
-    },
-    {
-      "id": "bleepingcomputer:ce10220cd058e4ae3e87a31f",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer",
-      "type": "news",
-      "topic": "Security news",
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "summary": "Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
-      "publishedAt": "2026-12-09T10:50:25Z",
-      "updatedAt": null,
-      "firstSeenAt": "2026-12-09T11:57:42Z",
-      "lastSeenAt": "2026-12-10T03:36:55Z",
-      "confidence": "Publisher news; verify details in the original article",
-      "cveId": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "bleepingcomputer:54eb9a245505e2f2c23a9b99",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer",
-      "type": "news",
-      "topic": "Security news",
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
-      "publishedAt": "2026-12-09T09:44:22Z",
-      "updatedAt": null,
-      "firstSeenAt": "2026-12-09T11:57:42Z",
-      "lastSeenAt": "2026-12-10T03:36:55Z",
-      "confidence": "Publisher news; verify details in the original article",
-      "cveId": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "bleepingcomputer:ad9199cb8584362c0af0d833",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer",
-      "type": "news",
-      "topic": "Security news",
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange…",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
-      "publishedAt": "2026-12-09T09:00:37Z",
-      "updatedAt": null,
-      "firstSeenAt": "2026-12-09T11:57:42Z",
-      "lastSeenAt": "2026-12-10T03:36:55Z",
-      "confidence": "Publisher news; verify details in the original article",
-      "cveId": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hackernews-security:c5dae380a565edc66a8fe08e",
-      "sourceId": "hackernews-security",
-      "source": "Hacker News · security-filtered posts",
-      "type": "community-signal",
-      "topic": "Community signal",
-      "title": "NemesIIS – the first real and impactful AI assisted security vulnerability",
-      "summary": "Article URL: https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380 Comments URL: https://news.ycombinator.com/item?id=50820256 Points: 2 # Comments: 0",
-      "url": "https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380",
-      "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
-      "publishedAt": "2026-12-09T08:57:48Z",
-      "updatedAt": null,
-      "firstSeenAt": "2026-12-09T11:57:42Z",
-      "lastSeenAt": "2026-12-09T11:57:42Z",
-      "confidence": "Community discussion; not an independently verified security claim",
-      "cveId": null,
-      "status": "NEW"
     }
   ]
 }
