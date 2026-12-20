@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:26:26Z",
+  "generatedAt": "2026-12-20T19:21:42Z",
   "freshnessPolicy": "Scheduled source check every three hours when the workflow is enabled on the default branch. Publication time is from the source where supplied. Feed errors are shown; source reporting does not prove local exposure.",
   "safetyNotice": "This feed reports public cybersecurity incidents, advisories and exploited-vulnerability signals. Selecting a card starts a defensive drill with synthetic records; it never probes an affected target.",
   "sources": [
@@ -26,7 +26,7 @@
       "url": "https://therecord.media/",
       "description": "Global reporting on breaches, cybercrime, and threat activity; reports are not automatically primary confirmation",
       "status": "ok",
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "id": "thehackernews",
@@ -80,6 +80,32 @@
     }
   ],
   "items": [
+    {
+      "id": "therecord-cyber-czar-nominee-in-jeopardy-as-lawmakers-adjourn-for-the-year",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "publishedAt": "2026-12-20T16:22:00Z",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-hacker-sentenced-for-russian-backed-attacks-on-u-s-energy-sector",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "publishedAt": "2026-12-20T15:26:44Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
     {
       "id": "bleepingcomputer-fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
       "sourceId": "bleepingcomputer",
@@ -237,19 +263,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "therecord-fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front-for-blockchain-attacks",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-      "publishedAt": "2026-12-18T14:20:00Z",
-      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "malware-ransomware",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "thehackernews-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft",
       "sourceId": "thehackernews",
       "publisher": "The Hacker News",
@@ -270,19 +283,6 @@
       "publishedAt": "2026-12-18T11:37:38Z",
       "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
       "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "therecord-more-than-20-brands-hit-in-10-days-as-britain-s-christmas-cyber-breach-wave-spreads",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-      "publishedAt": "2026-12-18T11:26:00Z",
-      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "generic",
       "confidence": "reported",
@@ -659,19 +659,6 @@
       "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "malware-ransomware",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-php-fixes-two-critical-rce-flaws-in-apache-mod-php",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "publishedAt": "2026-12-17T16:38:25Z",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "vulnerability",
       "confidence": "reported",
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
@@ -1679,6 +1666,19 @@
       "caseType": "generic",
       "confidence": "official-advisory",
       "sourceStatus": "Listed by CERT-In as CIAD-2026-0058; details must be checked in the linked notice"
+    },
+    {
+      "id": "certin-ciad-2026-0057",
+      "sourceId": "cert-in",
+      "publisher": "CERT-In",
+      "title": "Multiple vulnerabilities in GoAhead Web Server",
+      "publishedAt": "2026-10-28T00:00:00Z",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0057",
+      "summary": "Official CERT-In advisory. Review the linked notice for exact affected products, exploitation context, and vendor-approved mitigation; do not assume every installation is affected.",
+      "signalType": "Official security advisory",
+      "caseType": "vulnerability",
+      "confidence": "official-advisory",
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0057; details must be checked in the linked notice"
     }
   ]
 }
