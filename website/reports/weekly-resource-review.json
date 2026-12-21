@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:51:04.590838+00:00",
+  "generatedAt": "2026-12-21T10:59:52.143391+00:00",
   "reviewWindowDays": 21,
   "linkHealth": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-14T19:51:04.357Z",
+    "generatedAt": "2026-12-21T10:59:51.519Z",
     "note": "HTTP reachability is not proof that the page content is accurate, suitable, or free. 401/403/429 and transient failures are sent for manual review, not labelled broken.",
     "summary": {
       "checkedUrls": 318,
-      "healthy": 280,
+      "healthy": 284,
       "broken": 0,
-      "review": 38
+      "review": 34
     },
     "resources": [
       {
@@ -18,7 +18,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://academy.hackthebox.com/path/preview/cracking-into-hack-the-box",
-        "checkedAt": "2026-12-14T19:50:41.450Z",
+        "checkedAt": "2026-12-21T10:59:32.444Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -34,7 +34,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://atlas.mitre.org/",
-        "checkedAt": "2026-12-14T19:50:41.473Z",
+        "checkedAt": "2026-12-21T10:59:32.513Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -56,7 +56,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.atomicredteam.io/",
-        "checkedAt": "2026-12-14T19:50:41.474Z",
+        "checkedAt": "2026-12-21T10:59:32.514Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -72,7 +72,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://attack.mitre.org/",
-        "checkedAt": "2026-12-14T19:50:41.475Z",
+        "checkedAt": "2026-12-21T10:59:32.515Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -112,7 +112,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://attack.mitre.org/matrices/ics/",
-        "checkedAt": "2026-12-14T19:50:41.476Z",
+        "checkedAt": "2026-12-21T10:59:32.516Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -128,7 +128,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://attack.mitre.org/resources/learn-more-about-attack/training/",
-        "checkedAt": "2026-12-14T19:50:41.476Z",
+        "checkedAt": "2026-12-21T10:59:32.517Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -150,7 +150,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://attack.mitre.org/resources/learn-more-about-attack/training/threat-hunting/",
-        "checkedAt": "2026-12-14T19:50:41.477Z",
+        "checkedAt": "2026-12-21T10:59:32.518Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -166,7 +166,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://attack.mitre.org/resources/training/cti/",
-        "checkedAt": "2026-12-14T19:50:41.477Z",
+        "checkedAt": "2026-12-21T10:59:32.518Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -182,7 +182,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://attacksim.networkershome.com/",
-        "checkedAt": "2026-12-14T19:50:41.618Z",
+        "checkedAt": "2026-12-21T10:59:32.629Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -198,7 +198,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://aws.amazon.com/detective/",
-        "checkedAt": "2026-12-14T19:50:41.889Z",
+        "checkedAt": "2026-12-21T10:59:32.640Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -214,7 +214,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://aws.amazon.com/guardduty/",
-        "checkedAt": "2026-12-14T19:50:42.060Z",
+        "checkedAt": "2026-12-21T10:59:32.641Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -230,7 +230,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://aws.amazon.com/training/",
-        "checkedAt": "2026-12-14T19:50:42.092Z",
+        "checkedAt": "2026-12-21T10:59:32.646Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -252,7 +252,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://aws.amazon.com/training/learn-about/security/",
-        "checkedAt": "2026-12-14T19:50:42.096Z",
+        "checkedAt": "2026-12-21T10:59:32.649Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -268,7 +268,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://bellingcat.gitbook.io/toolkit",
-        "checkedAt": "2026-12-14T19:50:42.111Z",
+        "checkedAt": "2026-12-21T10:59:32.664Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -284,7 +284,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://blueteamlabs.online/",
-        "checkedAt": "2026-12-14T19:50:42.120Z",
+        "checkedAt": "2026-12-21T10:59:32.772Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -300,7 +300,7 @@
         "status": "review",
         "statusCode": 403,
         "finalUrl": "https://bvtech.org/cyber-range/challenges/wargames/level1",
-        "checkedAt": "2026-12-14T19:50:42.156Z",
+        "checkedAt": "2026-12-21T10:59:32.803Z",
         "detail": "HTTP 403; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -316,7 +316,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://cfreds.nist.gov/all",
-        "checkedAt": "2026-12-14T19:50:42.176Z",
+        "checkedAt": "2026-12-21T10:59:32.808Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -344,7 +344,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://cheatsheetseries.owasp.org/",
-        "checkedAt": "2026-12-14T19:50:42.183Z",
+        "checkedAt": "2026-12-21T10:59:32.810Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -360,7 +360,7 @@
         "status": "review",
         "statusCode": null,
         "finalUrl": null,
-        "checkedAt": "2026-12-14T19:50:42.184Z",
+        "checkedAt": "2026-12-21T10:59:32.811Z",
         "detail": "Could not confirm reachability (TypeError); manual review recommended",
         "entries": [
           {
@@ -376,7 +376,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cloud.google.com/learn/certificates",
-        "checkedAt": "2026-12-14T19:50:42.241Z",
+        "checkedAt": "2026-12-21T10:59:32.813Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -392,7 +392,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cloudsecurityalliance.org/research/cloud-controls-matrix",
-        "checkedAt": "2026-12-14T19:50:42.290Z",
+        "checkedAt": "2026-12-21T10:59:32.839Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -408,7 +408,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://codeql.github.com/docs/",
-        "checkedAt": "2026-12-14T19:50:42.313Z",
+        "checkedAt": "2026-12-21T10:59:32.843Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -424,7 +424,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cryptohack.org/",
-        "checkedAt": "2026-12-14T19:50:42.370Z",
+        "checkedAt": "2026-12-21T10:59:32.876Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -437,11 +437,11 @@
       },
       {
         "url": "https://csrc.nist.gov/Projects/incident-response/life-cycle-resources",
-        "status": "review",
-        "statusCode": 503,
+        "status": "healthy",
+        "statusCode": 200,
         "finalUrl": "https://csrc.nist.gov/Projects/incident-response/life-cycle-resources",
-        "checkedAt": "2026-12-14T19:50:42.386Z",
-        "detail": "HTTP 503; transient errors, bot protection, or access rules may apply",
+        "checkedAt": "2026-12-21T10:59:32.888Z",
+        "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
             "id": "nist-incident-response",
@@ -453,11 +453,11 @@
       },
       {
         "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
-        "status": "review",
-        "statusCode": 503,
+        "status": "healthy",
+        "statusCode": 200,
         "finalUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
-        "checkedAt": "2026-12-14T19:50:42.395Z",
-        "detail": "HTTP 503; transient errors, bot protection, or access rules may apply",
+        "checkedAt": "2026-12-21T10:59:32.913Z",
+        "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
             "id": "adv-nist-80053",
@@ -469,11 +469,11 @@
       },
       {
         "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
-        "status": "review",
-        "statusCode": 503,
+        "status": "healthy",
+        "statusCode": 200,
         "finalUrl": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
-        "checkedAt": "2026-12-14T19:50:42.437Z",
-        "detail": "HTTP 503; transient errors, bot protection, or access rules may apply",
+        "checkedAt": "2026-12-21T10:59:32.935Z",
+        "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
             "id": "adv-nist-ir-80061r3",
@@ -485,11 +485,11 @@
       },
       {
         "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
-        "status": "review",
-        "statusCode": 503,
+        "status": "healthy",
+        "statusCode": 200,
         "finalUrl": "https://csrc.nist.gov/pubs/sp/800/86/final",
-        "checkedAt": "2026-12-14T19:50:42.519Z",
-        "detail": "HTTP 503; transient errors, bot protection, or access rules may apply",
+        "checkedAt": "2026-12-21T10:59:32.954Z",
+        "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
             "id": "nist-digital-evidence",
@@ -510,7 +510,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://ctf.aquilacyber.org/auth/register",
-        "checkedAt": "2026-12-14T19:50:42.530Z",
+        "checkedAt": "2026-12-21T10:59:32.993Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -525,8 +525,8 @@
         "url": "https://ctf.owasp.org/challenges",
         "status": "healthy",
         "statusCode": 200,
-        "finalUrl": "https://ctf.owasp.org/challenges",
-        "checkedAt": "2026-12-14T19:50:42.541Z",
+        "finalUrl": "https://owasp.org/projects/ctf-in-a-box",
+        "checkedAt": "2026-12-21T10:59:32.995Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -542,7 +542,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://ctf.pkcert.gov.pk/",
-        "checkedAt": "2026-12-14T19:50:42.555Z",
+        "checkedAt": "2026-12-21T10:59:33.023Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -558,7 +558,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cwe.mitre.org/top25/",
-        "checkedAt": "2026-12-14T19:50:42.612Z",
+        "checkedAt": "2026-12-21T10:59:33.067Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -574,7 +574,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blue-team-labs/",
-        "checkedAt": "2026-12-14T19:50:42.621Z",
+        "checkedAt": "2026-12-21T10:59:33.139Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -590,7 +590,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/amadey-apt-c-36/",
-        "checkedAt": "2026-12-14T19:50:42.648Z",
+        "checkedAt": "2026-12-21T10:59:33.147Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -624,7 +624,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/gh0stnet-intrusion/",
-        "checkedAt": "2026-12-14T19:50:42.765Z",
+        "checkedAt": "2026-12-21T10:59:33.192Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -640,7 +640,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/intel101/",
-        "checkedAt": "2026-12-14T19:50:42.843Z",
+        "checkedAt": "2026-12-21T10:59:33.215Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -656,7 +656,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/packetdetective/",
-        "checkedAt": "2026-12-14T19:50:42.847Z",
+        "checkedAt": "2026-12-21T10:59:33.227Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -678,7 +678,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/resourcepacks/",
-        "checkedAt": "2026-12-14T19:50:42.848Z",
+        "checkedAt": "2026-12-21T10:59:33.255Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -694,7 +694,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/sigma-101/",
-        "checkedAt": "2026-12-14T19:50:42.856Z",
+        "checkedAt": "2026-12-21T10:59:33.276Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -716,7 +716,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/t1110003/",
-        "checkedAt": "2026-12-14T19:50:43.278Z",
+        "checkedAt": "2026-12-21T10:59:33.638Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -732,7 +732,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/yara-wizards/",
-        "checkedAt": "2026-12-14T19:50:43.399Z",
+        "checkedAt": "2026-12-21T10:59:33.796Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -754,7 +754,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://cyberdefenders.org/blueteam-ctf-challenges/yara101/",
-        "checkedAt": "2026-12-14T19:50:43.446Z",
+        "checkedAt": "2026-12-21T10:59:33.859Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -776,7 +776,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
-        "checkedAt": "2026-12-14T19:50:43.449Z",
+        "checkedAt": "2026-12-21T10:59:33.873Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -792,7 +792,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
-        "checkedAt": "2026-12-14T19:50:43.613Z",
+        "checkedAt": "2026-12-21T10:59:33.893Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -820,7 +820,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html",
-        "checkedAt": "2026-12-14T19:50:43.662Z",
+        "checkedAt": "2026-12-21T10:59:33.914Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -836,7 +836,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://docs.bugcrowd.com/researchers/engagement-management/details/",
-        "checkedAt": "2026-12-14T19:50:43.663Z",
+        "checkedAt": "2026-12-21T10:59:33.918Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -852,7 +852,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://docs.github.com/en/actions/reference/security/secure-use",
-        "checkedAt": "2026-12-14T19:50:43.719Z",
+        "checkedAt": "2026-12-21T10:59:34.014Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -874,7 +874,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://docs.github.com/en/code-security",
-        "checkedAt": "2026-12-14T19:50:43.789Z",
+        "checkedAt": "2026-12-21T10:59:34.036Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -890,7 +890,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://docs.hackerone.com/en/articles/8475116-quality-reports",
-        "checkedAt": "2026-12-14T19:50:43.798Z",
+        "checkedAt": "2026-12-21T10:59:34.065Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -906,7 +906,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://docs.hackerone.com/en/articles/8494552-defining-scope",
-        "checkedAt": "2026-12-14T19:50:43.811Z",
+        "checkedAt": "2026-12-21T10:59:34.113Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -940,7 +940,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://filigran.io/docs/opencti/",
-        "checkedAt": "2026-12-14T19:50:43.890Z",
+        "checkedAt": "2026-12-21T10:59:34.122Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -956,7 +956,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://docs.remnux.org/",
-        "checkedAt": "2026-12-14T19:50:44.008Z",
+        "checkedAt": "2026-12-21T10:59:34.305Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -978,7 +978,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://docs.securityonion.net/en/2.4/",
-        "checkedAt": "2026-12-14T19:50:44.079Z",
+        "checkedAt": "2026-12-21T10:59:34.363Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -994,7 +994,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://docs.suricata.io/en/latest/",
-        "checkedAt": "2026-12-14T19:50:44.132Z",
+        "checkedAt": "2026-12-21T10:59:34.373Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -1010,7 +1010,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://docs.velociraptor.app/",
-        "checkedAt": "2026-12-14T19:50:44.229Z",
+        "checkedAt": "2026-12-21T10:59:34.419Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1026,7 +1026,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://docs.virustotal.com/reference/overview",
-        "checkedAt": "2026-12-14T19:50:44.298Z",
+        "checkedAt": "2026-12-21T10:59:34.452Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -1042,7 +1042,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://docs.zeek.org/en/current/",
-        "checkedAt": "2026-12-14T19:50:44.417Z",
+        "checkedAt": "2026-12-21T10:59:34.553Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -1058,7 +1058,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://docs.zeek.org/en/current/",
-        "checkedAt": "2026-12-14T19:50:44.425Z",
+        "checkedAt": "2026-12-21T10:59:34.578Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -1080,7 +1080,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://docs.zeek.org/en/current/tutorial/index.html",
-        "checkedAt": "2026-12-14T19:50:44.501Z",
+        "checkedAt": "2026-12-21T10:59:34.637Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -1096,7 +1096,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://documentation.wazuh.com/current/",
-        "checkedAt": "2026-12-14T19:50:44.532Z",
+        "checkedAt": "2026-12-21T10:59:34.697Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1112,7 +1112,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://documentation.wazuh.com/current/getting-started/index.html",
-        "checkedAt": "2026-12-14T19:50:44.574Z",
+        "checkedAt": "2026-12-21T10:59:34.717Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1140,7 +1140,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://ethernaut.openzeppelin.com/",
-        "checkedAt": "2026-12-14T19:50:44.576Z",
+        "checkedAt": "2026-12-21T10:59:34.802Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1156,7 +1156,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://fortinet.networkershome.com/",
-        "checkedAt": "2026-12-14T19:50:44.629Z",
+        "checkedAt": "2026-12-21T10:59:34.828Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1172,7 +1172,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://fortivox.cloud/ctf/",
-        "checkedAt": "2026-12-14T19:50:44.641Z",
+        "checkedAt": "2026-12-21T10:59:34.862Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1188,7 +1188,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.futureskillsprime.in/",
-        "checkedAt": "2026-12-14T19:50:44.665Z",
+        "checkedAt": "2026-12-21T10:59:34.911Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1204,7 +1204,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://play.lakera.ai/agent-breaker",
-        "checkedAt": "2026-12-14T19:50:44.725Z",
+        "checkedAt": "2026-12-21T10:59:34.913Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1220,7 +1220,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/NationalSecurityAgency/ghidra",
-        "checkedAt": "2026-12-14T19:50:44.739Z",
+        "checkedAt": "2026-12-21T10:59:34.919Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1236,7 +1236,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/digininja/DVWA",
-        "checkedAt": "2026-12-14T19:50:44.839Z",
+        "checkedAt": "2026-12-21T10:59:34.999Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1252,7 +1252,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/ffuf/ffuf",
-        "checkedAt": "2026-12-14T19:50:45.210Z",
+        "checkedAt": "2026-12-21T10:59:35.154Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1268,7 +1268,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/grqz/ssl_imp",
-        "checkedAt": "2026-12-14T19:50:45.218Z",
+        "checkedAt": "2026-12-21T10:59:35.165Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1284,7 +1284,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/juice-shop/juice-shop",
-        "checkedAt": "2026-12-14T19:50:45.296Z",
+        "checkedAt": "2026-12-21T10:59:35.179Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1300,7 +1300,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/madhuakula/kubernetes-goat",
-        "checkedAt": "2026-12-14T19:50:45.339Z",
+        "checkedAt": "2026-12-21T10:59:35.278Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1316,7 +1316,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/mandiant/capa/blob/master/doc/usage.md",
-        "checkedAt": "2026-12-14T19:50:45.354Z",
+        "checkedAt": "2026-12-21T10:59:35.488Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1332,7 +1332,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/mandiant/flare-vm",
-        "checkedAt": "2026-12-14T19:50:45.719Z",
+        "checkedAt": "2026-12-21T10:59:35.574Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1348,7 +1348,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/mitmproxy/mitmproxy",
-        "checkedAt": "2026-12-14T19:50:45.739Z",
+        "checkedAt": "2026-12-21T10:59:35.576Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1364,7 +1364,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/NationalSecurityAgency/ghidra",
-        "checkedAt": "2026-12-14T19:50:45.791Z",
+        "checkedAt": "2026-12-21T10:59:35.587Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1380,7 +1380,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/OJ/gobuster",
-        "checkedAt": "2026-12-14T19:50:45.817Z",
+        "checkedAt": "2026-12-21T10:59:35.640Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1396,7 +1396,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/ossf/scorecard",
-        "checkedAt": "2026-12-14T19:50:45.828Z",
+        "checkedAt": "2026-12-21T10:59:35.642Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1412,7 +1412,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/OWASP/crAPI",
-        "checkedAt": "2026-12-14T19:50:45.877Z",
+        "checkedAt": "2026-12-21T10:59:35.675Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1434,7 +1434,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/projectdiscovery/nuclei",
-        "checkedAt": "2026-12-14T19:50:45.887Z",
+        "checkedAt": "2026-12-21T10:59:35.813Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1450,7 +1450,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/projectdiscovery/subfinder",
-        "checkedAt": "2026-12-14T19:50:45.960Z",
+        "checkedAt": "2026-12-21T10:59:35.886Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1466,7 +1466,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/rapid7/metasploit-framework",
-        "checkedAt": "2026-12-14T19:50:46.147Z",
+        "checkedAt": "2026-12-21T10:59:35.941Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1482,7 +1482,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/RhinoSecurityLabs/cloudgoat",
-        "checkedAt": "2026-12-14T19:50:46.173Z",
+        "checkedAt": "2026-12-21T10:59:36.017Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1504,7 +1504,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/SigmaHQ/sigma",
-        "checkedAt": "2026-12-14T19:50:46.282Z",
+        "checkedAt": "2026-12-21T10:59:36.061Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1538,7 +1538,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/splunk/botsv3",
-        "checkedAt": "2026-12-14T19:50:46.315Z",
+        "checkedAt": "2026-12-21T10:59:36.217Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1554,7 +1554,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/sqlmapproject/sqlmap",
-        "checkedAt": "2026-12-14T19:50:46.339Z",
+        "checkedAt": "2026-12-21T10:59:36.231Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1570,7 +1570,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/stevietv/learn-web-security-golang-starter",
-        "checkedAt": "2026-12-14T19:50:46.372Z",
+        "checkedAt": "2026-12-21T10:59:36.283Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1586,7 +1586,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/stuxnet999/MemLabs",
-        "checkedAt": "2026-12-14T19:50:46.389Z",
+        "checkedAt": "2026-12-21T10:59:36.324Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1608,7 +1608,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/VirusTotal/yara",
-        "checkedAt": "2026-12-14T19:50:46.570Z",
+        "checkedAt": "2026-12-21T10:59:36.395Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1624,7 +1624,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/WitherOrNot/warbird-docs",
-        "checkedAt": "2026-12-14T19:50:46.591Z",
+        "checkedAt": "2026-12-21T10:59:36.397Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1640,7 +1640,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/Yara-Rules/rules",
-        "checkedAt": "2026-12-14T19:50:46.630Z",
+        "checkedAt": "2026-12-21T10:59:36.437Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1656,7 +1656,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/yuliskov/SmartTube",
-        "checkedAt": "2026-12-14T19:50:46.678Z",
+        "checkedAt": "2026-12-21T10:59:36.438Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1672,7 +1672,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://github.com/zaproxy/zaproxy",
-        "checkedAt": "2026-12-14T19:50:46.780Z",
+        "checkedAt": "2026-12-21T10:59:36.615Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1688,7 +1688,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://help.hackthebox.com/en/articles/6007919-introduction-to-starting-point",
-        "checkedAt": "2026-12-14T19:50:46.790Z",
+        "checkedAt": "2026-12-21T10:59:36.653Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -1704,7 +1704,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://ise.networkershome.com/",
-        "checkedAt": "2026-12-14T19:50:46.851Z",
+        "checkedAt": "2026-12-21T10:59:36.665Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1720,7 +1720,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://kubernetes.io/docs/concepts/security/",
-        "checkedAt": "2026-12-14T19:50:47.029Z",
+        "checkedAt": "2026-12-21T10:59:36.739Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1736,7 +1736,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://lab.techclick.in/lab/dns-tunnel-detect",
-        "checkedAt": "2026-12-14T19:50:47.071Z",
+        "checkedAt": "2026-12-21T10:59:36.789Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -1758,7 +1758,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://labs.cyfotok.com/labs/phishing",
-        "checkedAt": "2026-12-14T19:50:47.123Z",
+        "checkedAt": "2026-12-21T10:59:36.907Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -1780,7 +1780,7 @@
         "status": "review",
         "statusCode": null,
         "finalUrl": null,
-        "checkedAt": "2026-12-14T19:50:47.178Z",
+        "checkedAt": "2026-12-21T10:59:36.915Z",
         "detail": "Could not confirm reachability (TypeError); manual review recommended",
         "entries": [
           {
@@ -1796,7 +1796,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/azure/sentinel/",
-        "checkedAt": "2026-12-14T19:50:47.179Z",
+        "checkedAt": "2026-12-21T10:59:36.928Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1812,7 +1812,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/azure/sentinel/hunting",
-        "checkedAt": "2026-12-14T19:50:47.236Z",
+        "checkedAt": "2026-12-21T10:59:36.975Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1828,7 +1828,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/azure/sentinel/skill-up-resources",
-        "checkedAt": "2026-12-14T19:50:47.258Z",
+        "checkedAt": "2026-12-21T10:59:36.982Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1856,7 +1856,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-expert-training",
-        "checkedAt": "2026-12-14T19:50:47.273Z",
+        "checkedAt": "2026-12-21T10:59:37.025Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1890,7 +1890,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/defender-xdr/hunting-overview",
-        "checkedAt": "2026-12-14T19:50:47.381Z",
+        "checkedAt": "2026-12-21T10:59:37.058Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1912,7 +1912,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/shows/mvp-windows-and-devices-for-it/powershell-beginners",
-        "checkedAt": "2026-12-14T19:50:47.399Z",
+        "checkedAt": "2026-12-21T10:59:37.099Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1928,7 +1928,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/browse/?products=azure&subjects=security",
-        "checkedAt": "2026-12-14T19:50:47.463Z",
+        "checkedAt": "2026-12-21T10:59:37.105Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1944,7 +1944,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/career-paths/security-engineer",
-        "checkedAt": "2026-12-14T19:50:47.566Z",
+        "checkedAt": "2026-12-21T10:59:37.106Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1960,7 +1960,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/defender/",
-        "checkedAt": "2026-12-14T19:50:47.654Z",
+        "checkedAt": "2026-12-21T10:59:37.136Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1976,7 +1976,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/modules/evaluate-regulatory-compliance/",
-        "checkedAt": "2026-12-14T19:50:47.740Z",
+        "checkedAt": "2026-12-21T10:59:37.152Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -1992,7 +1992,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/modules/identify-security-risks-posture-management/",
-        "checkedAt": "2026-12-14T19:50:47.849Z",
+        "checkedAt": "2026-12-21T10:59:37.153Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2008,7 +2008,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/modules/manage-cloud-security-posture-management/",
-        "checkedAt": "2026-12-14T19:50:47.868Z",
+        "checkedAt": "2026-12-21T10:59:37.161Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2024,7 +2024,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/paths/get-started-windows-powershell/",
-        "checkedAt": "2026-12-14T19:50:47.925Z",
+        "checkedAt": "2026-12-21T10:59:37.172Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2046,7 +2046,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/paths/sc-200-configure-azure-sentinel-environment/",
-        "checkedAt": "2026-12-14T19:50:47.983Z",
+        "checkedAt": "2026-12-21T10:59:37.210Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2062,7 +2062,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/",
-        "checkedAt": "2026-12-14T19:50:47.995Z",
+        "checkedAt": "2026-12-21T10:59:37.225Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2076,10 +2076,10 @@
       {
         "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-Audit#detailedtracking_auditprocesscreation",
         "status": "healthy",
-        "statusCode": 200,
+        "statusCode": 206,
         "finalUrl": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-Audit",
-        "checkedAt": "2026-12-14T19:50:48.008Z",
-        "detail": "HTTP 200; content and access terms not verified",
+        "checkedAt": "2026-12-21T10:59:37.230Z",
+        "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
             "id": "windows-security-auditing",
@@ -2106,7 +2106,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://linuxcommand.org/",
-        "checkedAt": "2026-12-14T19:50:48.201Z",
+        "checkedAt": "2026-12-21T10:59:37.235Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2128,7 +2128,7 @@
         "status": "review",
         "statusCode": 403,
         "finalUrl": "https://labex.io/linuxjourney",
-        "checkedAt": "2026-12-14T19:50:48.267Z",
+        "checkedAt": "2026-12-21T10:59:37.271Z",
         "detail": "HTTP 403; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -2144,7 +2144,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://mas.owasp.org/MASTG/",
-        "checkedAt": "2026-12-14T19:50:48.307Z",
+        "checkedAt": "2026-12-21T10:59:37.281Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2166,7 +2166,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://mitre-attack.github.io/attack-navigator/",
-        "checkedAt": "2026-12-14T19:50:48.356Z",
+        "checkedAt": "2026-12-21T10:59:37.297Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2182,7 +2182,7 @@
         "status": "review",
         "statusCode": 503,
         "finalUrl": "https://nightjar-ctf.onrender.com/",
-        "checkedAt": "2026-12-14T19:50:48.367Z",
+        "checkedAt": "2026-12-21T10:59:37.313Z",
         "detail": "HTTP 503; transient errors, bot protection, or access rules may apply",
         "entries": [
           {
@@ -2198,7 +2198,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://nmap.org/book/",
-        "checkedAt": "2026-12-14T19:50:48.400Z",
+        "checkedAt": "2026-12-21T10:59:37.316Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2214,7 +2214,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://nvd.nist.gov/",
-        "checkedAt": "2026-12-14T19:50:48.413Z",
+        "checkedAt": "2026-12-21T10:59:37.351Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2230,7 +2230,7 @@
         "status": "review",
         "statusCode": 503,
         "finalUrl": "https://operation-ghost-route.onrender.com/",
-        "checkedAt": "2026-12-14T19:50:48.466Z",
+        "checkedAt": "2026-12-21T10:59:37.413Z",
         "detail": "HTTP 503; transient errors, bot protection, or access rules may apply",
         "entries": [
           {
@@ -2252,7 +2252,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://osintframework.com/",
-        "checkedAt": "2026-12-14T19:50:48.495Z",
+        "checkedAt": "2026-12-21T10:59:37.427Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2268,7 +2268,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://overthewire.org/wargames/bandit/",
-        "checkedAt": "2026-12-14T19:50:48.522Z",
+        "checkedAt": "2026-12-21T10:59:37.449Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2290,7 +2290,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://overthewire.org/wargames/bandit/bandit0.html",
-        "checkedAt": "2026-12-14T19:50:48.601Z",
+        "checkedAt": "2026-12-21T10:59:37.454Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2312,7 +2312,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://overthewire.org/wargames/natas/",
-        "checkedAt": "2026-12-14T19:50:48.652Z",
+        "checkedAt": "2026-12-21T10:59:37.524Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2328,7 +2328,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/asvs",
-        "checkedAt": "2026-12-14T19:50:48.658Z",
+        "checkedAt": "2026-12-21T10:59:37.539Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2344,7 +2344,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/iot-security-testing-guide",
-        "checkedAt": "2026-12-14T19:50:48.659Z",
+        "checkedAt": "2026-12-21T10:59:37.576Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2366,7 +2366,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/juice-shop",
-        "checkedAt": "2026-12-14T19:50:48.699Z",
+        "checkedAt": "2026-12-21T10:59:37.583Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2382,7 +2382,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/top-10-for-large-language-model-applications",
-        "checkedAt": "2026-12-14T19:50:48.848Z",
+        "checkedAt": "2026-12-21T10:59:37.589Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2398,7 +2398,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/web-security-testing-guide",
-        "checkedAt": "2026-12-14T19:50:48.849Z",
+        "checkedAt": "2026-12-21T10:59:37.705Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2414,7 +2414,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/api-security-project",
-        "checkedAt": "2026-12-14T19:50:48.934Z",
+        "checkedAt": "2026-12-21T10:59:37.707Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2430,7 +2430,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://asvs.owasp.org/",
-        "checkedAt": "2026-12-14T19:50:48.961Z",
+        "checkedAt": "2026-12-21T10:59:37.710Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2446,7 +2446,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/crapi",
-        "checkedAt": "2026-12-14T19:50:48.963Z",
+        "checkedAt": "2026-12-21T10:59:37.715Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2462,7 +2462,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/devsecops-guideline",
-        "checkedAt": "2026-12-14T19:50:49.104Z",
+        "checkedAt": "2026-12-21T10:59:37.747Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2478,7 +2478,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/top-ten",
-        "checkedAt": "2026-12-14T19:50:49.117Z",
+        "checkedAt": "2026-12-21T10:59:37.770Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2494,7 +2494,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/web-security-testing-guide",
-        "checkedAt": "2026-12-14T19:50:49.125Z",
+        "checkedAt": "2026-12-21T10:59:37.814Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2516,7 +2516,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://owasp.org/projects/webgoat",
-        "checkedAt": "2026-12-14T19:50:49.127Z",
+        "checkedAt": "2026-12-21T10:59:37.840Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2538,7 +2538,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://owaspsamm.org/",
-        "checkedAt": "2026-12-14T19:50:49.291Z",
+        "checkedAt": "2026-12-21T10:59:37.944Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2554,7 +2554,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://paloalto-fw.networkershome.com/",
-        "checkedAt": "2026-12-14T19:50:49.328Z",
+        "checkedAt": "2026-12-21T10:59:37.990Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2569,8 +2569,8 @@
         "url": "https://picoctf.org/",
         "status": "healthy",
         "statusCode": 206,
-        "finalUrl": "https://picoctf.org/",
-        "checkedAt": "2026-12-14T19:50:49.330Z",
+        "finalUrl": "https://cylabacademy.org/",
+        "checkedAt": "2026-12-21T10:59:38.006Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2586,7 +2586,7 @@
         "status": "review",
         "statusCode": null,
         "finalUrl": null,
-        "checkedAt": "2026-12-14T19:50:49.340Z",
+        "checkedAt": "2026-12-21T10:59:38.020Z",
         "detail": "Could not confirm reachability (TypeError); manual review recommended",
         "entries": [
           {
@@ -2602,7 +2602,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security",
-        "checkedAt": "2026-12-14T19:50:49.378Z",
+        "checkedAt": "2026-12-21T10:59:38.022Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2636,7 +2636,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/access-control",
-        "checkedAt": "2026-12-14T19:50:49.489Z",
+        "checkedAt": "2026-12-21T10:59:38.026Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2652,7 +2652,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality",
-        "checkedAt": "2026-12-14T19:50:49.510Z",
+        "checkedAt": "2026-12-21T10:59:38.061Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2668,7 +2668,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/api-testing",
-        "checkedAt": "2026-12-14T19:50:49.710Z",
+        "checkedAt": "2026-12-21T10:59:38.140Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2684,7 +2684,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/authentication",
-        "checkedAt": "2026-12-14T19:50:49.745Z",
+        "checkedAt": "2026-12-21T10:59:38.142Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2700,7 +2700,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/cross-site-scripting",
-        "checkedAt": "2026-12-14T19:50:49.749Z",
+        "checkedAt": "2026-12-21T10:59:38.371Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2716,7 +2716,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded",
-        "checkedAt": "2026-12-14T19:50:49.831Z",
+        "checkedAt": "2026-12-21T10:59:38.413Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2732,7 +2732,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/csrf",
-        "checkedAt": "2026-12-14T19:50:49.982Z",
+        "checkedAt": "2026-12-21T10:59:38.454Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2748,7 +2748,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/file-path-traversal",
-        "checkedAt": "2026-12-14T19:50:50.074Z",
+        "checkedAt": "2026-12-21T10:59:38.524Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2764,7 +2764,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/file-upload",
-        "checkedAt": "2026-12-14T19:50:50.155Z",
+        "checkedAt": "2026-12-21T10:59:38.525Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2780,7 +2780,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/getting-started",
-        "checkedAt": "2026-12-14T19:50:50.207Z",
+        "checkedAt": "2026-12-21T10:59:38.528Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2796,7 +2796,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-on-debug-page",
-        "checkedAt": "2026-12-14T19:50:50.276Z",
+        "checkedAt": "2026-12-21T10:59:38.539Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2812,7 +2812,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://portswigger.net/web-security/learning-paths/sql-injection",
-        "checkedAt": "2026-12-14T19:50:50.277Z",
+        "checkedAt": "2026-12-21T10:59:38.582Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2828,7 +2828,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/request-smuggling/advanced",
-        "checkedAt": "2026-12-14T19:50:50.390Z",
+        "checkedAt": "2026-12-21T10:59:38.686Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2844,7 +2844,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/sql-injection",
-        "checkedAt": "2026-12-14T19:50:50.410Z",
+        "checkedAt": "2026-12-21T10:59:38.704Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2866,7 +2866,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/sql-injection/lab-login-bypass",
-        "checkedAt": "2026-12-14T19:50:50.428Z",
+        "checkedAt": "2026-12-21T10:59:38.724Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2882,7 +2882,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data",
-        "checkedAt": "2026-12-14T19:50:50.441Z",
+        "checkedAt": "2026-12-21T10:59:38.726Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2910,7 +2910,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/ssrf",
-        "checkedAt": "2026-12-14T19:50:50.485Z",
+        "checkedAt": "2026-12-21T10:59:38.728Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2926,7 +2926,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://portswigger.net/web-security/websockets",
-        "checkedAt": "2026-12-14T19:50:50.523Z",
+        "checkedAt": "2026-12-21T10:59:38.817Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -2942,7 +2942,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://prime-suspect-crypto-ctf.onrender.com/",
-        "checkedAt": "2026-12-14T19:50:50.526Z",
+        "checkedAt": "2026-12-21T10:59:38.831Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2958,7 +2958,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://pwn.college/",
-        "checkedAt": "2026-12-14T19:50:50.544Z",
+        "checkedAt": "2026-12-21T10:59:38.852Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2974,7 +2974,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/analyser-artefacts-navigation",
-        "checkedAt": "2026-12-14T19:50:50.608Z",
+        "checkedAt": "2026-12-21T10:59:38.857Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -2990,7 +2990,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/analyser-donnees-cloud-mobile",
-        "checkedAt": "2026-12-14T19:50:50.641Z",
+        "checkedAt": "2026-12-21T10:59:38.915Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3012,7 +3012,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/analyser-emails-forensiques",
-        "checkedAt": "2026-12-14T19:50:50.698Z",
+        "checkedAt": "2026-12-21T10:59:38.925Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3034,7 +3034,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/analyser-geolocalisation-medias",
-        "checkedAt": "2026-12-14T19:50:50.732Z",
+        "checkedAt": "2026-12-21T10:59:38.977Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3056,7 +3056,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/analyser-journaux-securite",
-        "checkedAt": "2026-12-14T19:50:50.801Z",
+        "checkedAt": "2026-12-21T10:59:39.028Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3078,7 +3078,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/analyser-trafic-reseau",
-        "checkedAt": "2026-12-14T19:50:50.807Z",
+        "checkedAt": "2026-12-21T10:59:39.055Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3094,7 +3094,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/auditer-posture-cloud-openstack-m1",
-        "checkedAt": "2026-12-14T19:50:50.828Z",
+        "checkedAt": "2026-12-21T10:59:39.098Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3122,7 +3122,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/chaine-attaque-multi-etapes-k8s-m1",
-        "checkedAt": "2026-12-14T19:50:51.176Z",
+        "checkedAt": "2026-12-21T10:59:39.246Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3138,7 +3138,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/configurer-roles-acces-cloud",
-        "checkedAt": "2026-12-14T19:50:51.301Z",
+        "checkedAt": "2026-12-21T10:59:39.258Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3166,7 +3166,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/corriger-fuite-stockage-objet-openstack-m1",
-        "checkedAt": "2026-12-14T19:50:51.309Z",
+        "checkedAt": "2026-12-21T10:59:39.270Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3182,7 +3182,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/corriger-groupe-securite-permissif-openstack-m1",
-        "checkedAt": "2026-12-14T19:50:51.330Z",
+        "checkedAt": "2026-12-21T10:59:39.327Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3198,7 +3198,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/corriger-rbac-moindre-privilege-k8s-m1",
-        "checkedAt": "2026-12-14T19:50:51.354Z",
+        "checkedAt": "2026-12-21T10:59:39.333Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3214,7 +3214,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/decouverte-compte-cloud-m1",
-        "checkedAt": "2026-12-14T19:50:51.357Z",
+        "checkedAt": "2026-12-21T10:59:39.387Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3230,7 +3230,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/detecter-attaques-live-wazuh",
-        "checkedAt": "2026-12-14T19:50:51.359Z",
+        "checkedAt": "2026-12-21T10:59:39.404Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3252,7 +3252,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/investiguer-endpoint-windows-compromis-m1",
-        "checkedAt": "2026-12-14T19:50:51.385Z",
+        "checkedAt": "2026-12-21T10:59:39.458Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3268,7 +3268,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/investiguer-routeur-linux-compromis",
-        "checkedAt": "2026-12-14T19:50:51.633Z",
+        "checkedAt": "2026-12-21T10:59:39.607Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3284,7 +3284,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/labs/investiguer-serveur-compromis",
-        "checkedAt": "2026-12-14T19:50:51.834Z",
+        "checkedAt": "2026-12-21T10:59:39.611Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3300,7 +3300,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/scenarios/audit-cloud-gouvernance-capstone-m1",
-        "checkedAt": "2026-12-14T19:50:51.848Z",
+        "checkedAt": "2026-12-21T10:59:39.616Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3322,7 +3322,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://rangewx.com/en/scenarios/phishing-fausse-facture",
-        "checkedAt": "2026-12-14T19:50:52.020Z",
+        "checkedAt": "2026-12-21T10:59:39.664Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3338,7 +3338,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://remnux.org/",
-        "checkedAt": "2026-12-14T19:50:52.039Z",
+        "checkedAt": "2026-12-21T10:59:39.671Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -3354,7 +3354,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://schema.ocsf.io/",
-        "checkedAt": "2026-12-14T19:50:52.063Z",
+        "checkedAt": "2026-12-21T10:59:39.728Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3370,7 +3370,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://securitylab.github.com/",
-        "checkedAt": "2026-12-14T19:50:52.092Z",
+        "checkedAt": "2026-12-21T10:59:39.731Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -3386,7 +3386,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://securityscorecards.dev/",
-        "checkedAt": "2026-12-14T19:50:52.105Z",
+        "checkedAt": "2026-12-21T10:59:39.783Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -3402,7 +3402,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.netacad.com/",
-        "checkedAt": "2026-12-14T19:50:52.133Z",
+        "checkedAt": "2026-12-21T10:59:39.807Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -3418,7 +3418,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://slsa.dev/",
-        "checkedAt": "2026-12-14T19:50:52.225Z",
+        "checkedAt": "2026-12-21T10:59:39.808Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -3440,7 +3440,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://threatfox.abuse.ch/",
-        "checkedAt": "2026-12-14T19:50:52.281Z",
+        "checkedAt": "2026-12-21T10:59:39.941Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3456,7 +3456,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://top10.owasp.org/2025/",
-        "checkedAt": "2026-12-14T19:50:52.293Z",
+        "checkedAt": "2026-12-21T10:59:39.959Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -3478,7 +3478,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/path/outline/azuresecurity",
-        "checkedAt": "2026-12-14T19:50:52.319Z",
+        "checkedAt": "2026-12-21T10:59:39.963Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3494,7 +3494,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/path/outline/cybersecurity101",
-        "checkedAt": "2026-12-14T19:50:52.389Z",
+        "checkedAt": "2026-12-21T10:59:39.990Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3510,7 +3510,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/path/outline/jrpenetrationtester",
-        "checkedAt": "2026-12-14T19:50:52.441Z",
+        "checkedAt": "2026-12-21T10:59:39.998Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3526,7 +3526,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/path/outline/soclevel1",
-        "checkedAt": "2026-12-14T19:50:52.476Z",
+        "checkedAt": "2026-12-21T10:59:40.018Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3542,7 +3542,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/r/rooms",
-        "checkedAt": "2026-12-14T19:50:52.484Z",
+        "checkedAt": "2026-12-21T10:59:40.066Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3558,7 +3558,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/alerttriagewithsplunk",
-        "checkedAt": "2026-12-14T19:50:52.495Z",
+        "checkedAt": "2026-12-21T10:59:40.115Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3574,7 +3574,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/btautopsye0",
-        "checkedAt": "2026-12-14T19:50:52.529Z",
+        "checkedAt": "2026-12-21T10:59:40.128Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3590,7 +3590,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/dnsindetail",
-        "checkedAt": "2026-12-14T19:50:52.542Z",
+        "checkedAt": "2026-12-21T10:59:40.191Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3606,7 +3606,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/httpindetail",
-        "checkedAt": "2026-12-14T19:50:52.552Z",
+        "checkedAt": "2026-12-21T10:59:40.205Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3622,7 +3622,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/linuxfundamentalspart1",
-        "checkedAt": "2026-12-14T19:50:52.563Z",
+        "checkedAt": "2026-12-21T10:59:40.222Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3638,7 +3638,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/linuxloggingforsoc",
-        "checkedAt": "2026-12-14T19:50:52.577Z",
+        "checkedAt": "2026-12-21T10:59:40.229Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3654,7 +3654,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/loganalysiswithsiem",
-        "checkedAt": "2026-12-14T19:50:52.641Z",
+        "checkedAt": "2026-12-21T10:59:40.239Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3670,7 +3670,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/loglesshunt",
-        "checkedAt": "2026-12-14T19:50:52.721Z",
+        "checkedAt": "2026-12-21T10:59:40.251Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3686,7 +3686,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/splunkexploringspl",
-        "checkedAt": "2026-12-14T19:50:52.727Z",
+        "checkedAt": "2026-12-21T10:59:40.266Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3708,7 +3708,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/windowscommandline",
-        "checkedAt": "2026-12-14T19:50:52.758Z",
+        "checkedAt": "2026-12-21T10:59:40.277Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3724,7 +3724,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/windowseventlogs",
-        "checkedAt": "2026-12-14T19:50:52.769Z",
+        "checkedAt": "2026-12-21T10:59:40.283Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3740,7 +3740,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/windowsloggingforsoc",
-        "checkedAt": "2026-12-14T19:50:52.781Z",
+        "checkedAt": "2026-12-21T10:59:40.291Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3762,7 +3762,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/windowspowershell",
-        "checkedAt": "2026-12-14T19:50:52.826Z",
+        "checkedAt": "2026-12-21T10:59:40.292Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3778,7 +3778,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/windowsthreatdetection1",
-        "checkedAt": "2026-12-14T19:50:52.830Z",
+        "checkedAt": "2026-12-21T10:59:40.320Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3800,7 +3800,7 @@
         "status": "review",
         "statusCode": 429,
         "finalUrl": "https://tryhackme.com/room/wiresharkthebasics",
-        "checkedAt": "2026-12-14T19:50:52.839Z",
+        "checkedAt": "2026-12-21T10:59:40.369Z",
         "detail": "HTTP 429; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -3822,7 +3822,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://urlscan.io/docs/",
-        "checkedAt": "2026-12-14T19:50:52.855Z",
+        "checkedAt": "2026-12-21T10:59:40.425Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3838,7 +3838,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://volatility3.readthedocs.io/en/stable/",
-        "checkedAt": "2026-12-14T19:50:52.874Z",
+        "checkedAt": "2026-12-21T10:59:40.476Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3860,7 +3860,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://volatility3.readthedocs.io/en/latest/",
-        "checkedAt": "2026-12-14T19:50:52.941Z",
+        "checkedAt": "2026-12-21T10:59:40.489Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3876,7 +3876,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.athena-ctf.com/practice",
-        "checkedAt": "2026-12-14T19:50:52.983Z",
+        "checkedAt": "2026-12-21T10:59:40.495Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -3904,7 +3904,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.atomicredteam.io/docs/atomic-red-team",
-        "checkedAt": "2026-12-14T19:50:52.989Z",
+        "checkedAt": "2026-12-21T10:59:40.507Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3920,7 +3920,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.autopsy.com/",
-        "checkedAt": "2026-12-14T19:50:52.992Z",
+        "checkedAt": "2026-12-21T10:59:40.539Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3936,7 +3936,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.autopsy.com/support-thank-you/",
-        "checkedAt": "2026-12-14T19:50:53.008Z",
+        "checkedAt": "2026-12-21T10:59:40.566Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3952,7 +3952,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.autopsy.com/training/",
-        "checkedAt": "2026-12-14T19:50:53.025Z",
+        "checkedAt": "2026-12-21T10:59:40.586Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -3968,7 +3968,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.circl.lu/doc/misp/",
-        "checkedAt": "2026-12-14T19:50:53.207Z",
+        "checkedAt": "2026-12-21T10:59:40.741Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -3984,7 +3984,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
-        "checkedAt": "2026-12-14T19:50:53.215Z",
+        "checkedAt": "2026-12-21T10:59:40.757Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4000,7 +4000,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisa.gov/topics/industrial-control-systems/ics-training-calendar",
-        "checkedAt": "2026-12-14T19:50:53.280Z",
+        "checkedAt": "2026-12-21T10:59:40.824Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4016,7 +4016,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "checkedAt": "2026-12-14T19:50:53.394Z",
+        "checkedAt": "2026-12-21T10:59:40.957Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4032,7 +4032,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisa.gov/resources-tools",
-        "checkedAt": "2026-12-14T19:50:53.478Z",
+        "checkedAt": "2026-12-21T10:59:40.978Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4048,7 +4048,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisa.gov/securebydesign",
-        "checkedAt": "2026-12-14T19:50:53.528Z",
+        "checkedAt": "2026-12-21T10:59:40.986Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4064,7 +4064,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.cisa.gov/sites/default/files/publications/19_1106_cisa_CISA_Cyber_Essentials_S508C_1.pdf",
-        "checkedAt": "2026-12-14T19:50:53.545Z",
+        "checkedAt": "2026-12-21T10:59:40.999Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4080,7 +4080,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisa.gov/topics/industrial-control-systems/ics-training-calendar",
-        "checkedAt": "2026-12-14T19:50:53.568Z",
+        "checkedAt": "2026-12-21T10:59:41.003Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4096,7 +4096,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
-        "checkedAt": "2026-12-14T19:50:53.607Z",
+        "checkedAt": "2026-12-21T10:59:41.020Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4112,7 +4112,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisecurity.org/cis-benchmarks",
-        "checkedAt": "2026-12-14T19:50:53.610Z",
+        "checkedAt": "2026-12-21T10:59:41.032Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4128,7 +4128,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.cisecurity.org/controls",
-        "checkedAt": "2026-12-14T19:50:53.651Z",
+        "checkedAt": "2026-12-21T10:59:41.045Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4150,7 +4150,7 @@
         "status": "review",
         "statusCode": 403,
         "finalUrl": "https://www.classcentral.com/course/youtube-but-is-it-malware-431619",
-        "checkedAt": "2026-12-14T19:50:53.714Z",
+        "checkedAt": "2026-12-21T10:59:41.058Z",
         "detail": "HTTP 403; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -4166,7 +4166,7 @@
         "status": "review",
         "statusCode": 403,
         "finalUrl": "https://www.classcentral.com/course/youtube-detecting-malicious-files-with-yara-rules-as-they-traverse-the-network-163574",
-        "checkedAt": "2026-12-14T19:50:53.732Z",
+        "checkedAt": "2026-12-21T10:59:41.061Z",
         "detail": "HTTP 403; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -4182,7 +4182,7 @@
         "status": "review",
         "statusCode": 403,
         "finalUrl": "https://www.cloudflare.com/learning/",
-        "checkedAt": "2026-12-14T19:50:53.734Z",
+        "checkedAt": "2026-12-21T10:59:41.129Z",
         "detail": "HTTP 403; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -4198,7 +4198,7 @@
         "status": "review",
         "statusCode": 403,
         "finalUrl": "https://www.cloudflare.com/learning/dns/what-is-dns/",
-        "checkedAt": "2026-12-14T19:50:53.763Z",
+        "checkedAt": "2026-12-21T10:59:41.244Z",
         "detail": "HTTP 403; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -4214,7 +4214,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.comptia.org/en-us/certifications/security/",
-        "checkedAt": "2026-12-14T19:50:53.773Z",
+        "checkedAt": "2026-12-21T10:59:41.255Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4230,7 +4230,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.coursera.org/professional-certificates/google-cybersecurity",
-        "checkedAt": "2026-12-14T19:50:53.790Z",
+        "checkedAt": "2026-12-21T10:59:41.262Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4246,7 +4246,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.cryptool.org/en/",
-        "checkedAt": "2026-12-14T19:50:53.862Z",
+        "checkedAt": "2026-12-21T10:59:41.263Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4262,7 +4262,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.cyberseek.org/",
-        "checkedAt": "2026-12-14T19:50:53.886Z",
+        "checkedAt": "2026-12-21T10:59:41.265Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4278,7 +4278,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.damnvulnerabledefi.xyz/",
-        "checkedAt": "2026-12-14T19:50:53.891Z",
+        "checkedAt": "2026-12-21T10:59:41.319Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4300,7 +4300,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.elastic.co/security-labs",
-        "checkedAt": "2026-12-14T19:50:53.905Z",
+        "checkedAt": "2026-12-21T10:59:41.334Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4316,7 +4316,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.enisa.europa.eu/topics/skills-and-competences",
-        "checkedAt": "2026-12-14T19:50:53.944Z",
+        "checkedAt": "2026-12-21T10:59:41.386Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4332,7 +4332,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.isc2.org/certifications/cc",
-        "checkedAt": "2026-12-14T19:50:54.311Z",
+        "checkedAt": "2026-12-21T10:59:41.429Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4348,7 +4348,7 @@
         "status": "review",
         "statusCode": null,
         "finalUrl": null,
-        "checkedAt": "2026-12-14T19:50:54.357Z",
+        "checkedAt": "2026-12-21T10:59:41.518Z",
         "detail": "Timed out after 10000 ms; manual review recommended",
         "entries": [
           {
@@ -4364,7 +4364,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.malware-traffic-analysis.net/",
-        "checkedAt": "2026-12-14T19:50:54.373Z",
+        "checkedAt": "2026-12-21T10:59:41.685Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4386,7 +4386,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/cyberframework",
-        "checkedAt": "2026-12-14T19:50:54.374Z",
+        "checkedAt": "2026-12-21T10:59:41.686Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4420,7 +4420,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/cyberframework/profiles",
-        "checkedAt": "2026-12-14T19:50:54.437Z",
+        "checkedAt": "2026-12-21T10:59:41.716Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4448,7 +4448,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/cyberframework/quick-start-guides",
-        "checkedAt": "2026-12-14T19:50:54.465Z",
+        "checkedAt": "2026-12-21T10:59:41.753Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4464,7 +4464,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/cyberframework/videos",
-        "checkedAt": "2026-12-14T19:50:54.538Z",
+        "checkedAt": "2026-12-21T10:59:41.765Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4486,7 +4486,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/itl/ai-risk-management-framework",
-        "checkedAt": "2026-12-14T19:50:54.632Z",
+        "checkedAt": "2026-12-21T10:59:41.767Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4502,7 +4502,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
-        "checkedAt": "2026-12-14T19:50:54.655Z",
+        "checkedAt": "2026-12-21T10:59:41.780Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4518,7 +4518,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/international-cybersecurity-workforce",
-        "checkedAt": "2026-12-14T19:50:54.678Z",
+        "checkedAt": "2026-12-21T10:59:41.801Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4534,7 +4534,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/resources/learner-resources",
-        "checkedAt": "2026-12-14T19:50:54.691Z",
+        "checkedAt": "2026-12-21T10:59:41.865Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4550,7 +4550,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/itl/applied-cybersecurity/nice/resources/cyber-careers",
-        "checkedAt": "2026-12-14T19:50:54.716Z",
+        "checkedAt": "2026-12-21T10:59:41.870Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4566,7 +4566,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/itl/applied-cybersecurity/nice/free-and-low-cost-online-cybersecurity-learning-content",
-        "checkedAt": "2026-12-14T19:50:54.787Z",
+        "checkedAt": "2026-12-21T10:59:41.887Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4582,7 +4582,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.nist.gov/privacy-framework",
-        "checkedAt": "2026-12-14T19:50:54.802Z",
+        "checkedAt": "2026-12-21T10:59:41.902Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4598,7 +4598,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.practicalnetworking.net/",
-        "checkedAt": "2026-12-14T19:50:54.909Z",
+        "checkedAt": "2026-12-21T10:59:41.915Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4614,7 +4614,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.practicalnetworking.net/stand-alone/subnetting-mastery/",
-        "checkedAt": "2026-12-14T19:50:54.949Z",
+        "checkedAt": "2026-12-21T10:59:41.918Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4628,10 +4628,10 @@
       {
         "url": "https://www.splunk.com/en_us/blog/learn/splunk-tutorials.html",
         "status": "healthy",
-        "statusCode": 206,
+        "statusCode": 200,
         "finalUrl": "https://www.splunk.com/en_us/blog/learn/splunk-tutorials.html",
-        "checkedAt": "2026-12-14T19:50:55.292Z",
-        "detail": "HTTP range request responded; content not inspected",
+        "checkedAt": "2026-12-21T10:59:41.949Z",
+        "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
             "id": "splunk-search-basics-official-docs",
@@ -4646,7 +4646,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.splunk.com/en_us/training/free-courses/overview.html",
-        "checkedAt": "2026-12-14T19:50:55.362Z",
+        "checkedAt": "2026-12-21T10:59:41.953Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4680,7 +4680,7 @@
         "status": "review",
         "statusCode": 403,
         "finalUrl": "https://www.srxlabs.com/learning/",
-        "checkedAt": "2026-12-14T19:50:55.378Z",
+        "checkedAt": "2026-12-21T10:59:42.001Z",
         "detail": "HTTP 403; access restriction or automated-request blocking may apply",
         "entries": [
           {
@@ -4696,7 +4696,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.stratosphereips.org/datasets-ctu13",
-        "checkedAt": "2026-12-14T19:50:55.458Z",
+        "checkedAt": "2026-12-21T10:59:42.052Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4712,7 +4712,7 @@
         "status": "review",
         "statusCode": null,
         "finalUrl": null,
-        "checkedAt": "2026-12-14T19:50:55.552Z",
+        "checkedAt": "2026-12-21T10:59:42.061Z",
         "detail": "Could not confirm reachability (TypeError); manual review recommended",
         "entries": [
           {
@@ -4728,7 +4728,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.unb.ca/cic/datasets/ids-2017.html",
-        "checkedAt": "2026-12-14T19:50:55.563Z",
+        "checkedAt": "2026-12-21T10:59:42.110Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4744,7 +4744,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.wireshark.org/docs/",
-        "checkedAt": "2026-12-14T19:50:55.712Z",
+        "checkedAt": "2026-12-21T10:59:42.149Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4766,7 +4766,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.wireshark.org/docs/wsug_html_chunked/",
-        "checkedAt": "2026-12-14T19:50:55.732Z",
+        "checkedAt": "2026-12-21T10:59:42.203Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4782,7 +4782,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.wireshark.org/resources",
-        "checkedAt": "2026-12-14T19:50:55.786Z",
+        "checkedAt": "2026-12-21T10:59:42.251Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -4798,7 +4798,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/playlist?list=PLIFyRwBY_4bQUE4IB5c4VPRyDoLgOdExE",
-        "checkedAt": "2026-12-14T19:50:55.836Z",
+        "checkedAt": "2026-12-21T10:59:42.254Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4814,7 +4814,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=-fV7jZwZuGQ",
-        "checkedAt": "2026-12-14T19:50:55.840Z",
+        "checkedAt": "2026-12-21T10:59:42.256Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4830,7 +4830,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=-jhZwIRIIrc",
-        "checkedAt": "2026-12-14T19:50:55.865Z",
+        "checkedAt": "2026-12-21T10:59:42.259Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4846,7 +4846,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=2EUxOc_LNd8",
-        "checkedAt": "2026-12-14T19:50:55.968Z",
+        "checkedAt": "2026-12-21T10:59:42.331Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4862,7 +4862,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=2SSZs7coCKQ",
-        "checkedAt": "2026-12-14T19:50:55.985Z",
+        "checkedAt": "2026-12-21T10:59:42.334Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4878,7 +4878,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=2SYknklVHqU",
-        "checkedAt": "2026-12-14T19:50:56.007Z",
+        "checkedAt": "2026-12-21T10:59:42.337Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4894,7 +4894,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=3Kq1MIfTWCE",
-        "checkedAt": "2026-12-14T19:50:56.017Z",
+        "checkedAt": "2026-12-21T10:59:42.345Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4910,7 +4910,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=6ZvyZhk84ts",
-        "checkedAt": "2026-12-14T19:50:56.022Z",
+        "checkedAt": "2026-12-21T10:59:42.405Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4926,7 +4926,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=7An7BB-CcQI",
-        "checkedAt": "2026-12-14T19:50:56.077Z",
+        "checkedAt": "2026-12-21T10:59:42.411Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4942,7 +4942,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=9RfsRn7m7OE",
-        "checkedAt": "2026-12-14T19:50:56.108Z",
+        "checkedAt": "2026-12-21T10:59:42.426Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4958,7 +4958,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=AJ1XS_3Waas",
-        "checkedAt": "2026-12-14T19:50:56.119Z",
+        "checkedAt": "2026-12-21T10:59:42.428Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4974,7 +4974,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=B-MwKnNBh5s",
-        "checkedAt": "2026-12-14T19:50:56.148Z",
+        "checkedAt": "2026-12-21T10:59:42.470Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -4990,7 +4990,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=Bw__xplbx1o",
-        "checkedAt": "2026-12-14T19:50:56.150Z",
+        "checkedAt": "2026-12-21T10:59:42.476Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5006,7 +5006,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=BWZ-MHIhqjM",
-        "checkedAt": "2026-12-14T19:50:56.173Z",
+        "checkedAt": "2026-12-21T10:59:42.483Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5022,7 +5022,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=dHthJNFt-NI",
-        "checkedAt": "2026-12-14T19:50:56.187Z",
+        "checkedAt": "2026-12-21T10:59:42.487Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5038,7 +5038,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=F61G2CMbkos",
-        "checkedAt": "2026-12-14T19:50:56.201Z",
+        "checkedAt": "2026-12-21T10:59:42.536Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5054,7 +5054,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=gLJdrXPn0ns",
-        "checkedAt": "2026-12-14T19:50:56.206Z",
+        "checkedAt": "2026-12-21T10:59:42.540Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5070,7 +5070,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=gWclBdzBzDM",
-        "checkedAt": "2026-12-14T19:50:56.258Z",
+        "checkedAt": "2026-12-21T10:59:42.553Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5086,7 +5086,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=hF95PiItWtM",
-        "checkedAt": "2026-12-14T19:50:56.261Z",
+        "checkedAt": "2026-12-21T10:59:42.559Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5102,7 +5102,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=hqfmOaFGDoo",
-        "checkedAt": "2026-12-14T19:50:56.285Z",
+        "checkedAt": "2026-12-21T10:59:42.580Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5118,7 +5118,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=IHrGresKu2w",
-        "checkedAt": "2026-12-14T19:50:56.292Z",
+        "checkedAt": "2026-12-21T10:59:42.601Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5134,7 +5134,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=JB73TuX9DVs",
-        "checkedAt": "2026-12-14T19:50:56.302Z",
+        "checkedAt": "2026-12-21T10:59:42.614Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5150,7 +5150,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=jnM0KoRNO8o",
-        "checkedAt": "2026-12-14T19:50:56.331Z",
+        "checkedAt": "2026-12-21T10:59:42.623Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5166,7 +5166,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=JSP-yOBRbrg",
-        "checkedAt": "2026-12-14T19:50:56.345Z",
+        "checkedAt": "2026-12-21T10:59:42.630Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5182,7 +5182,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=lvSoxOMg5_c",
-        "checkedAt": "2026-12-14T19:50:56.369Z",
+        "checkedAt": "2026-12-21T10:59:42.649Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5198,7 +5198,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=NdTu3bDTBbo",
-        "checkedAt": "2026-12-14T19:50:56.376Z",
+        "checkedAt": "2026-12-21T10:59:42.665Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5214,7 +5214,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=nMGbK-ALaVg",
-        "checkedAt": "2026-12-14T19:50:56.385Z",
+        "checkedAt": "2026-12-21T10:59:42.689Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5230,7 +5230,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=pPPiaGU12Og",
-        "checkedAt": "2026-12-14T19:50:56.404Z",
+        "checkedAt": "2026-12-21T10:59:42.695Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5246,7 +5246,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=pZ2Nu8LqJvE",
-        "checkedAt": "2026-12-14T19:50:56.411Z",
+        "checkedAt": "2026-12-21T10:59:42.702Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5262,7 +5262,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=QaUxdtNfbd8",
-        "checkedAt": "2026-12-14T19:50:56.446Z",
+        "checkedAt": "2026-12-21T10:59:42.711Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5278,7 +5278,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=QgLkJ_J2pp4",
-        "checkedAt": "2026-12-14T19:50:56.463Z",
+        "checkedAt": "2026-12-21T10:59:42.730Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5294,7 +5294,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=QjPFjd8GJWY",
-        "checkedAt": "2026-12-14T19:50:56.475Z",
+        "checkedAt": "2026-12-21T10:59:42.755Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5310,7 +5310,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=QT81wcuoRFY",
-        "checkedAt": "2026-12-14T19:50:56.523Z",
+        "checkedAt": "2026-12-21T10:59:42.760Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5326,7 +5326,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=qwA6MmbeGNo",
-        "checkedAt": "2026-12-14T19:50:56.525Z",
+        "checkedAt": "2026-12-21T10:59:42.770Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5342,7 +5342,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=qyNWK6k-W1Y",
-        "checkedAt": "2026-12-14T19:50:56.527Z",
+        "checkedAt": "2026-12-21T10:59:42.771Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5358,7 +5358,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=Sopg0HJsk78",
-        "checkedAt": "2026-12-14T19:50:56.534Z",
+        "checkedAt": "2026-12-21T10:59:42.795Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5374,7 +5374,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=sZgYmie-DpY",
-        "checkedAt": "2026-12-14T19:50:56.555Z",
+        "checkedAt": "2026-12-21T10:59:42.828Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5390,7 +5390,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=tDgxcJ52Dg8",
-        "checkedAt": "2026-12-14T19:50:56.568Z",
+        "checkedAt": "2026-12-21T10:59:42.829Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5406,7 +5406,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=Uk3DEgY5Ue8",
-        "checkedAt": "2026-12-14T19:50:56.603Z",
+        "checkedAt": "2026-12-21T10:59:42.835Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5422,7 +5422,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=vd5lgIJKmYs",
-        "checkedAt": "2026-12-14T19:50:56.604Z",
+        "checkedAt": "2026-12-21T10:59:42.837Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5438,7 +5438,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=vnlF4nZ2AL4",
-        "checkedAt": "2026-12-14T19:50:56.607Z",
+        "checkedAt": "2026-12-21T10:59:42.855Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5454,7 +5454,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=VNp35Uw_bSM",
-        "checkedAt": "2026-12-14T19:50:56.630Z",
+        "checkedAt": "2026-12-21T10:59:42.860Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5470,7 +5470,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=wtu-rAqk3ag",
-        "checkedAt": "2026-12-14T19:50:56.654Z",
+        "checkedAt": "2026-12-21T10:59:42.899Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5486,7 +5486,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=xiUvOGr7Zfg",
-        "checkedAt": "2026-12-14T19:50:56.687Z",
+        "checkedAt": "2026-12-21T10:59:42.901Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5502,7 +5502,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=XRwI88i7Hjw",
-        "checkedAt": "2026-12-14T19:50:56.691Z",
+        "checkedAt": "2026-12-21T10:59:42.907Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5518,7 +5518,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=YM3UWuvIJyc",
-        "checkedAt": "2026-12-14T19:50:56.710Z",
+        "checkedAt": "2026-12-21T10:59:42.916Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5534,7 +5534,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=YTnyeyrFWdE",
-        "checkedAt": "2026-12-14T19:50:56.713Z",
+        "checkedAt": "2026-12-21T10:59:42.921Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5550,7 +5550,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=Yxv1suJYMI8",
-        "checkedAt": "2026-12-14T19:50:56.723Z",
+        "checkedAt": "2026-12-21T10:59:42.928Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5566,7 +5566,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://www.youtube.com/watch?v=zzpz3VYKzUw",
-        "checkedAt": "2026-12-14T19:50:56.731Z",
+        "checkedAt": "2026-12-21T10:59:42.965Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5582,7 +5582,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://www.zaproxy.org/docs/",
-        "checkedAt": "2026-12-14T19:50:56.782Z",
+        "checkedAt": "2026-12-21T10:59:42.968Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -5598,7 +5598,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://yara.readthedocs.io/en/stable/",
-        "checkedAt": "2026-12-14T19:50:56.792Z",
+        "checkedAt": "2026-12-21T10:59:42.973Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5632,7 +5632,7 @@
         "status": "healthy",
         "statusCode": 200,
         "finalUrl": "https://zeek.org/events/webinars/",
-        "checkedAt": "2026-12-14T19:50:56.794Z",
+        "checkedAt": "2026-12-21T10:59:42.981Z",
         "detail": "HTTP 200; content and access terms not verified",
         "entries": [
           {
@@ -5672,7 +5672,7 @@
         "status": "healthy",
         "statusCode": 206,
         "finalUrl": "https://zscaler.networkershome.com/",
-        "checkedAt": "2026-12-14T19:50:56.849Z",
+        "checkedAt": "2026-12-21T10:59:42.983Z",
         "detail": "HTTP range request responded; content not inspected",
         "entries": [
           {
@@ -5687,6 +5687,54 @@
   },
   "candidates": {
     "rss": [
+      {
+        "kind": "publisher-feed",
+        "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+        "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+        "source": "AWS Security Blog",
+        "publishedAt": "2026-12-19T00:58:28+00:00",
+        "publishedDateStatus": "date found in feed",
+        "sourceCategory": "cloud security",
+        "sourceTrust": "official vendor blog",
+        "summary": "Threat actors, including state-linked and financially motivated groups, need far less hands-on skill at the keyboard. They pass the intrusion to an orchestrator; a control layer that plans, routes and governs tasks across a team of AI agents and their tools. A planner agent decides what to try next, and worker agents run offensive tools […]",
+        "suggestedTopics": [
+          "Cloud Security"
+        ],
+        "learningRelevanceScore": 4,
+        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
+      },
+      {
+        "kind": "publisher-feed",
+        "title": "What to do when you suspect a security event in your AWS account",
+        "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
+        "source": "AWS Security Blog",
+        "publishedAt": "2026-12-17T02:31:25+00:00",
+        "publishedDateStatus": "date found in feed",
+        "sourceCategory": "cloud security",
+        "sourceTrust": "official vendor blog",
+        "summary": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover, and which preventive guardrails […]",
+        "suggestedTopics": [
+          "Cloud Security"
+        ],
+        "learningRelevanceScore": 4,
+        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
+      },
+      {
+        "kind": "publisher-feed",
+        "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+        "source": "Microsoft Security Blog",
+        "publishedAt": "2026-12-14T18:45:07+00:00",
+        "publishedDateStatus": "date found in feed",
+        "sourceCategory": "SOC / cloud / identity",
+        "sourceTrust": "official vendor blog",
+        "summary": " Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Se",
+        "suggestedTopics": [
+          "Web Security"
+        ],
+        "learningRelevanceScore": 4,
+        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
+      },
       {
         "kind": "publisher-feed",
         "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
@@ -5722,14 +5770,81 @@
       },
       {
         "kind": "publisher-feed",
-        "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-        "url": "https://isc.sans.edu/diary/rss/33618",
+        "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+        "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+        "source": "AWS Security Blog",
+        "publishedAt": "2026-12-17T20:05:31+00:00",
+        "publishedDateStatus": "date found in feed",
+        "sourceCategory": "cloud security",
+        "sourceTrust": "official vendor blog",
+        "summary": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and query results run in one AWS Region. Consider a national rooftop-solar subsidy program in India. Program analysts want to ask questions about enrollment, subsidy disbursement, and installation data on […]",
+        "suggestedTopics": [
+          "Cloud Security"
+        ],
+        "learningRelevanceScore": 3,
+        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
+      },
+      {
+        "kind": "publisher-feed",
+        "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+        "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+        "source": "AWS Security Blog",
+        "publishedAt": "2026-12-17T19:29:22+00:00",
+        "publishedDateStatus": "date found in feed",
+        "sourceCategory": "cloud security",
+        "sourceTrust": "official vendor blog",
+        "summary": "Today, we’re announcing AWS IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management (IAM). CODA lets service providers manage time-bound access to AWS accounts outside their organization, without provisioning and tracking IAM roles by hand. CODA is an opt-in service today and is available at no additional charge […]",
+        "suggestedTopics": [
+          "Cloud Security"
+        ],
+        "learningRelevanceScore": 3,
+        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
+      },
+      {
+        "kind": "publisher-feed",
+        "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+        "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+        "source": "AWS Security Blog",
+        "publishedAt": "2026-12-17T17:00:02+00:00",
+        "publishedDateStatus": "date found in feed",
+        "sourceCategory": "cloud security",
+        "sourceTrust": "official vendor blog",
+        "summary": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet through DNS during a training run. That makes […]",
+        "suggestedTopics": [
+          "Networking",
+          "Cloud Security",
+          "GRC"
+        ],
+        "learningRelevanceScore": 3,
+        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
+      },
+      {
+        "kind": "publisher-feed",
+        "title": "Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook",
+        "url": "https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
+        "source": "AWS Security Blog",
+        "publishedAt": "2026-12-15T18:21:22+00:00",
+        "publishedDateStatus": "date found in feed",
+        "sourceCategory": "cloud security",
+        "sourceTrust": "official vendor blog",
+        "summary": "November 20, 2025:&nbsp;Original publication date of this post. This post has been updated to reference the most recent version of the LZA Compliance Workbook (v1.4.0) published to AWS Artifact and to introduce the Controls Acceptance Testing Suite (CATS). We’re pleased to announce the availability of the latest sample security baseline from Landing Zone Accelerator on […]",
+        "suggestedTopics": [
+          "Cloud Security",
+          "GRC"
+        ],
+        "learningRelevanceScore": 3,
+        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
+      },
+      {
+        "kind": "publisher-feed",
+        "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+        "url": "https://isc.sans.edu/diary/rss/33626",
         "source": "SANS Internet Storm Center",
-        "publishedAt": "2026-12-13T15:02:32+00:00",
+        "publishedAt": "2026-12-15T13:33:19+00:00",
         "publishedDateStatus": "date found in feed",
         "sourceCategory": "networking / incident response",
         "sourceTrust": "security education and research",
-        "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems. &#xd;",
+        "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
         "suggestedTopics": [
           "Review topic manually"
         ],
@@ -5771,22 +5886,6 @@
       },
       {
         "kind": "publisher-feed",
-        "title": "Threat actors use AI-assisted framework to target Linux systems",
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-        "source": "Microsoft Security Blog",
-        "publishedAt": "2026-12-01T22:34:57+00:00",
-        "publishedDateStatus": "date found in feed",
-        "sourceCategory": "SOC / cloud / identity",
-        "sourceTrust": "official vendor blog",
-        "summary": " Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog . ",
-        "suggestedTopics": [
-          "Web Security"
-        ],
-        "learningRelevanceScore": 3,
-        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
-      },
-      {
-        "kind": "publisher-feed",
         "title": "Announcing the general availability of AWS Assurance",
         "url": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
         "source": "AWS Security Blog",
@@ -5805,35 +5904,35 @@
       },
       {
         "kind": "publisher-feed",
-        "title": "Reduce operational overhead by migrating from AWS CloudHSM to AWS KMS",
-        "url": "https://aws.amazon.com/blogs/security/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/",
-        "source": "AWS Security Blog",
-        "publishedAt": "2026-11-25T19:54:52+00:00",
+        "title": "MDASH helps teams strengthen cryptography in source code",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+        "source": "Microsoft Security Blog",
+        "publishedAt": "2026-12-18T17:00:00+00:00",
         "publishedDateStatus": "date found in feed",
-        "sourceCategory": "cloud security",
+        "sourceCategory": "SOC / cloud / identity",
         "sourceTrust": "official vendor blog",
-        "summary": "AWS Key Management Service (AWS KMS) supports the security certifications, algorithms, and performance that most AWS CloudHSM workloads require. Organizations that migrate from AWS CloudHSM to AWS KMS have significantly reduced costs while eliminating hardware security module (HSM) provisioning, patching, and high-availability management. For a detailed comparison of both servi",
+        "summary": " New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog . ",
         "suggestedTopics": [
-          "Cloud Security"
+          "Web Security"
         ],
-        "learningRelevanceScore": 3,
+        "learningRelevanceScore": 1,
         "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
       },
       {
         "kind": "publisher-feed",
-        "title": "Planning for 99.99 percent availability with the Amazon Cognito Plus feature plan",
-        "url": "https://aws.amazon.com/blogs/security/planning-for-99-99-percent-availability-with-the-amazon-cognito-plus-feature-plan/",
-        "source": "AWS Security Blog",
-        "publishedAt": "2026-11-25T17:50:39+00:00",
+        "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+        "url": "https://isc.sans.edu/diary/rss/33636",
+        "source": "SANS Internet Storm Center",
+        "publishedAt": "2026-12-18T01:04:20+00:00",
         "publishedDateStatus": "date found in feed",
-        "sourceCategory": "cloud security",
-        "sourceTrust": "official vendor blog",
-        "summary": "Amazon Cognito handles sign-in and access control for users, AI agents, and microservices with managed user directories, social and enterprise federation, and passwordless sign-in with passkeys or one-time passwords. Sign-in is the front door to your application. If your customer identity and access management (CIAM) layer is unavailable, users can’t sign in or refresh their […",
+        "sourceCategory": "networking / incident response",
+        "sourceTrust": "security education and research",
+        "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s) are flooded with variations of the same message from senior l",
         "suggestedTopics": [
-          "SOC & SIEM",
-          "Cloud Security"
+          "Threat Hunting",
+          "DFIR"
         ],
-        "learningRelevanceScore": 3,
+        "learningRelevanceScore": 1,
         "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
       },
       {
@@ -5870,84 +5969,21 @@
         ],
         "learningRelevanceScore": 1,
         "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
-      },
-      {
-        "kind": "publisher-feed",
-        "title": "Defending against ARTEX with Microsoft Perception",
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-        "source": "Microsoft Security Blog",
-        "publishedAt": "2026-11-29T18:15:41+00:00",
-        "publishedDateStatus": "date found in feed",
-        "sourceCategory": "SOC / cloud / identity",
-        "sourceTrust": "official vendor blog",
-        "summary": " ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog . ",
-        "suggestedTopics": [
-          "Web Security"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
-      },
-      {
-        "kind": "publisher-feed",
-        "title": "ICYMI: October 2026 @AWS Security",
-        "url": "https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/",
-        "source": "AWS Security Blog",
-        "publishedAt": "2026-11-25T23:04:26+00:00",
-        "publishedDateStatus": "date found in feed",
-        "sourceCategory": "cloud security",
-        "sourceTrust": "official vendor blog",
-        "summary": "Welcome to this month’s AWS Security news! Organizations need current information about AWS Security developments to maintain their cloud security. This monthly digest covers key AWS Security updates. Each month, we compile new announcements, features, and resources to help you improve your security. Based on AWS Security developments, you’ll find expert perspectives in blogs, ",
-        "suggestedTopics": [
-          "Cloud Security"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
-      },
-      {
-        "kind": "publisher-feed",
-        "title": "Introducing AWS Network Firewall Next Generation policy",
-        "url": "https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/",
-        "source": "AWS Security Blog",
-        "publishedAt": "2026-11-25T01:11:09+00:00",
-        "publishedDateStatus": "date found in feed",
-        "sourceCategory": "cloud security",
-        "sourceTrust": "official vendor blog",
-        "summary": "When it comes to inspecting network traffic, many security teams want two things from a firewall. They want to allow only the traffic each application needs, and they want each allowed connection checked for known threats. Today, you can do both with AWS Network Firewall, a stateful, managed network firewall and intrusion detection and prevention […]",
-        "suggestedTopics": [
-          "Cloud Security"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm that the page is useful learning material and check current free/account terms."
       }
     ],
     "youtube": [
       {
         "kind": "youtube-video",
-        "title": "My 100th Post: 7 Lessons Before You Start SOC | The Blue Team Files",
-        "url": "https://www.youtube.com/watch?v=Mul793p_owQ",
-        "source": "The Blue Team Files",
-        "publishedAt": "2026-12-14T17:01:35Z",
+        "title": "SOC and SIEM Explained | Cybersecurity Basics for Beginners | SOC Analyst Training",
+        "url": "https://www.youtube.com/watch?v=nPDy1iR4JV4",
+        "source": "Daily-mix",
+        "publishedAt": "2026-12-21T10:34:14Z",
         "publishedDateStatus": "YouTube API publishedAt field",
         "sourceCategory": "SOC & SIEM",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "My 100th post: 7 lessons before you start SOC. Save this reel. 100 posts. 599 followers. Best reel: 9314 views. Here is what ...",
+        "summary": "SOC and SIEM Explained in Simple Words | Cybersecurity for Beginners** Are you confused about SOC and SIEM in ...",
         "suggestedTopics": [
-          "SOC & SIEM"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "What is Cyber Security? Beginner Guide in 6 Minutes | Cyber Security Course #1",
-        "url": "https://www.youtube.com/watch?v=MRLCGGKpzKs",
-        "source": "Ninja Function",
-        "publishedAt": "2026-12-14T16:10:21Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Foundations",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "New to cyber security? Start here. In this first lecture of our free Cyber Security Basic course, you'll learn what cyber security is, the ...",
-        "suggestedTopics": [
+          "SOC & SIEM",
           "Foundations"
         ],
         "learningRelevanceScore": 4,
@@ -5955,143 +5991,95 @@
       },
       {
         "kind": "youtube-video",
-        "title": "TASK 8 - OIBSIP Internship - Kwaku",
-        "url": "https://www.youtube.com/watch?v=amn2CjjW8fk",
-        "source": "Kwaku Baffoe Appiah-Ofori",
-        "publishedAt": "2026-12-14T15:45:20Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Networking",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Task 8 - Capture Network Traffic with Wireshark | Oasis Infobyte Security Analyst Internship In this project, I use Wireshark to ...",
-        "suggestedTopics": [
-          "Networking"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Nmap Full Course for Beginners 2027 | Network Scanning Tutorial | Ethical Hacking",
-        "url": "https://www.youtube.com/watch?v=DA5qV5sbHbc",
-        "source": "Atta Ullah Khan",
-        "publishedAt": "2026-12-14T15:23:55Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Foundations",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Learn **Nmap from Zero to Professional** with this complete beginner-friendly course! This practical Nmap tutorial explains ...",
-        "suggestedTopics": [
-          "Foundations"
-        ],
-        "learningRelevanceScore": 4,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Virus vs Worm vs Trojan vs Spyware: Malware Types | Lesson 21",
-        "url": "https://www.youtube.com/watch?v=q9ol7ioPKw0",
-        "source": "Cyber Security for Beginners",
-        "publishedAt": "2026-12-14T15:00:03Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Foundations",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "CyberSecurity #CyberSecurityForBeginners #Shorts Lesson 21 of Cyber Security for Beginners — Level 3: Attacks and Defences.",
-        "suggestedTopics": [
-          "Malware Analysis",
-          "Foundations"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Do You Know What Cybersecurity Is? | A Beginner&#39;s Guide to Staying Safe Online",
-        "url": "https://www.youtube.com/watch?v=h5D41xVpurk",
-        "source": "Kalipov ",
-        "publishedAt": "2026-12-14T14:18:37Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Foundations",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "What is cybersecurity, and why is it important in today's digital world? Every day, we use smartphones, computers, and the internet ...",
-        "suggestedTopics": [
-          "Foundations"
-        ],
-        "learningRelevanceScore": 2,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "How DNS Works? 🔥 | Wireshark Live Practical in Tamil | Ethical Hacking Networking Part 3",
-        "url": "https://www.youtube.com/watch?v=BR_Ea4wbepY",
-        "source": "DarkseidTechTamil ",
-        "publishedAt": "2026-12-14T13:30:10Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Networking",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "How does your computer find a website's IP address? In this Wireshark practical tutorial in Tamil, we'll understand how DNS ...",
-        "suggestedTopics": [
-          "Networking"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Phishing Email Investigation 🔥| Real-World Phishing Email Analysis | SOC Analyst Guide | Ep. 23",
-        "url": "https://www.youtube.com/watch?v=YMZIbZI53ZI",
-        "source": "Cyber With Abhishek",
-        "publishedAt": "2026-12-14T13:00:00Z",
+        "title": "Cyber Kill Chain Case Studies | Real-World Phishing &amp; Ransomware SOC Investigation",
+        "url": "https://www.youtube.com/watch?v=uG7wutU1lwE",
+        "source": "BlackHatCommando",
+        "publishedAt": "2026-12-21T09:30:26Z",
         "publishedDateStatus": "YouTube API publishedAt field",
         "sourceCategory": "SOC & SIEM",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "How does a SOC Analyst investigate a suspicious phishing email? How can you identify malicious links, fake senders, spoofed ...",
+        "summary": "Join this channel to get access to perks: https://www.youtube.com/channel/UCGPm89N9AMNCLAeBkbbzbvw/join In this video, ...",
         "suggestedTopics": [
-          "SOC & SIEM"
+          "SOC & SIEM",
+          "Web Security"
         ],
         "learningRelevanceScore": 1,
         "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
       },
       {
         "kind": "youtube-video",
-        "title": "What is a SOC Analyst? What Does a SOC Analyst Do? | Cybersecurity Explained in Hindi #Shorts",
-        "url": "https://www.youtube.com/watch?v=F-R5z7vycls",
-        "source": "The techs factory",
-        "publishedAt": "2026-12-14T12:55:05Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "SOC & SIEM",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "What is a SOC Analyst and what does a SOC Analyst do? A SOC Analyst is a cybersecurity professional responsible for ...",
-        "suggestedTopics": [
-          "SOC & SIEM"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Ethical Hacking में Practice कैसे करें? 🔥 | Virtual Lab &amp; CTF Explained | Part 5 #shorts #hacker",
-        "url": "https://www.youtube.com/watch?v=T0iFm4jFwyo",
-        "source": "Ashish Kumar",
-        "publishedAt": "2026-12-14T12:30:16Z",
+        "title": "🔥 Kali Linux Running on Oracle VirtualBox | Ethical Hacking for Beginners 💻 #ethicalhacking #coding",
+        "url": "https://www.youtube.com/watch?v=jWdfzBuwp3w",
+        "source": "AbdulNoor Ali",
+        "publishedAt": "2026-12-21T09:08:48Z",
         "publishedDateStatus": "YouTube API publishedAt field",
         "sourceCategory": "Foundations",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Welcome to ASHISH CYBERX! आज की Ethical Hacking Series में हम सीखेंगे Practice & Labs के बारे ...",
+        "summary": "Welcome to another exciting tech video! In this video, you can see Kali Linux running on Oracle VirtualBox. Explore the Linux ...",
+        "suggestedTopics": [
+          "Foundations"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "🔥 Kali Linux on VirtualBox | Complete Installation &amp; Running Tutorial for Beginners💻 #cybersecurity",
+        "url": "https://www.youtube.com/watch?v=0mmt5xyDMSY",
+        "source": "AbdulNoor Ali",
+        "publishedAt": "2026-12-21T09:04:33Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Foundations",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Welcome to the world of ethical hacking! In this video, we explore Kali Linux running inside Oracle VirtualBox. Learn about the ...",
+        "suggestedTopics": [
+          "Foundations"
+        ],
+        "learningRelevanceScore": 3,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "🎮 Gamer से Cybersecurity Professional बनने तक का सफर! 😱💻 आपका अगला Level कौन सा है? 🔥#youtubeshorts",
+        "url": "https://www.youtube.com/watch?v=wloFNgwjUEI",
+        "source": "KnowZillaHindi",
+        "publishedAt": "2026-12-21T08:12:35Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Foundations",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Title: Gamer से Cybersecurity Professional बनने तक का सफर! आपका अगला Level कौन सा है?",
         "suggestedTopics": [
           "Review topic manually"
         ],
-        "learningRelevanceScore": 2,
+        "learningRelevanceScore": 1,
         "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
       },
       {
         "kind": "youtube-video",
-        "title": "Cybersecurity Full Course for Beginners in 11 Hours | Learn Cyber Security from Scratch",
-        "url": "https://www.youtube.com/watch?v=joropGd7xd0",
-        "source": "whitesec cyber security ",
-        "publishedAt": "2026-12-14T12:29:47Z",
+        "title": "How to Pass IBM C1000-162 Exam | QRadar SIEM V7.5 Analyst Certification Guide",
+        "url": "https://www.youtube.com/watch?v=_iVtaNqRNkM",
+        "source": "Passcert26",
+        "publishedAt": "2026-12-21T07:35:22Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "SOC & SIEM",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Preparing for the IBM C1000-162 Security QRadar SIEM V7.5 Analysis exam? Test your knowledge with 10 practice questions, ...",
+        "suggestedTopics": [
+          "SOC & SIEM"
+        ],
+        "learningRelevanceScore": 3,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Where Agents Test Zero Trust | Agents for CyberSecurity – Lesson 3 | VIGILANCE Academy",
+        "url": "https://www.youtube.com/watch?v=gKldKyBoPT4",
+        "source": "VIGILANCE Project",
+        "publishedAt": "2026-12-21T06:00:26Z",
         "publishedDateStatus": "YouTube API publishedAt field",
         "sourceCategory": "Foundations",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Want to learn Cybersecurity as a complete beginner? This Cybersecurity Full Course is designed for beginners who want to ...",
+        "summary": "Lesson 3 of the beginner tutorial \"Agents for CyberSecurity\" from the VIGILANCE Cybersecurity Academy, prepared by ...",
         "suggestedTopics": [
           "Foundations"
         ],
@@ -6100,83 +6088,113 @@
       },
       {
         "kind": "youtube-video",
-        "title": "Comment “PDF” to get the Cybersecurity Roadmap! 🔐",
-        "url": "https://www.youtube.com/watch?v=K3f8rOprIhY",
-        "source": "Muzamil",
-        "publishedAt": "2026-12-14T11:59:17Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Foundations",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Comment “PDF” to get the Cybersecurity Roadmap! Learn how to start your journey in Cybersecurity, from beginner to ...",
-        "suggestedTopics": [
-          "Foundations"
-        ],
-        "learningRelevanceScore": 3,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Threat Hunting with Wireshark Course - Stage 1 : Lesson 4 — Read the Network Story Before Naming the",
-        "url": "https://www.youtube.com/watch?v=7pNgGTcjYus",
-        "source": "Emmanuel Corels Academy",
-        "publishedAt": "2026-12-14T10:51:05Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Networking",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Full Course Here: https://www.udemy.com/course/threat-hunting-with-wireshark-network-forensics/?",
-        "suggestedTopics": [
-          "Threat Hunting",
-          "DFIR",
-          "Networking",
-          "Web Security"
-        ],
-        "learningRelevanceScore": 4,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Cloud Security Fundamentals: A Practical Beginner&#39;s Guide | Day 24",
-        "url": "https://www.youtube.com/watch?v=WvESS8k2Saw",
-        "source": "Nexiform technologies",
-        "publishedAt": "2026-12-14T08:24:33Z",
+        "title": "Certification Course on Cloud Computing Fundamentals for AI &amp; ML for IV Semester A Div students.",
+        "url": "https://www.youtube.com/watch?v=zlflYr4wQyY",
+        "source": "klebca khanapur",
+        "publishedAt": "2026-12-21T04:35:00Z",
         "publishedDateStatus": "YouTube API publishedAt field",
         "sourceCategory": "Cloud Security",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Cloud Security Fundamentals: A Practical Beginner's Guide | Day 24 Welcome to Day 24 of the Professional Ethical Hacking ...",
+        "summary": "Day 3: Identity, Security & Cost Control on AWS.Focus: Control who can access data and models, protect secrets and keep cloud ...",
         "suggestedTopics": [
           "Cloud Security",
           "Foundations"
         ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Zscaler Day 1: Zero Trust Architecture &amp; Fundamentals (ZIA,ZPA,ZDX) 🔒 | Networking With Dev",
+        "url": "https://www.youtube.com/watch?v=OW60yWsXXes",
+        "source": "networkingwithdev",
+        "publishedAt": "2026-12-21T04:30:02Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Cloud Security",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Welcome to Day 1 of our comprehensive Zscaler training series! In this video, we break down the core fundamentals of ...",
+        "suggestedTopics": [
+          "Foundations"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Cybersecurity Explained in 45 Seconds (No Tech Jargon!)",
+        "url": "https://www.youtube.com/watch?v=CAzC2TAZn18",
+        "source": "Cyber Simple Hub",
+        "publishedAt": "2026-12-20T22:47:17Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Foundations",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Cybersecurity sounds complicated, but it's actually pretty simple when you think of it like protecting your home or your bank card.",
+        "suggestedTopics": [
+          "Review topic manually"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "NordVPN Manual Setup: Beginner&#39;s Quick Guide (2027)",
+        "url": "https://www.youtube.com/watch?v=3Q-vq4YbIck",
+        "source": "ClearShield",
+        "publishedAt": "2026-12-20T22:36:02Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Foundations",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "To start with NordVPN manual setup, create your account on the official site and find your manual service credentials in your ...",
+        "suggestedTopics": [
+          "Foundations"
+        ],
+        "learningRelevanceScore": 2,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "ARP Spoofing Explained for Beginners #CCST #Cybersecurity",
+        "url": "https://www.youtube.com/watch?v=qSBkA4kIqJA",
+        "source": "Octet Academy",
+        "publishedAt": "2026-12-20T21:00:22Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Foundations",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "See how attackers hijack local networks using fake ARP replies and what switches do to stop them. Watch the full CCST ...",
+        "suggestedTopics": [
+          "Foundations"
+        ],
+        "learningRelevanceScore": 2,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Kali Linux Full Course for Beginners | Complete Ethical Hacking &amp; Cybersecurity Guide",
+        "url": "https://www.youtube.com/watch?v=69CjWcOOhhc",
+        "source": "Syntax Academy ",
+        "publishedAt": "2026-12-20T17:30:04Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Foundations",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Kali Linux Full Course for Beginners | Complete Ethical Hacking & Cybersecurity Guide Welcome to the complete **Kali Linux Full ...",
+        "suggestedTopics": [
+          "Foundations"
+        ],
         "learningRelevanceScore": 3,
         "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
       },
       {
         "kind": "youtube-video",
-        "title": "Is Your Smart Camera Safe? Securing Smart Devices | Lesson 20",
-        "url": "https://www.youtube.com/watch?v=FYn_pjZLmPA",
-        "source": "Cyber Security for Beginners",
-        "publishedAt": "2026-12-14T08:00:35Z",
+        "title": "SOC Analyst Kaise Bane? Full Step-by-Step Series Coming (Roadmap Tonight!) #cybersecurity #SOC",
+        "url": "https://www.youtube.com/watch?v=EEz4wYMGGGw",
+        "source": "Beyond Bytes",
+        "publishedAt": "2026-12-20T17:27:26Z",
         "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Foundations",
+        "sourceCategory": "SOC & SIEM",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "CyberSecurity #CyberSecurityForBeginners #Shorts Lesson 20 of Cyber Security for Beginners — Level 2: How Computers Talk.",
+        "summary": "soc analyst kaise bane, soc analyst roadmap hindi, cybersecurity career for beginners, soc analyst tutorial step by step, blue team ...",
         "suggestedTopics": [
-          "Foundations"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "10 Linux Commands Every Beginner Must Know! 🐧💻 #shorts",
-        "url": "https://www.youtube.com/watch?v=Ac_IBXqyuWo",
-        "source": "HACKING TECHNICES",
-        "publishedAt": "2026-12-14T07:58:46Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Foundations",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Learn Linux with these 10 essential commands! If you're starting your ethical hacking journey, learning Linux commands is an ...",
-        "suggestedTopics": [
+          "SOC & SIEM",
           "Foundations"
         ],
         "learningRelevanceScore": 3,
@@ -6184,148 +6202,80 @@
       },
       {
         "kind": "youtube-video",
-        "title": "Cybersecurity Fundamentals Tutorial #77 | evidence that holds up in court",
-        "url": "https://www.youtube.com/watch?v=L4gJuRV3GDE",
-        "source": "SyntaxPilot",
-        "publishedAt": "2026-12-14T07:40:39Z",
+        "title": "Wireshark Full Tutorial in Hindi | Learn Real Network Packet Analysis from Scratch",
+        "url": "https://www.youtube.com/watch?v=PTYVkqzxujI",
+        "source": "Tech Cyber Shield ",
+        "publishedAt": "2026-12-20T16:23:54Z",
         "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "DFIR",
+        "sourceCategory": "Networking",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Cybersecurity Fundamentals Tutorial: Episode 77 of SyntaxPilot's free Cybersecurity Fundamentals full course, with real-life ...",
+        "summary": "Day 11 – Wireshark Tutorial in Hindi | Practical Packet Analysis Lab Want to become a Network Engineer, Network Security ...",
         "suggestedTopics": [
-          "Foundations"
+          "Networking"
         ],
-        "learningRelevanceScore": 2,
+        "learningRelevanceScore": 3,
         "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
       },
       {
         "kind": "youtube-video",
-        "title": "DNSenum Tool in Kali Linux | Complete DNS Enumeration Tutorial for Beginners | Cybersecurity",
-        "url": "https://www.youtube.com/watch?v=jwSHWz5BxnE",
-        "source": "Samith_Sayz",
-        "publishedAt": "2026-12-14T06:29:33Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Foundations",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "DNSenum Tool in Kali Linux | Complete Commands Tutorial | OSINT & Cybersecurity DNSenum is a DNS enumeration tool in Kali ...",
-        "suggestedTopics": [
-          "Networking",
-          "Threat Intelligence / OSINT",
-          "Foundations"
-        ],
-        "learningRelevanceScore": 2,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Live Forensics on a Running System: Legal Frame and ISO/IEC 27037 | Lesson 1.3",
-        "url": "https://www.youtube.com/watch?v=dIda6GJnPsU",
-        "source": "Inquestica Consulting",
-        "publishedAt": "2026-12-13T16:54:24Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "DFIR",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "The legal and standards frame for live forensics: consent, authority, data protection, ISO/IEC 27037 and reporting your footprint.",
-        "suggestedTopics": [
-          "DFIR"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Day 3 | Counting the Days Until My First SOC Analyst Job.",
-        "url": "https://www.youtube.com/watch?v=muS4iy1z-qM",
-        "source": "Masoud ",
-        "publishedAt": "2026-12-13T14:21:36Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "SOC & SIEM",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Day 3 of counting the days until I land my first Security Operations Center (SOC) analyst job. In this video I wrap up the Google ...",
-        "suggestedTopics": [
-          "SOC & SIEM"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "VESTIGEX | Digital Forensics and Incident Response Platform",
-        "url": "https://www.youtube.com/watch?v=m-orUYQ1O3Q",
-        "source": "Rodel Plasabas",
-        "publishedAt": "2026-12-13T13:44:27Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "DFIR",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Uncover the evidence. Reconstruct the timeline. Explain what happened. VESTIGEX. Try the Community Edition for free at ...",
-        "suggestedTopics": [
-          "Threat Hunting",
-          "DFIR"
-        ],
-        "learningRelevanceScore": 2,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "What Does a SOC Analyst Do? | Job Role &amp; Responsibilities | Cybersecurity Careers #shorts",
-        "url": "https://www.youtube.com/watch?v=Ca1Qxi1Xva0",
-        "source": "Hacking Trainer Academy",
-        "publishedAt": "2026-12-13T13:00:29Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "SOC & SIEM",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Alerts keep coming, and most are noise. Who decides what is real? Let us understand the SOC analyst with five W's and one H.",
-        "suggestedTopics": [
-          "SOC & SIEM"
-        ],
-        "learningRelevanceScore": 1,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Can you investigate a SIEM alert without AI?",
-        "url": "https://www.youtube.com/watch?v=buQRhShP5Tk",
-        "source": "ZeroDayVault - Cyber Panchayat",
-        "publishedAt": "2026-12-13T12:57:06Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "SOC & SIEM",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "Learn Cyber Security through practical, real-world content covering Ethical Hacking, Penetration Testing, SOC Analyst, API ...",
-        "suggestedTopics": [
-          "SOC & SIEM"
-        ],
-        "learningRelevanceScore": 2,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "AI Security For Cyber Security &amp; OWASP LLM - Beginner&#39;s Guide (Hindi)",
-        "url": "https://www.youtube.com/watch?v=uQUPkuEqeGo",
-        "source": "Defronix Academy",
-        "publishedAt": "2026-12-13T12:30:00Z",
+        "title": "Bug Bounty Recon: Find Hidden Endpoints in JS Bundles",
+        "url": "https://www.youtube.com/watch?v=_r_sl32ku4U",
+        "source": "Bug Bounty School ",
+        "publishedAt": "2026-12-20T15:18:42Z",
         "publishedDateStatus": "YouTube API publishedAt field",
         "sourceCategory": "Web Security",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Dear Defronixters, In this video, we will learn about AI Security for Cyber Security specially for Beginners who does not ...",
+        "summary": "Bug bounty recon is the step most beginners skip — and it is the step that finds the bugs. In this bug bounty recon methodology ...",
         "suggestedTopics": [
           "Web Security",
           "Foundations"
         ],
-        "learningRelevanceScore": 3,
+        "learningRelevanceScore": 1,
         "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
       },
       {
         "kind": "youtube-video",
-        "title": "SPLUNK LAB: 5 QUERY per analizzare i LOG | Esercitazione SOC Analyst #08",
-        "url": "https://www.youtube.com/watch?v=16tZbf5Ittw",
-        "source": "Mattia Pertusati",
-        "publishedAt": "2026-12-13T11:00:35Z",
+        "title": "Skip 40-Hour Lectures: How to Start Cybersecurity on Day 1",
+        "url": "https://www.youtube.com/watch?v=HnMSqblToxo",
+        "source": "devbyfrkan",
+        "publishedAt": "2026-12-20T15:00:26Z",
         "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "SOC & SIEM",
+        "sourceCategory": "Foundations",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Nel video #08 di SOC ANALYST DA ZERO passiamo dalla teoria alla pratica con un laboratorio Splunk. Useremo un dataset ...",
+        "summary": "If you want to learn cybersecurity without getting stuck in 40-hour slide decks, start with real defensive fundamentals on day one: 1 ...",
         "suggestedTopics": [
-          "SOC & SIEM",
+          "Foundations"
+        ],
+        "learningRelevanceScore": 2,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Wireshark Explained! Monitor Network Traffic Like a Pro 🔍| AIMSPRO #shorts",
+        "url": "https://www.youtube.com/watch?v=PP8qAP-FpZQ",
+        "source": "aimspro",
+        "publishedAt": "2026-12-20T15:00:06Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Networking",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Want to understand what's happening on your network? Discover Wireshark, a powerful network protocol analyzer used to ...",
+        "suggestedTopics": [
+          "Networking"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Azure SC-500 | Cloud &amp; AI Security Engineer | Microsoft Azure Security Training | GenAIMLTech",
+        "url": "https://www.youtube.com/watch?v=dGSKqtbVyiE",
+        "source": "Genaimltech",
+        "publishedAt": "2026-12-20T13:38:42Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Cloud Security",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Master Microsoft Azure SC-500 – Cloud and AI Security Engineer!** Ready to build secure, enterprise-grade AI solutions on ...",
+        "suggestedTopics": [
           "Cloud Security"
         ],
         "learningRelevanceScore": 1,
@@ -6333,16 +6283,32 @@
       },
       {
         "kind": "youtube-video",
-        "title": "SOC Analyst Roles &amp; Responsibilities #socanalyst #soc #siem #ciso #splunk #edr",
-        "url": "https://www.youtube.com/watch?v=-8Zwsxql2X0",
-        "source": "BlackHatCommando",
-        "publishedAt": "2026-12-13T10:30:14Z",
+        "title": "🔥 Bandit Level 1 कैसे Solve करें? | Linux Terminal में Password निकालना 💻 #Shorts",
+        "url": "https://www.youtube.com/watch?v=SktXN1l0qZo",
+        "source": "Ashish Kumar",
+        "publishedAt": "2026-12-20T12:30:04Z",
         "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "SOC & SIEM",
+        "sourceCategory": "Foundations",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Join this channel to get access to perks: https://www.youtube.com/channel/UCGPm89N9AMNCLAeBkbbzbvw/join.",
+        "summary": "आज हम सीखेंगे OverTheWire Bandit Wargame का Level 1 कैसे Solve करते हैं। इस वीडियो ...",
         "suggestedTopics": [
-          "SOC & SIEM",
+          "Review topic manually"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Wireshark 2 Minute Mein? | Network Packets Live Dekho | Cyber Security #Shorts",
+        "url": "https://www.youtube.com/watch?v=jkLp67rqGHM",
+        "source": "The tech hub",
+        "publishedAt": "2026-12-20T11:44:11Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Networking",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Wireshark mein network packets LIVE dekho, filter lagao, problem pakdo. Filters: dns | tcp | http | ip.addr == IP ...",
+        "suggestedTopics": [
+          "Networking",
           "Web Security"
         ],
         "learningRelevanceScore": 1,
@@ -6350,49 +6316,47 @@
       },
       {
         "kind": "youtube-video",
-        "title": "How to Capture Network Packets Using Wireshark (Practical Guide) | Chapter 62 | 2026 #kali #linux",
-        "url": "https://www.youtube.com/watch?v=gNQjzCrzdEo",
-        "source": "EINITIAL24 ACADEMY",
-        "publishedAt": "2026-12-13T10:30:08Z",
+        "title": "What is Packet Sniffing",
+        "url": "https://www.youtube.com/watch?v=soe1LbPUb9o",
+        "source": "Meiseyon",
+        "publishedAt": "2026-12-20T07:02:43Z",
         "publishedDateStatus": "YouTube API publishedAt field",
         "sourceCategory": "Networking",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Chapter 62 of our Complete Kali Linux Series! Building on the Wireshark basics from the last chapter, this video is a deeper, ...",
+        "summary": "What Is Packet Sniffing? What if you could observe the data moving across a network? Packet sniffing is the process of capturing ...",
         "suggestedTopics": [
-          "Networking",
-          "Foundations"
-        ],
-        "learningRelevanceScore": 2,
-        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
-      },
-      {
-        "kind": "youtube-video",
-        "title": "Cyber Security - Hack Your Career Roadmap - Zero to Advanced – Introduction 1 | Besant Technologies",
-        "url": "https://www.youtube.com/watch?v=Cg-f2CCvV5Q",
-        "source": "Besant Technologies Online",
-        "publishedAt": "2026-12-13T09:46:30Z",
-        "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Cloud Security",
-        "sourceTrust": "Creator and quality require manual review",
-        "summary": "About Besant Technologies Welcome to the Complete Cyber Security Training Program by Besant Technologies! In this first ...",
-        "suggestedTopics": [
-          "Foundations"
+          "Review topic manually"
         ],
         "learningRelevanceScore": 1,
         "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
       },
       {
         "kind": "youtube-video",
-        "title": "Wireshark Traffic Analysis Walkthrough | TryHackMe SOC Level 1 Complete Guide | Part 2",
-        "url": "https://www.youtube.com/watch?v=20RS-Ykjtv8",
-        "source": "VikramXploit",
-        "publishedAt": "2026-12-13T05:15:19Z",
+        "title": "Advent of Cyber 2026 Day 17 | Digital Forensics &amp; Evidence Recovery | TryHackMe",
+        "url": "https://www.youtube.com/watch?v=Thq1PCog4BQ",
+        "source": "Hacktrek Security",
+        "publishedAt": "2026-12-20T06:00:08Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "DFIR",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "THM: aryanswarnkar0 TryHackMe Advent of Cyber 2026 – Day 17 | Unwrap the Evidence The GET Bandits have blacked out ...",
+        "suggestedTopics": [
+          "DFIR"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Day 25/30 Ethical Hacking 🔥 | Wireshark Packet Analysis | 30 Days Ethical Hacking Challenge",
+        "url": "https://www.youtube.com/watch?v=XSan_nU43Kc",
+        "source": "Hack to Access",
+        "publishedAt": "2026-12-20T02:57:37Z",
         "publishedDateStatus": "YouTube API publishedAt field",
         "sourceCategory": "Networking",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Video : 30. Wireshark : Traffic Analysis Part 2 In this video, we complete the TryHackMe Wireshark: Traffic Analysis room from ...",
+        "summary": "Welcome to Day 25 of the 30 Days Ethical Hacking Challenge! Today we are learning about Wireshark, one of the popular tools ...",
         "suggestedTopics": [
-          "SOC & SIEM",
           "Networking"
         ],
         "learningRelevanceScore": 2,
@@ -6400,18 +6364,101 @@
       },
       {
         "kind": "youtube-video",
-        "title": "Wireshark Explained in 5 Minutes | Network Packet Analysis | Network Engineer Journey",
-        "url": "https://www.youtube.com/watch?v=l5L7IUXzfoA",
-        "source": "TJ HUB",
-        "publishedAt": "2026-12-13T05:03:54Z",
+        "title": "Cloud Security and Governance | AWS &amp; Azure Security, Compliance and Data Protection",
+        "url": "https://www.youtube.com/watch?v=46glxFZtJIc",
+        "source": "Matcity Educational Consult",
+        "publishedAt": "2026-12-19T21:50:21Z",
         "publishedDateStatus": "YouTube API publishedAt field",
-        "sourceCategory": "Networking",
+        "sourceCategory": "Cloud Security",
         "sourceTrust": "Creator and quality require manual review",
-        "summary": "Network Engineer Journey – Wireshark Today, we're learning about Wireshark, one of the most powerful network protocol ...",
+        "summary": "Security and governance are essential components of cloud computing. Organizations must protect their applications, ...",
+        "suggestedTopics": [
+          "Cloud Security",
+          "GRC"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "CompTIA CySA+ Labs 1.2: Attack Indicators, Beaconing, DNS Tunneling &amp; Threat Detection | Hands-On",
+        "url": "https://www.youtube.com/watch?v=dldn7QVXNwA",
+        "source": "Atta Ullah Khan",
+        "publishedAt": "2026-12-19T19:00:04Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Threat Hunting",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Welcome to **CompTIA CySA+ Labs – Section 1.2: Indicators**! In this hands-on cybersecurity training, you'll learn how to ...",
         "suggestedTopics": [
           "Networking"
         ],
-        "learningRelevanceScore": 3,
+        "learningRelevanceScore": 6,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "How to Install Wireshark 5.0.1 on Windows 11/10 🚀 | Latest Stable Release Installation Guide",
+        "url": "https://www.youtube.com/watch?v=3QkL-LCwe5E",
+        "source": "darkcyberhacks",
+        "publishedAt": "2026-12-19T18:30:17Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Networking",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Wireshark #Wireshark501 #Windows11 #Windows10 #WiresharkInstallation #NetworkAnalysis #PacketCapture ...",
+        "suggestedTopics": [
+          "Networking"
+        ],
+        "learningRelevanceScore": 2,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Reto de analista SOC: ¿qué consulta DNS es un TÚNEL que roba datos? 🕳️ #ciberseguridad #shorts",
+        "url": "https://www.youtube.com/watch?v=DCrA3waRPVQ",
+        "source": "Nazarí | Aprende Ciberseguridad Desde Cero",
+        "publishedAt": "2026-12-19T18:30:15Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "SOC & SIEM",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Una de estas seis consultas DNS es un túnel que saca datos de la empresa. ¿Cuál? Tienes diez segundos: estás de guardia en ...",
+        "suggestedTopics": [
+          "SOC & SIEM",
+          "Networking"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "SOC Analyst vs Pentester: Real Salaries, Real Skills, and Which to Start With",
+        "url": "https://www.youtube.com/watch?v=Kw1P_86eDJU",
+        "source": "CodeCaffeine",
+        "publishedAt": "2026-12-19T17:00:08Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "SOC & SIEM",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "SOC Analyst or Pentester — which cybersecurity job should you start with? This video compares what each job looks like day to ...",
+        "suggestedTopics": [
+          "SOC & SIEM"
+        ],
+        "learningRelevanceScore": 1,
+        "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
+      },
+      {
+        "kind": "youtube-video",
+        "title": "Azure Fundamentals AZ-900 | Benefits of Cloud Computing | High Availability, Scalability &amp; Security",
+        "url": "https://www.youtube.com/watch?v=PDKD29qL7XE",
+        "source": "Tech Mentor",
+        "publishedAt": "2026-12-19T14:47:17Z",
+        "publishedDateStatus": "YouTube API publishedAt field",
+        "sourceCategory": "Cloud Security",
+        "sourceTrust": "Creator and quality require manual review",
+        "summary": "Azure Fundamentals AZ-900 | Benefits of Cloud Computing | High Availability, Scalability, Reliability & Security Welcome to Tech ...",
+        "suggestedTopics": [
+          "Cloud Security",
+          "Foundations"
+        ],
+        "learningRelevanceScore": 1,
         "accessStatus": "Not verified; confirm channel credibility, video content, public availability, and whether the video is useful for the selected learning path."
       }
     ]
