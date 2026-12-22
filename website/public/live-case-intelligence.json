@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:06:28Z",
+  "generatedAt": "2026-12-22T02:42:06Z",
   "freshnessPolicy": "Scheduled source check every three hours when the workflow is enabled on the default branch. Publication time is from the source where supplied. Feed errors are shown; source reporting does not prove local exposure.",
   "safetyNotice": "This feed reports public cybersecurity incidents, advisories and exploited-vulnerability signals. Selecting a card starts a defensive drill with synthetic records; it never probes an affected target.",
   "sources": [
@@ -18,7 +18,7 @@
       "url": "https://www.bleepingcomputer.com/rss-feeds/",
       "description": "Independent global incident and vulnerability reporting; cross-check material claims",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 14
     },
     {
       "id": "therecord",
@@ -81,15 +81,28 @@
   ],
   "items": [
     {
-      "id": "bleepingcomputer-openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding",
+      "id": "bleepingcomputer-yazio-data-breach-exposes-personal-data-of-26-5-million-users",
       "sourceId": "bleepingcomputer",
       "publisher": "BleepingComputer",
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
-      "publishedAt": "2026-12-21T21:02:55Z",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "publishedAt": "2026-12-21T23:00:16Z",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "ai-agent",
+      "caseType": "third-party-breach",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "therecord-us-unseals-indictment-of-two-alleged-members-of-shinyhunters-cybercrime-group",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+      "publishedAt": "2026-12-21T21:20:00Z",
+      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
       "confidence": "reported",
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
@@ -354,19 +367,6 @@
       "sourceStatus": "Listed by CERT-In as CIAD-2026-0067; details must be checked in the linked notice"
     },
     {
-      "id": "therecord-cyber-czar-nominee-in-jeopardy-as-lawmakers-adjourn-for-the-year",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-      "publishedAt": "2026-12-20T16:22:00Z",
-      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "bleepingcomputer-hacker-sentenced-for-russian-backed-attacks-on-u-s-energy-sector",
       "sourceId": "bleepingcomputer",
       "publisher": "BleepingComputer",
@@ -454,19 +454,6 @@
       "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-side-channel-attack-could-leak-1password-vault-data-to-any-site",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "publishedAt": "2026-12-18T19:54:51Z",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "vulnerability",
       "confidence": "reported",
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
@@ -1679,6 +1666,19 @@
       "caseType": "generic",
       "confidence": "official-publication",
       "sourceStatus": "Published by the UK NCSC; consult the linked notice for its evidence and scope."
+    },
+    {
+      "id": "certin-ciad-2026-0058",
+      "sourceId": "cert-in",
+      "publisher": "CERT-In",
+      "title": "Escalation of AI-Driven Attacks on BFSI Entities by Threat Actor \"CRAFTY FALCON\"",
+      "publishedAt": "2026-11-04T00:00:00Z",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0058",
+      "summary": "Official CERT-In advisory. Review the linked notice for exact affected products, exploitation context, and vendor-approved mitigation; do not assume every installation is affected.",
+      "signalType": "Official security advisory",
+      "caseType": "generic",
+      "confidence": "official-advisory",
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0058; details must be checked in the linked notice"
     }
   ]
 }
