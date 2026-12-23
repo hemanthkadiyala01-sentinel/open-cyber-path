@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:22:59Z",
+  "generatedAt": "2026-12-23T01:26:37Z",
   "freshnessPolicy": "Scheduled source check every three hours when the workflow is enabled on the default branch. Publication time is from the source where supplied. Feed errors are shown; source reporting does not prove local exposure.",
   "safetyNotice": "This feed reports public cybersecurity incidents, advisories and exploited-vulnerability signals. Selecting a card starts a defensive drill with synthetic records; it never probes an affected target.",
   "sources": [
@@ -50,7 +50,7 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories",
       "description": "Official US cybersecurity advisories; an advisory is not proof of a particular victim compromise",
       "status": "ok",
-      "itemCount": 66,
+      "itemCount": 65,
       "feedEndpoints": [
         {
           "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
@@ -80,6 +80,45 @@
     }
   ],
   "items": [
+    {
+      "id": "bleepingcomputer-insurance-giant-sompo-warns-of-breach-exposing-27-6-million-records",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "publishedAt": "2026-12-22T22:32:06Z",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "publishedAt": "2026-12-22T21:25:12Z",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "therecord-guitar-center-says-4-3-million-had-payment-card-info-stolen-during-black-friday-breach",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "publishedAt": "2026-12-22T18:51:00Z",
+      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
     {
       "id": "bleepingcomputer-german-police-investigate-teen-behind-ai-built-prime-market-drug-platform",
       "sourceId": "bleepingcomputer",
@@ -194,19 +233,6 @@
       "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "dependency-compromise",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "therecord-suspected-cyberattack-disrupts-major-russian-pharmacy-chains",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
-      "publishedAt": "2026-12-22T14:15:00Z",
-      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
-      "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
       "confidence": "reported",
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
@@ -499,19 +525,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "bleepingcomputer-nestl-data-breach-exposed-information-of-1-million-accounts",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "publishedAt": "2026-12-21T12:56:24Z",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "third-party-breach",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "thehackernews-over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-infostealer",
       "sourceId": "thehackernews",
       "publisher": "The Hacker News",
@@ -534,19 +547,6 @@
       "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "vulnerability",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-european-railway-operator-eurostar-discloses-data-breach",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "European railway operator Eurostar discloses data breach",
-      "publishedAt": "2026-12-21T11:38:02Z",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "third-party-breach",
       "confidence": "reported",
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
