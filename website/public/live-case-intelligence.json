@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:02:52Z",
+  "generatedAt": "2026-12-24T01:30:21Z",
   "freshnessPolicy": "Scheduled source check every three hours when the workflow is enabled on the default branch. Publication time is from the source where supplied. Feed errors are shown; source reporting does not prove local exposure.",
   "safetyNotice": "This feed reports public cybersecurity incidents, advisories and exploited-vulnerability signals. Selecting a card starts a defensive drill with synthetic records; it never probes an affected target.",
   "sources": [
@@ -26,7 +26,7 @@
       "url": "https://therecord.media/",
       "description": "Global reporting on breaches, cybercrime, and threat activity; reports are not automatically primary confirmation",
       "status": "ok",
-      "itemCount": 3
+      "itemCount": 4
     },
     {
       "id": "thehackernews",
@@ -50,7 +50,7 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories",
       "description": "Official US cybersecurity advisories; an advisory is not proof of a particular victim compromise",
       "status": "ok",
-      "itemCount": 65,
+      "itemCount": 64,
       "feedEndpoints": [
         {
           "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
@@ -80,6 +80,71 @@
     }
   ],
   "items": [
+    {
+      "id": "therecord-moneygram-agrees-to-5-million-settlement-after-2024-cyberattack",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "publishedAt": "2026-12-23T21:25:00Z",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-casio-says-yotpo-breach-exposed-1-35-million-customer-records",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "publishedAt": "2026-12-23T20:56:29Z",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "third-party-breach",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "bleepingcomputer-australian-agencies-pause-online-services-over-holidays-to-thwart-hackers",
+      "sourceId": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "publishedAt": "2026-12-23T20:19:22Z",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "generic",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "therecord-city-of-omaha-confirms-ransomware-attack-as-states-declare-cyber-emergencies",
+      "sourceId": "therecord",
+      "publisher": "The Record",
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "publishedAt": "2026-12-23T20:00:00Z",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "malware-ransomware",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-anthropic-says-open-source-maintainers-patched-21-337-flaws-found-by-its-ai-scanner",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "publishedAt": "2026-12-23T19:36:16Z",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
     {
       "id": "bleepingcomputer-w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
       "sourceId": "bleepingcomputer",
@@ -410,19 +475,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "therecord-guitar-center-says-4-3-million-had-payment-card-info-stolen-during-black-friday-breach",
-      "sourceId": "therecord",
-      "publisher": "The Record",
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "publishedAt": "2026-12-22T18:51:00Z",
-      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "vulnerability",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "bleepingcomputer-german-police-investigate-teen-behind-ai-built-prime-market-drug-platform",
       "sourceId": "bleepingcomputer",
       "publisher": "BleepingComputer",
@@ -523,32 +575,6 @@
       "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
       "signalType": "Media report — verify claims against the original vendor or incident statement",
       "caseType": "vulnerability",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "publishedAt": "2026-12-22T11:11:31Z",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
-      "id": "bleepingcomputer-apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
-      "sourceId": "bleepingcomputer",
-      "publisher": "BleepingComputer",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "publishedAt": "2026-12-22T10:05:05Z",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
       "confidence": "reported",
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
@@ -1124,19 +1150,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "thehackernews-php-patches-5-critical-flaws-including-decades-old-command-execution-bugs-in-its-apache-mo",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "publishedAt": "2026-12-17T14:55:00Z",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "certin-ciad-2026-0065",
       "sourceId": "cert-in",
       "publisher": "CERT-In",
@@ -1666,19 +1679,6 @@
       "caseType": "vulnerability",
       "confidence": "official-advisory",
       "sourceStatus": "Listed by CERT-In as CIAD-2026-0057; details must be checked in the linked notice"
-    },
-    {
-      "id": "certin-ciad-2026-0055",
-      "sourceId": "cert-in",
-      "publisher": "CERT-In",
-      "title": "Out-of-Bounds Write Vulnerability in Google Brotli Decoder",
-      "publishedAt": "2026-10-27T00:00:00Z",
-      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0055",
-      "summary": "Official CERT-In advisory. Review the linked notice for exact affected products, exploitation context, and vendor-approved mitigation; do not assume every installation is affected.",
-      "signalType": "Official security advisory",
-      "caseType": "vulnerability",
-      "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0055; details must be checked in the linked notice"
     }
   ]
 }
