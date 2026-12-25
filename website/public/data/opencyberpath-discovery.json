@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T06:22:19Z",
+  "generatedAt": "2026-12-25T18:47:46Z",
   "status": "partial",
   "itemCount": 350,
   "items": [
@@ -13,7 +13,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-02-27T06:30:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -33,7 +33,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-02-27T04:30:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -53,7 +53,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-02-26T04:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -73,7 +73,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-02-20T20:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -93,7 +93,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-02-20T02:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -105,6 +105,26 @@
       "eligibility": "Open"
     },
     {
+      "id": "event:0f9adcc7a3c3b594007a",
+      "kind": "event",
+      "title": "HackYCTF 2027",
+      "summary": "HackYCTF is not a beginner friendly CTF. It is designed for experienced & skilled players to enhance their skills. As so, AI/LLMs of any kind is banned with our own anti-cheat measures, and any decision (e.g. bans) from the organiser is final. There are a few easy challenges to get you started, but most of the board is medium, hard and insane challenges.…",
+      "url": "https://ctftime.org/event/3563/",
+      "source": "CTFtime public event listing",
+      "sourceUrl": "https://ctftime.org/event/list/upcoming",
+      "publishedAt": "2027-02-20T01:00:00Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
+      "topics": [
+        "CTF and cybersecurity events"
+      ],
+      "confidence": "Public event listing; dates and eligibility should be confirmed with the organiser",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "startsAt": "2027-02-20T01:00:00Z",
+      "endsAt": "2027-02-21T01:00:00Z",
+      "format": "Online or hybrid; confirm with organiser",
+      "eligibility": "Individual"
+    },
+    {
       "id": "event:e5b039d45d8d424a178c",
       "kind": "event",
       "title": "B3alth Cyber Warfare 2027",
@@ -113,7 +133,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-02-05T19:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -133,7 +153,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-02-05T06:30:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -153,7 +173,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-29T19:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -173,7 +193,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-26T04:30:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -193,7 +213,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-23T09:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -213,7 +233,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-23T04:30:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -221,6 +241,26 @@
       "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
       "startsAt": "2027-01-23T04:30:00Z",
       "endsAt": "2027-01-24T04:30:00Z",
+      "format": "Online or hybrid; confirm with organiser",
+      "eligibility": "Open"
+    },
+    {
+      "id": "event:c7197a0f524e98f6c74c",
+      "kind": "event",
+      "title": "LNMHACKS CTF 2027",
+      "summary": "LNMHacks CTF is a Capture The Flag cybersecurity competition organized as part of LNMHacks, bringing together cybersecurity enthusiasts, ethical hackers, and aspiring security researchers to test their skills through hands-on challenges. The competition will feature challenges across multiple domains, including Web Exploitation, Binary Exploitation (Pwn),…",
+      "url": "https://ctftime.org/event/3496/",
+      "source": "CTFtime public event listing",
+      "sourceUrl": "https://ctftime.org/event/list/upcoming",
+      "publishedAt": "2027-01-22T00:00:00Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
+      "topics": [
+        "CTF and cybersecurity events"
+      ],
+      "confidence": "Public event listing; dates and eligibility should be confirmed with the organiser",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "startsAt": "2027-01-22T00:00:00Z",
+      "endsAt": "2027-01-24T00:00:00Z",
       "format": "Online or hybrid; confirm with organiser",
       "eligibility": "Open"
     },
@@ -233,7 +273,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-20T15:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -253,7 +293,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-16T12:30:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -273,7 +313,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-16T12:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -293,7 +333,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-15T12:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -313,7 +353,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-09T09:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -333,7 +373,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-09T00:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -374,7 +414,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2027-01-02T18:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -394,7 +434,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2026-12-30T13:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -414,7 +454,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2026-12-29T12:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -434,7 +474,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2026-12-28T09:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -454,7 +494,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2026-12-27T20:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -495,7 +535,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2026-12-26T05:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -515,7 +555,7 @@
       "source": "CTFtime public event listing",
       "sourceUrl": "https://ctftime.org/event/list/upcoming",
       "publishedAt": "2026-12-26T01:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:19Z",
+      "lastSeenAt": "2026-12-25T18:47:46Z",
       "topics": [
         "CTF and cybersecurity events"
       ],
@@ -525,6 +565,154 @@
       "endsAt": "2026-12-28T04:59:59Z",
       "format": "Online or hybrid; confirm with organiser",
       "eligibility": "Open"
+    },
+    {
+      "id": "repository:3b274fe8a8723a75d906",
+      "kind": "repository",
+      "title": "ai-training-jobs-pay-data",
+      "summary": "Open CC BY 4.0 dataset of AI training hourly pay, US/EU specialist demand across 59 platforms, and zero-auth remote MCP server (AITraining.jobs)",
+      "url": "https://github.com/founden-bot/ai-training-jobs-pay-data",
+      "source": "GitHub public repositories",
+      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
+      "publishedAt": "2026-12-25T18:19:18Z",
+      "lastSeenAt": "2026-12-25T18:47:44Z",
+      "topics": [
+        "Cybersecurity learning"
+      ],
+      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "updatedAt": "2026-12-25T18:19:18Z",
+      "language": "",
+      "topicsList": [
+        "agent-benchmarking",
+        "ai-training-jobs",
+        "cybersecurity",
+        "llm-evaluation",
+        "machine-learning",
+        "mcp-server"
+      ],
+      "stars": 0,
+      "license": "NOASSERTION",
+      "repositoryState": "active"
+    },
+    {
+      "id": "repository:3e3d1a73b191bfa9b4ae",
+      "kind": "repository",
+      "title": "platform",
+      "summary": "Cyber ICE Box: open cyber range platform for training and competitions. Task catalog, Jeopardy events, hands-on labs, live scoreboard, single sign-on",
+      "url": "https://github.com/cybericebox/platform",
+      "source": "GitHub public repositories",
+      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
+      "publishedAt": "2026-12-25T17:43:42Z",
+      "lastSeenAt": "2026-12-25T18:47:44Z",
+      "topics": [
+        "Cybersecurity learning"
+      ],
+      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "updatedAt": "2026-12-25T17:43:42Z",
+      "language": "Go",
+      "topicsList": [
+        "Go",
+        "ctf",
+        "ctf-platform",
+        "cyber-range",
+        "cybersecurity",
+        "go",
+        "nextjs"
+      ],
+      "stars": 0,
+      "license": "Apache-2.0",
+      "repositoryState": "active"
+    },
+    {
+      "id": "repository:a8dd57e64d6bc14afdc4",
+      "kind": "repository",
+      "title": "PhishSentinel",
+      "summary": "Privacy-conscious, locally deployable vishing awareness and resistance training simulator",
+      "url": "https://github.com/iftiurhossen11/PhishSentinel",
+      "source": "GitHub public repositories",
+      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
+      "publishedAt": "2026-12-25T17:10:45Z",
+      "lastSeenAt": "2026-12-25T18:47:44Z",
+      "topics": [
+        "Cybersecurity learning"
+      ],
+      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "updatedAt": "2026-12-25T17:10:45Z",
+      "language": "Python",
+      "topicsList": [
+        "Python",
+        "cybersecurity",
+        "docker",
+        "flask",
+        "kali-linux",
+        "phishing",
+        "react"
+      ],
+      "stars": 0,
+      "license": "MIT",
+      "repositoryState": "active"
+    },
+    {
+      "id": "repository:2e957354a51ad7c480f4",
+      "kind": "repository",
+      "title": "Reverse-Engineering",
+      "summary": "A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.",
+      "url": "https://github.com/mytechnotalent/Reverse-Engineering",
+      "source": "GitHub public repositories",
+      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
+      "publishedAt": "2026-12-25T16:42:14Z",
+      "lastSeenAt": "2026-12-25T18:47:44Z",
+      "topics": [
+        "Cybersecurity learning"
+      ],
+      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "updatedAt": "2026-12-25T16:42:14Z",
+      "language": "Assembly",
+      "topicsList": [
+        "Assembly",
+        "arm",
+        "assembly",
+        "assembly-language",
+        "assembly-language-programming",
+        "avr",
+        "c"
+      ],
+      "stars": 15429,
+      "license": "Apache-2.0",
+      "repositoryState": "active"
+    },
+    {
+      "id": "repository:53de66cb48683d6d6526",
+      "kind": "repository",
+      "title": "mlops-cyber-intelligence",
+      "summary": "Network intrusion detection platform: traffic streaming, automated model training and a live security dashboard",
+      "url": "https://github.com/ahassani-ml/mlops-cyber-intelligence",
+      "source": "GitHub public repositories",
+      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
+      "publishedAt": "2026-12-25T15:33:29Z",
+      "lastSeenAt": "2026-12-25T18:47:44Z",
+      "topics": [
+        "Cybersecurity learning"
+      ],
+      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "updatedAt": "2026-12-25T15:33:29Z",
+      "language": "Python",
+      "topicsList": [
+        "Python",
+        "cybersecurity",
+        "fastapi",
+        "intrusion-detection",
+        "machine-learning",
+        "mlops"
+      ],
+      "stars": 0,
+      "license": "MIT",
+      "repositoryState": "active"
     },
     {
       "id": "event:8ba015fe34f7629c6d84",
@@ -544,7 +732,25 @@
       "startsAt": "2026-12-25T13:00:00Z",
       "endsAt": "2026-12-26T13:00:00Z",
       "format": "Online or hybrid; confirm with organiser",
-      "eligibility": "Casual"
+      "eligibility": "Casual",
+      "snapshotStatus": "retained-previous-snapshot"
+    },
+    {
+      "id": "news:4405d05f7496296b3e53",
+      "kind": "news",
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "source": "SANS Internet Storm Center",
+      "sourceUrl": "https://isc.sans.edu/rssfeed.xml",
+      "publishedAt": "2026-12-25T10:15:10Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
+      "topics": [
+        "Threat intelligence and incident response"
+      ],
+      "confidence": "Security research and education source",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "feedId": "sans-isc"
     },
     {
       "id": "event:2598f26668c7568392c2",
@@ -564,7 +770,42 @@
       "startsAt": "2026-12-25T08:00:00Z",
       "endsAt": "2026-12-27T22:59:00Z",
       "format": "Online or hybrid; confirm with organiser",
-      "eligibility": "Individual"
+      "eligibility": "Individual",
+      "snapshotStatus": "retained-previous-snapshot"
+    },
+    {
+      "id": "news:7817774d5d0affaa92c8",
+      "kind": "news",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing…",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
+      "publishedAt": "2026-12-25T06:09:38Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
+      "topics": [
+        "Security news"
+      ],
+      "confidence": "Publisher news; verify details in the original article",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "cveId": null
+    },
+    {
+      "id": "news:b9ca2ca4fb5a1a14954c",
+      "kind": "news",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46…",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
+      "publishedAt": "2026-12-25T05:46:28Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
+      "topics": [
+        "Security news"
+      ],
+      "confidence": "Publisher news; verify details in the original article",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "cveId": null
     },
     {
       "id": "repository:533decc5f1af9bb52b64",
@@ -594,7 +835,8 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "repositoryState": "active"
+      "repositoryState": "active",
+      "snapshotStatus": "retained-previous-snapshot"
     },
     {
       "id": "repository:6eb6e99d5a696295b974",
@@ -624,7 +866,8 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "repositoryState": "active"
+      "repositoryState": "active",
+      "snapshotStatus": "retained-previous-snapshot"
     },
     {
       "id": "repository:77957338366f0e7799de",
@@ -654,7 +897,8 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "repositoryState": "active"
+      "repositoryState": "active",
+      "snapshotStatus": "retained-previous-snapshot"
     },
     {
       "id": "repository:c48aa9d72852094c30f2",
@@ -684,7 +928,8 @@
       ],
       "stars": 13,
       "license": "MIT",
-      "repositoryState": "active"
+      "repositoryState": "active",
+      "snapshotStatus": "retained-previous-snapshot"
     },
     {
       "id": "repository:8dc8939e96e9d672b0c2",
@@ -714,7 +959,8 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "repositoryState": "active"
+      "repositoryState": "active",
+      "snapshotStatus": "retained-previous-snapshot"
     },
     {
       "id": "repository:8a9e55ef0d7f4f2ca040",
@@ -744,7 +990,8 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "repositoryState": "active"
+      "repositoryState": "active",
+      "snapshotStatus": "retained-previous-snapshot"
     },
     {
       "id": "repository:9b8b20ab0ce0c3bfb1ba",
@@ -774,6 +1021,37 @@
       ],
       "stars": 0,
       "license": "Licence not detected",
+      "repositoryState": "active",
+      "snapshotStatus": "retained-previous-snapshot"
+    },
+    {
+      "id": "repository:837a00a79d5188ce17cd",
+      "kind": "repository",
+      "title": "forgerange",
+      "summary": "Cyber range scoring engine: runs training scenarios on Proxmox and scores what learners do",
+      "url": "https://github.com/direwolfsecurity/forgerange",
+      "source": "GitHub public repositories",
+      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
+      "publishedAt": "2026-12-24T20:52:39Z",
+      "lastSeenAt": "2026-12-25T18:47:44Z",
+      "topics": [
+        "Cybersecurity learning"
+      ],
+      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "updatedAt": "2026-12-24T20:52:39Z",
+      "language": "Python",
+      "topicsList": [
+        "Python",
+        "cyber-range",
+        "cybersecurity",
+        "cybersecurity-education",
+        "mitre-attack",
+        "scoring-engine",
+        "xapi"
+      ],
+      "stars": 1,
+      "license": "CC-BY-SA-4.0",
       "repositoryState": "active"
     },
     {
@@ -785,7 +1063,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-24T20:35:45Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -864,7 +1142,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-24T16:02:30Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -881,7 +1159,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-24T14:09:37Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -898,7 +1176,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-24T14:06:20Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -915,7 +1193,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-24T14:00:43Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -986,6 +1264,27 @@
       "snapshotStatus": "retained-previous-snapshot"
     },
     {
+      "id": "job:c33394bc73d8b6619736",
+      "kind": "job",
+      "title": "Director - Sportsbook CRM",
+      "summary": "Hard Rock Digital · US Only · marketing",
+      "url": "https://remoteok.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/faq",
+      "publishedAt": "2026-12-24T13:20:21Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
+      "topics": [
+        "Jobs and internships"
+      ],
+      "confidence": "Public Remote OK listing; verify company, eligibility, location and application link before applying",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "company": "Hard Rock Digital",
+      "location": "US Only",
+      "employmentType": "Remote listing",
+      "applyUrl": "https://remoteok.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
+      "sourceCredit": "Remote OK; open the original listing to apply."
+    },
+    {
       "id": "news:51c0201efa1f95e125bc",
       "kind": "news",
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -994,13 +1293,55 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-24T13:02:50Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
       "confidence": "Publisher news; verify details in the original article",
       "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
       "cveId": null
+    },
+    {
+      "id": "job:1479e6f68e00b8df41ee",
+      "kind": "job",
+      "title": "Manager - Conversion Rate Optimization",
+      "summary": "Hard Rock Digital · US Only · marketing",
+      "url": "https://remoteok.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/faq",
+      "publishedAt": "2026-12-24T13:00:21Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
+      "topics": [
+        "Jobs and internships"
+      ],
+      "confidence": "Public Remote OK listing; verify company, eligibility, location and application link before applying",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "company": "Hard Rock Digital",
+      "location": "US Only",
+      "employmentType": "Remote listing",
+      "applyUrl": "https://remoteok.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
+      "sourceCredit": "Remote OK; open the original listing to apply."
+    },
+    {
+      "id": "job:313ee6a8da55baa3b000",
+      "kind": "job",
+      "title": "Manager - Casino Brand Marketing",
+      "summary": "Hard Rock Digital · US Only · marketing",
+      "url": "https://remoteok.com/remote-jobs/remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
+      "source": "Remote OK",
+      "sourceUrl": "https://remoteok.com/faq",
+      "publishedAt": "2026-12-24T12:40:20Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
+      "topics": [
+        "Jobs and internships"
+      ],
+      "confidence": "Public Remote OK listing; verify company, eligibility, location and application link before applying",
+      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
+      "company": "Hard Rock Digital",
+      "location": "US Only",
+      "employmentType": "Remote listing",
+      "applyUrl": "https://remoteok.com/remote-jobs/remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
+      "sourceCredit": "Remote OK; open the original listing to apply."
     },
     {
       "id": "news:319c51198c97ee895eb8",
@@ -1011,7 +1352,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-24T10:50:25Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1028,7 +1369,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-24T09:49:51Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1045,7 +1386,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-24T09:24:19Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1062,7 +1403,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-24T09:24:16Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1079,7 +1420,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-24T06:32:03Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1096,7 +1437,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-24T06:00:22Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1117,7 +1458,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-24T05:48:28Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1134,7 +1475,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-24T05:40:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1155,7 +1496,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-24T05:20:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1176,7 +1517,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-24T04:40:22Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1189,37 +1530,6 @@
       "sourceCredit": "Remote OK; open the original listing to apply."
     },
     {
-      "id": "repository:2e957354a51ad7c480f4",
-      "kind": "repository",
-      "title": "Reverse-Engineering",
-      "summary": "A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.",
-      "url": "https://github.com/mytechnotalent/Reverse-Engineering",
-      "source": "GitHub public repositories",
-      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
-      "publishedAt": "2026-12-24T03:22:57Z",
-      "lastSeenAt": "2026-12-24T18:53:47Z",
-      "topics": [
-        "Cybersecurity learning"
-      ],
-      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "updatedAt": "2026-12-24T03:22:57Z",
-      "language": "Assembly",
-      "topicsList": [
-        "Assembly",
-        "arm",
-        "assembly",
-        "assembly-language",
-        "assembly-language-programming",
-        "avr",
-        "c"
-      ],
-      "stars": 15424,
-      "license": "Apache-2.0",
-      "repositoryState": "active",
-      "snapshotStatus": "retained-previous-snapshot"
-    },
-    {
       "id": "job:19aa713aaf7ed731436a",
       "kind": "job",
       "title": "Senior Security Engineer",
@@ -1228,7 +1538,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-24T00:20:20Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1249,7 +1559,7 @@
       "source": "Microsoft Security Blog",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "publishedAt": "2026-12-23T22:22:29Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1266,7 +1576,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-23T22:00:01Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -1314,7 +1624,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T21:20:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1335,7 +1645,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T20:56:29Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1352,7 +1662,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T20:40:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1373,7 +1683,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T20:20:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1394,7 +1704,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T20:19:22Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1411,7 +1721,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T19:40:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1432,7 +1742,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T19:36:16Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1449,7 +1759,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-23T19:16:05Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -1466,7 +1776,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T18:33:14Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1545,7 +1855,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T17:40:49Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1562,7 +1872,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T16:50:51Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1579,7 +1889,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T16:09:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1596,7 +1906,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-23T16:07:59Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -1613,7 +1923,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T16:00:22Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1634,7 +1944,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T16:00:15Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1655,7 +1965,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T15:43:25Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1672,7 +1982,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T15:29:06Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1689,7 +1999,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T15:00:10Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1706,7 +2016,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T13:54:39Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1752,7 +2062,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T12:56:04Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1769,7 +2079,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T12:40:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -1790,7 +2100,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T12:16:48Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1838,7 +2148,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T12:09:21Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1855,7 +2165,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T11:43:04Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1872,7 +2182,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T11:41:17Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1889,7 +2199,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T10:40:05Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1906,7 +2216,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T10:00:46Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -1954,7 +2264,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T09:34:17Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2002,7 +2312,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-23T08:30:49Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2019,7 +2329,7 @@
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/rssfeed.xml",
       "publishedAt": "2026-12-23T08:24:03Z",
-      "lastSeenAt": "2026-12-25T06:22:16Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
       "topics": [
         "Threat intelligence and incident response"
       ],
@@ -2036,7 +2346,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T08:21:46Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2053,7 +2363,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-23T08:06:55Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2070,7 +2380,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T05:00:22Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -2091,7 +2401,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-23T04:40:22Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -2112,7 +2422,7 @@
       "source": "Microsoft Security Blog",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "publishedAt": "2026-12-23T03:35:12Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2129,7 +2439,7 @@
       "source": "Microsoft Security Blog",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "publishedAt": "2026-12-23T02:43:08Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2146,7 +2456,7 @@
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/rssfeed.xml",
       "publishedAt": "2026-12-23T02:00:02Z",
-      "lastSeenAt": "2026-12-25T06:22:16Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
       "topics": [
         "Threat intelligence and incident response"
       ],
@@ -2194,7 +2504,7 @@
       "source": "CISA Known Exploited Vulnerabilities",
       "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "publishedAt": "2026-12-23T00:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Known exploited vulnerability"
       ],
@@ -2211,7 +2521,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T23:20:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -2232,7 +2542,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T22:51:47Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -2253,7 +2563,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T22:46:54Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2270,7 +2580,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T22:46:23Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2287,7 +2597,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T22:45:48Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2304,7 +2614,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T22:45:16Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2321,7 +2631,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T22:44:44Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2338,7 +2648,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T22:44:16Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2355,7 +2665,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T22:43:47Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2372,7 +2682,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T22:32:06Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2389,7 +2699,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T22:20:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -2410,7 +2720,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T21:40:21Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -2431,7 +2741,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T21:25:12Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2448,7 +2758,7 @@
       "source": "AWS Security Blog",
       "sourceUrl": "https://aws.amazon.com/blogs/security/feed/",
       "publishedAt": "2026-12-22T21:01:44Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
       "topics": [
         "Cloud security"
       ],
@@ -2465,7 +2775,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:48:55Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2482,7 +2792,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:48:52Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2499,7 +2809,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:48:45Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2516,7 +2826,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:47:59Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2533,7 +2843,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:47:34Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2550,7 +2860,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:47:24Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2567,7 +2877,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:47:08Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2584,7 +2894,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:46:35Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2601,7 +2911,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:45:53Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2618,7 +2928,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:45:23Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2635,7 +2945,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:45:14Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2652,7 +2962,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:44:50Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2669,7 +2979,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:44:39Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2686,7 +2996,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:44:18Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2703,7 +3013,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:43:09Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2720,7 +3030,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:41:39Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2737,7 +3047,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:41:25Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2754,7 +3064,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:40:30Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2771,7 +3081,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:40:22Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2788,7 +3098,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:40:07Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2805,7 +3115,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:39:42Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2822,7 +3132,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:38:36Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2839,7 +3149,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:38:13Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2856,7 +3166,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:37:46Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2873,7 +3183,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:37:16Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2890,7 +3200,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:37:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2907,7 +3217,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:36:36Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2924,7 +3234,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:36:09Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2941,7 +3251,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:35:49Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2958,7 +3268,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T19:35:34Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -2975,7 +3285,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T18:50:58Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -2992,7 +3302,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:50:56Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3009,7 +3319,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:49:10Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3026,7 +3336,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:49:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3043,7 +3353,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:48:50Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3060,7 +3370,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:48:30Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3077,7 +3387,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:47:27Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3094,7 +3404,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:46:18Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3111,7 +3421,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:45:44Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3128,7 +3438,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:45:01Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3145,7 +3455,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:44:10Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3162,7 +3472,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:43:31Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3179,7 +3489,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:42:51Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3196,7 +3506,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:42:19Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3213,7 +3523,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:41:51Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3230,7 +3540,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:38:17Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3247,7 +3557,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:37:47Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3264,7 +3574,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:37:19Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3281,7 +3591,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:36:08Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3298,7 +3608,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T18:36:06Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3315,7 +3625,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T18:20:20Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -3336,7 +3646,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T17:42:41Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3353,7 +3663,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T17:31:20Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3370,7 +3680,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T16:40:20Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -3422,7 +3732,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T16:32:08Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3439,7 +3749,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T15:36:47Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3456,7 +3766,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T14:53:38Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3535,7 +3845,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T12:17:34Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3552,7 +3862,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T12:01:04Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3569,7 +3879,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T12:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3586,7 +3896,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T11:11:31Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3634,7 +3944,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T10:05:05Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3651,7 +3961,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-22T09:01:11Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3699,7 +4009,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T08:51:20Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3716,7 +4026,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T08:00:40Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -3737,7 +4047,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T07:33:08Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3783,7 +4093,7 @@
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/rssfeed.xml",
       "publishedAt": "2026-12-22T06:48:16Z",
-      "lastSeenAt": "2026-12-25T06:22:16Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
       "topics": [
         "Threat intelligence and incident response"
       ],
@@ -3800,7 +4110,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T04:20:08Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -3821,7 +4131,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T04:00:09Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -3842,7 +4152,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T02:39:40Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3859,7 +4169,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T02:28:11Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3876,7 +4186,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-22T02:26:28Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3893,7 +4203,7 @@
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/rssfeed.xml",
       "publishedAt": "2026-12-22T02:00:02Z",
-      "lastSeenAt": "2026-12-25T06:22:16Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
       "topics": [
         "Threat intelligence and incident response"
       ],
@@ -3910,7 +4220,7 @@
       "source": "Microsoft Security Blog",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "publishedAt": "2026-12-22T02:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -3927,7 +4237,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T00:58:44Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3944,7 +4254,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T00:40:07Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -3965,7 +4275,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T00:26:04Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3982,7 +4292,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T00:23:56Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -3999,7 +4309,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T00:20:06Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -4020,7 +4330,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T00:15:37Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4037,7 +4347,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-22T00:15:23Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4054,7 +4364,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-22T00:00:14Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -4103,7 +4413,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T23:00:16Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4120,7 +4430,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T22:57:01Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4137,7 +4447,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T22:56:07Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4154,7 +4464,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T22:55:17Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4171,7 +4481,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T22:55:04Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4188,7 +4498,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T22:54:31Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4233,7 +4543,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T22:42:02Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4250,7 +4560,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T22:41:27Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4267,7 +4577,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T22:36:26Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4284,7 +4594,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T21:02:55Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4301,7 +4611,7 @@
       "source": "Remote OK",
       "sourceUrl": "https://remoteok.com/faq",
       "publishedAt": "2026-12-21T20:40:07Z",
-      "lastSeenAt": "2026-12-25T06:22:18Z",
+      "lastSeenAt": "2026-12-25T18:47:45Z",
       "topics": [
         "Jobs and internships"
       ],
@@ -4322,7 +4632,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T19:32:13Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4339,7 +4649,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T19:02:59Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4356,7 +4666,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T18:53:31Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4373,7 +4683,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T18:33:29Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4390,7 +4700,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T18:09:44Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4407,7 +4717,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T17:56:57Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4424,7 +4734,7 @@
       "source": "Microsoft Security Blog",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "publishedAt": "2026-12-21T16:48:41Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4451,7 +4761,8 @@
       "location": "US Only",
       "employmentType": "Remote listing",
       "applyUrl": "https://remoteok.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
-      "sourceCredit": "Remote OK; open the original listing to apply."
+      "sourceCredit": "Remote OK; open the original listing to apply.",
+      "snapshotStatus": "retained-previous-snapshot"
     },
     {
       "id": "news:743a4f4edae0063f4935",
@@ -4462,7 +4773,7 @@
       "source": "CERT-In advisories",
       "sourceUrl": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02",
       "publishedAt": "2026-12-21T16:10:56Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Official advisory"
       ],
@@ -4479,7 +4790,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T16:01:21Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4496,7 +4807,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T15:26:55Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4513,7 +4824,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T15:26:55Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4530,7 +4841,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T15:10:41Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4547,7 +4858,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T15:02:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4564,7 +4875,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T15:01:11Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4581,7 +4892,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-21T15:00:42Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -4639,7 +4950,8 @@
       "location": "US Only",
       "employmentType": "Remote listing",
       "applyUrl": "https://remoteok.com/remote-jobs/remote-associate-account-executive-firemon-1139362",
-      "sourceCredit": "Remote OK; open the original listing to apply."
+      "sourceCredit": "Remote OK; open the original listing to apply.",
+      "snapshotStatus": "retained-previous-snapshot"
     },
     {
       "id": "repository:166cbbe6cdcc9404804f",
@@ -4681,7 +4993,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T12:56:24Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4698,7 +5010,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T12:29:54Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4715,7 +5027,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T12:21:36Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4732,7 +5044,7 @@
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/rssfeed.xml",
       "publishedAt": "2026-12-21T12:07:47Z",
-      "lastSeenAt": "2026-12-25T06:22:16Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
       "topics": [
         "Threat intelligence and incident response"
       ],
@@ -4749,7 +5061,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T11:38:02Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4766,7 +5078,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T11:30:25Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4783,7 +5095,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T11:30:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4861,7 +5173,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-21T07:27:23Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -4878,7 +5190,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-21T05:08:06Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -4917,7 +5229,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-21T03:53:54Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -5000,7 +5312,7 @@
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/rssfeed.xml",
       "publishedAt": "2026-12-21T02:05:17Z",
-      "lastSeenAt": "2026-12-25T06:22:16Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
       "topics": [
         "Threat intelligence and incident response"
       ],
@@ -5017,7 +5329,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-21T01:54:22Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5034,7 +5346,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T23:58:31Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5051,7 +5363,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T23:12:52Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5099,7 +5411,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T17:26:44Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5116,7 +5428,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T15:30:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5133,7 +5445,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-20T15:26:44Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -5211,7 +5523,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T13:45:25Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5228,7 +5540,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T08:11:05Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5267,7 +5579,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T06:59:10Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5284,7 +5596,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T05:26:55Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5301,7 +5613,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-20T04:57:39Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5404,7 +5716,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T23:23:57Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5421,7 +5733,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T22:40:34Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5438,7 +5750,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T22:22:11Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5455,7 +5767,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T21:29:10Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5472,7 +5784,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T20:29:28Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5520,7 +5832,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T17:34:30Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5537,7 +5849,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T17:13:10Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5554,7 +5866,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T17:11:26Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5571,7 +5883,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T16:22:23Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5588,7 +5900,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-19T15:26:32Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -5605,7 +5917,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T15:20:24Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5622,7 +5934,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T15:18:53Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5639,7 +5951,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-19T15:17:34Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -5656,7 +5968,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T14:44:49Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5673,7 +5985,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T13:23:25Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5690,7 +6002,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T13:08:53Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5858,7 +6170,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-19T07:23:54Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -5875,7 +6187,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T07:17:54Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5892,7 +6204,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-19T06:57:04Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -5909,7 +6221,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-19T06:49:06Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -5957,7 +6269,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T04:55:17Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5974,7 +6286,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T04:05:55Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -5991,7 +6303,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T03:16:33Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -6008,7 +6320,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-19T01:29:46Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -6025,7 +6337,7 @@
       "source": "AWS Security Blog",
       "sourceUrl": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
       "publishedAt": "2026-12-19T00:58:28Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Cloud Security"
       ],
@@ -6042,7 +6354,7 @@
       "source": "AWS Security Blog",
       "sourceUrl": "https://aws.amazon.com/blogs/security/feed/",
       "publishedAt": "2026-12-19T00:55:40Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:43Z",
       "topics": [
         "Cloud security"
       ],
@@ -6059,7 +6371,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T23:21:04Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6076,7 +6388,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T23:19:33Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6093,7 +6405,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T23:17:25Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6110,7 +6422,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T23:13:21Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6158,7 +6470,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-18T22:41:27Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -6175,7 +6487,7 @@
       "source": "CERT-In advisories",
       "sourceUrl": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02",
       "publishedAt": "2026-12-18T22:25:40Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Official advisory"
       ],
@@ -6192,7 +6504,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T21:45:35Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6209,7 +6521,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-18T21:11:31Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -6226,7 +6538,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T20:51:46Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6274,7 +6586,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-18T20:12:09Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -6291,7 +6603,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-18T19:54:51Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -6308,7 +6620,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T19:21:17Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6325,7 +6637,7 @@
       "source": "Hacker News · security-filtered posts",
       "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
       "publishedAt": "2026-12-18T19:04:40Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Community signal"
       ],
@@ -6342,7 +6654,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T17:58:43Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6359,7 +6671,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T17:52:45Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6376,7 +6688,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-18T17:45:31Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -6393,7 +6705,7 @@
       "source": "The Hacker News",
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "publishedAt": "2026-12-18T17:44:35Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -6410,7 +6722,7 @@
       "source": "GitHub reviewed security advisories",
       "sourceUrl": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "publishedAt": "2026-12-18T17:39:45Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Software advisory"
       ],
@@ -6458,7 +6770,7 @@
       "source": "Microsoft Security Blog",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
       "publishedAt": "2026-12-18T17:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Web Security"
       ],
@@ -6475,7 +6787,7 @@
       "source": "Microsoft Security Blog",
       "sourceUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "publishedAt": "2026-12-18T17:00:00Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -6492,7 +6804,7 @@
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "publishedAt": "2026-12-18T15:00:10Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
+      "lastSeenAt": "2026-12-25T18:47:42Z",
       "topics": [
         "Security news"
       ],
@@ -6563,260 +6875,6 @@
       "endsAt": "2026-12-18T16:00:00Z",
       "format": "On-site",
       "eligibility": "Open",
-      "snapshotStatus": "retained-previous-snapshot"
-    },
-    {
-      "id": "community:95510bc44805da69f869",
-      "kind": "community",
-      "title": "1Password links November security breach to fake job interview",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/ Comments URL: https://news.ycombinator.com/item?id=50950827 Points: 3 # Comments: 0",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "Hacker News · security-filtered posts",
-      "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
-      "publishedAt": "2026-12-18T12:58:47Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Community signal"
-      ],
-      "confidence": "Community discussion; not an independently verified security claim",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "community:4f951c12f8f7f05b0122",
-      "kind": "community",
-      "title": "Training Fixed-Point Kernel Security Small Language Model with SonicBoom",
-      "summary": "Article URL: https://hardenedvault.com/articles/training-fixed-point-security-slms-with-sonicboom Comments URL: https://news.ycombinator.com/item?id=50950621 Points: 1 # Comments: 0",
-      "url": "https://hardenedvault.com/articles/training-fixed-point-security-slms-with-sonicboom",
-      "source": "Hacker News · security-filtered posts",
-      "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
-      "publishedAt": "2026-12-18T12:41:16Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Community signal"
-      ],
-      "confidence": "Community discussion; not an independently verified security claim",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "news:cc0805a8f1cfd9953667",
-      "kind": "news",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security…",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
-      "publishedAt": "2026-12-18T12:02:23Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Security news"
-      ],
-      "confidence": "Publisher news; verify details in the original article",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "repository:7106adb65c8408453bdb",
-      "kind": "repository",
-      "title": "phishing-awareness-trainer",
-      "summary": "Interactive spot-the-red-flags simulator that trains people to recognise phishing emails, with per-category scoring.",
-      "url": "https://github.com/beingcrazyasalways/phishing-awareness-trainer",
-      "source": "GitHub public repositories",
-      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
-      "publishedAt": "2026-12-18T11:39:58Z",
-      "lastSeenAt": "2026-12-18T22:08:42Z",
-      "topics": [
-        "Cybersecurity learning"
-      ],
-      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "updatedAt": "2026-12-18T11:39:58Z",
-      "language": "JavaScript",
-      "topicsList": [
-        "JavaScript",
-        "cybersecurity",
-        "github-pages",
-        "javascript",
-        "phishing",
-        "security-awareness",
-        "training"
-      ],
-      "stars": 0,
-      "license": "MIT",
-      "repositoryState": "active",
-      "snapshotStatus": "retained-previous-snapshot"
-    },
-    {
-      "id": "news:f2b31041d236f9a1f1e6",
-      "kind": "news",
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former…",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
-      "publishedAt": "2026-12-18T11:37:38Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Security news"
-      ],
-      "confidence": "Publisher news; verify details in the original article",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "news:f820ea709164325d8aa1",
-      "kind": "news",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard…",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
-      "publishedAt": "2026-12-18T11:25:19Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Security news"
-      ],
-      "confidence": "Publisher news; verify details in the original article",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "news:536f9fdf2b096b1a24ca",
-      "kind": "news",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
-      "publishedAt": "2026-12-18T11:24:48Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Security news"
-      ],
-      "confidence": "Publisher news; verify details in the original article",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "news:45fe1c412d6498bc100c",
-      "kind": "news",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a…",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
-      "publishedAt": "2026-12-18T11:13:35Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Security news"
-      ],
-      "confidence": "Publisher news; verify details in the original article",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "news:9e1c737a482502a12f7c",
-      "kind": "news",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
-      "publishedAt": "2026-12-18T10:20:40Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Security news"
-      ],
-      "confidence": "Publisher news; verify details in the original article",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "community:e61d5fce07e1355db556",
-      "kind": "community",
-      "title": "Hcsec-2026-64 – Security Update Regarding HashiCorp CI Systems (Dec. 17, 2026)",
-      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50949182 Points: 6 # Comments: 2",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
-      "source": "Hacker News · security-filtered posts",
-      "sourceUrl": "https://hnrss.org/newest?q=cybersecurity+OR+vulnerability+OR+ransomware+OR+phishing+OR+security&count=30",
-      "publishedAt": "2026-12-18T09:48:38Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Community signal"
-      ],
-      "confidence": "Community discussion; not an independently verified security claim",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "repository:ac91994d8d6513e1d9d6",
-      "kind": "repository",
-      "title": "web-security-labs",
-      "summary": "Hands-on OWASP Top 10 web security labs with vulnerable code, payloads, and remediation notes.",
-      "url": "https://github.com/gravion-ux/web-security-labs",
-      "source": "GitHub public repositories",
-      "sourceUrl": "https://github.com/search?q=topic%3Acybersecurity+tutorial+OR+training",
-      "publishedAt": "2026-12-18T09:28:09Z",
-      "lastSeenAt": "2026-12-20T21:44:15Z",
-      "topics": [
-        "Cybersecurity learning"
-      ],
-      "confidence": "GitHub public metadata; repository content and safety are not independently vetted",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "updatedAt": "2026-12-18T09:28:09Z",
-      "language": "JavaScript",
-      "topicsList": [
-        "JavaScript",
-        "application-security",
-        "appsec",
-        "bug-bounty",
-        "cybersecurity",
-        "developer-tools",
-        "ethical-hacking"
-      ],
-      "stars": 5,
-      "license": "MIT",
-      "repositoryState": "active",
-      "snapshotStatus": "retained-previous-snapshot"
-    },
-    {
-      "id": "news:a44c9c765176bc415b77",
-      "kind": "news",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/feed/",
-      "publishedAt": "2026-12-18T09:16:32Z",
-      "lastSeenAt": "2026-12-25T06:22:15Z",
-      "topics": [
-        "Security news"
-      ],
-      "confidence": "Publisher news; verify details in the original article",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "cveId": null
-    },
-    {
-      "id": "job:0773efd74c6197f643f8",
-      "kind": "job",
-      "title": "Associate Sales Specialist - MLF Growth Team",
-      "summary": "Thomson Reuters · US Only · sales",
-      "url": "https://remoteok.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220",
-      "source": "Remote OK",
-      "sourceUrl": "https://remoteok.com/faq",
-      "publishedAt": "2026-12-18T09:00:08Z",
-      "lastSeenAt": "2026-12-22T23:15:44Z",
-      "topics": [
-        "Jobs and internships"
-      ],
-      "confidence": "Public Remote OK listing; verify company, eligibility, location and application link before applying",
-      "reviewStatus": "PUBLIC_SOURCE_CANDIDATE",
-      "company": "Thomson Reuters",
-      "location": "US Only",
-      "employmentType": "Remote listing",
-      "applyUrl": "https://remoteok.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220",
-      "sourceCredit": "Remote OK; open the original listing to apply.",
       "snapshotStatus": "retained-previous-snapshot"
     }
   ],
