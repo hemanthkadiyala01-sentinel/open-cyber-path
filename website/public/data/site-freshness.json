@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:27:33Z",
+  "generatedAt": "2026-12-30T07:14:13Z",
   "status": "ready",
   "summary": {
     "sections": 11,
@@ -14,16 +14,16 @@
       "label": "Cybersecurity news & advisories",
       "mode": "automatic",
       "cadence": "Every 6 hours",
-      "lastCheckedAt": "2026-12-29T20:27:33Z",
+      "lastCheckedAt": "2026-12-30T07:14:13Z",
       "status": "partial",
-      "summary": "6/8 public sources refreshed successfully in the latest run; community posts are labelled unverified signals."
+      "summary": "5/8 public sources refreshed successfully in the latest run; community posts are labelled unverified signals."
     },
     {
       "id": "liveops",
       "label": "LiveOps public problem-source radar",
       "mode": "automatic",
       "cadence": "Every 6 hours after workflow is enabled",
-      "lastCheckedAt": "2026-12-29T19:59:57Z",
+      "lastCheckedAt": "2026-12-30T06:35:08Z",
       "status": "fresh",
       "summary": "Source discovery and candidate records; these are not automatically certified as publish-ready challenges."
     },
