@@ -1,16 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:39:35Z",
+  "generatedAt": "2027-01-01T07:01:27Z",
   "freshnessPolicy": "Scheduled source check every three hours when the workflow is enabled on the default branch. Publication time is from the source where supplied. Feed errors are shown; source reporting does not prove local exposure.",
   "safetyNotice": "This feed reports public cybersecurity incidents, advisories and exploited-vulnerability signals. Selecting a card starts a defensive drill with synthetic records; it never probes an affected target.",
   "sources": [
     {
       "id": "cert-in",
       "name": "CERT-In Advisories",
-      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2026",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2027",
       "description": "Official Indian cybersecurity advisories",
-      "status": "ok",
-      "itemCount": 15
+      "status": "stale",
+      "itemCount": 0,
+      "error": "No CISA advisory feed endpoint returned usable records: https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2027: HTTP Error 500: Server Error",
+      "lastKnownItemCount": 15
     },
     {
       "id": "bleepingcomputer",
@@ -34,7 +36,7 @@
       "url": "https://thehackernews.com/",
       "description": "Independent global cybersecurity reporting; verify claims against primary disclosures where available",
       "status": "ok",
-      "itemCount": 46
+      "itemCount": 47
     },
     {
       "id": "ncsc-uk",
@@ -80,6 +82,32 @@
     }
   ],
   "items": [
+    {
+      "id": "thehackernews-cisa-orders-federal-agencies-to-patch-halopsa-by-january-3-amid-active-exploitation",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "publishedAt": "2027-01-01T05:47:13Z",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "vulnerability",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
+    {
+      "id": "thehackernews-threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-and-17-more-stories",
+      "sourceId": "thehackernews",
+      "publisher": "The Hacker News",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "publishedAt": "2027-01-01T02:03:26Z",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "signalType": "Media report — verify claims against the original vendor or incident statement",
+      "caseType": "third-party-breach",
+      "confidence": "reported",
+      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
+    },
     {
       "id": "bleepingcomputer-virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
       "sourceId": "bleepingcomputer",
@@ -1137,19 +1165,6 @@
       "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
     },
     {
-      "id": "thehackernews-google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped-with-ubuntu-and-debian",
-      "sourceId": "thehackernews",
-      "publisher": "The Hacker News",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "publishedAt": "2026-12-25T05:46:28Z",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "signalType": "Media report — verify claims against the original vendor or incident statement",
-      "caseType": "generic",
-      "confidence": "reported",
-      "sourceStatus": "Independent media report; cross-check material claims against primary disclosures where available."
-    },
-    {
       "id": "cisa-cve-2026-156442",
       "sourceId": "cisa-kev",
       "publisher": "CISA KEV Catalog",
@@ -1244,7 +1259,8 @@
       "signalType": "Official security advisory",
       "caseType": "vulnerability",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0067; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0067; details must be checked in the linked notice",
+      "staleSource": true
     },
     {
       "id": "certin-ciad-2026-0066",
@@ -1257,7 +1273,8 @@
       "signalType": "Official security advisory",
       "caseType": "vulnerability",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0066; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0066; details must be checked in the linked notice",
+      "staleSource": true
     },
     {
       "id": "cisa-cve-2026-155117",
@@ -1410,7 +1427,8 @@
       "signalType": "Official security advisory",
       "caseType": "vulnerability",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0065; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0065; details must be checked in the linked notice",
+      "staleSource": true
     },
     {
       "id": "cisa-cve-2026-154269",
@@ -1548,7 +1566,8 @@
       "signalType": "Official security advisory",
       "caseType": "vulnerability",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0064; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0064; details must be checked in the linked notice",
+      "staleSource": true
     },
     {
       "id": "certin-ciad-2026-0063",
@@ -1561,7 +1580,8 @@
       "signalType": "Official security advisory",
       "caseType": "generic",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0063; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0063; details must be checked in the linked notice",
+      "staleSource": true
     },
     {
       "id": "ncsc-uk-outsourced-it-make-cyber-essentials-easier",
@@ -1626,7 +1646,8 @@
       "signalType": "Official security advisory",
       "caseType": "generic",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0062; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0062; details must be checked in the linked notice",
+      "staleSource": true
     },
     {
       "id": "certin-ciad-2026-0061",
@@ -1639,7 +1660,8 @@
       "signalType": "Official security advisory",
       "caseType": "vulnerability",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0061; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0061; details must be checked in the linked notice",
+      "staleSource": true
     },
     {
       "id": "certin-ciad-2026-0060",
@@ -1652,7 +1674,8 @@
       "signalType": "Official security advisory",
       "caseType": "malware-ransomware",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0060; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0060; details must be checked in the linked notice",
+      "staleSource": true
     },
     {
       "id": "certin-ciad-2026-0059",
@@ -1665,20 +1688,8 @@
       "signalType": "Official security advisory",
       "caseType": "vulnerability",
       "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0059; details must be checked in the linked notice"
-    },
-    {
-      "id": "certin-ciad-2026-0058",
-      "sourceId": "cert-in",
-      "publisher": "CERT-In",
-      "title": "Escalation of AI-Driven Attacks on BFSI Entities by Threat Actor \"CRAFTY FALCON\"",
-      "publishedAt": "2026-11-04T00:00:00Z",
-      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0058",
-      "summary": "Official CERT-In advisory. Review the linked notice for exact affected products, exploitation context, and vendor-approved mitigation; do not assume every installation is affected.",
-      "signalType": "Official security advisory",
-      "caseType": "generic",
-      "confidence": "official-advisory",
-      "sourceStatus": "Listed by CERT-In as CIAD-2026-0058; details must be checked in the linked notice"
+      "sourceStatus": "Listed by CERT-In as CIAD-2026-0059; details must be checked in the linked notice",
+      "staleSource": true
     }
   ]
 }
